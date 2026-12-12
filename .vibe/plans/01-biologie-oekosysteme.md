@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -105,9 +105,10 @@ Nicht in dieser App: `tierkommunikation` (#416). Von außen gebraucht und am Kap
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Plan-Schnitt ja (2 Kapitel, 6 Seiten plus Wiederholung, Bestimmungsschlüssel und Netzbild mit austauschbarem Pfeilstil, kein 3D). KMK-Wörter Erzeuger/Verbraucher/Zersetzer, Kartenwörter im Glossar: ja. Klexikon 'Bausteine aus dem Boden' nicht folgen: richtig. Bilder: iNaturalist (CC0/CC BY/CC BY-SA, research grade, large.jpg, jedes Foto ansehen), GBIF als Ausweichquelle, Commons nur über den web-fetch-Agenten, Schemata erst danach von Fable. Nicht auf Commons warten.
 
 ### Answers
 
@@ -135,15 +136,15 @@ Quelle aller Antworten: Auftrag lernapps/apps#415 (`.epic/auftrag.md`), gemeinsa
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
@@ -154,9 +155,26 @@ Quelle aller Antworten: Auftrag lernapps/apps#415 (`.epic/auftrag.md`), gemeinsa
 
 <!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
 checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+<!-- archetype: content-method -->
+
+**Abschnitte (ids gleich auf jeder Seite):** `einstieg` (Beobachten, Ziel mit Frage), `erklaerung` (Bau, Aufgabe, Grund; Tabelle Teil | Bau, Aufgabe und Grund mit höchstens 3 Spalten, Hinweis, wo der Vergleich nicht passt), `uebung`, `rueckblick` (Netzbild mit Stand, Ausblick). Muster: biologie-pflanzen `bau/bluete-bau`.
+
+**Struktur und Funktion (Nachtrag 7):** Für jede Seite führe ich `.vibe/research/struktur-funktion.md` (Teil | Bau | Funktion | Grund | Stelle | Übung). Leere Zelle = Fund. Der Einstieg verrät nie, was die Seite erst erklärt; Fragen kommen nach der Erklärung.
+
+**Seiten (je eine Zeile Engagement: Einstieg · Wechsel · Belohnung · Geschichte):**
+- `wer-lebt-hier/recap` (Recap `biologie/pflanzenorgane`, `biologie/fotosynthese`, kompakt, kein Aufgabenzwang).
+- `pflanzen-bestimmen` (`arten-bestimmen`): Einstieg: drei Teichpflanzen als Fotos, Kinder sehen Blattform und Standort (beobachten). Erklärung: Merkmale (Blattform, Blattrand, Stand im Wasser/am Ufer), wozu Bestimmungsschlüssel dienen, wie ein Ja-Nein-Schlüssel gebaut ist („Gabelung“: jede Frage teilt in zwei) und warum feste Merkmale fragen (nicht Größe/Farbe); Bau–Funktion: Schwimmblatt, Schilfhalm, Wasserlinse, Weide, Brennnessel. Komponente `Bestimmungsschluessel` mit Foto. Übungen: Schlüssel anwenden an neuem Foto; Fehler im Schlüssel finden; Merkmalsfrage wählen, die zwei ähnliche Arten trennt; Merkmal → Aufgabe (Schwimmblatt). Netzbild: Pflanzenkarte.
+- `tiere-bestimmen` (`arten-bestimmen`): Tiere: Beinzahl, Flügel, Schwimmhaut, Schnabel; Teichtiere (Stockente, Teichfrosch, Libelle, Rückenschwimmer, Hecht, Schnecke); Bau–Funktion Ente (Schwimmhaut), Libellenlarve; Freiland-Anleitung ohne Tiere mitzunehmen (Foto, Skizze, Lupe, Zählbogen, Bestimmungs-App als Hilfe). Komponente `Bestimmungsschluessel` wiederverwendet (zweiter Schlüssel). Netzbild: Tierkarten.
+- `biotop-biozoenose` (`oekosystem-grundbegriffe`): Einstieg: Teichfoto, alles benennen, was zu sehen ist. Erklärung: Biotop (Wasser, Licht, Boden, Luft, Totholz, Steine), Biozönose (Pflanzen, Tiere, Pilze), zusammen Ökosystem; auch ein Baumstumpf; Tabelle Teil | Bau/Beispiel | Aufgabe; Schichtung Teichzonen (Bau → Funktion: Röhricht schützt Ufer, Tiefwasser). Übungen: Funde zuordnen (Grenzfälle: Laub, Totholz, Eisvogelnest), anderes Ökosystem (Wiese, Hecke) deuten, Fehlvorstellung „Biotop = Wasser“. Netzbild: getrennt Biotop/Biozönose.
+- `nahrungsketten` (`nahrungsbeziehungen`): Pfeil „wird gefressen von“, Energie und Stoffe gehen mit; Erzeuger (Fotosynthese), Verbraucher, Zersetzer; Bau–Funktion Gebiss/Schnabel/Mundwerkzeuge; Kette am Teich aufbauen (`ordering`). Netzbild: Pfeile einer Kette, Rollenfarben.
+- `nahrungsnetz` (`nahrungsbeziehungen`): Netz aus Ketten, Mehrfachfresser; Zersetzer schließen den Kreis; Netz lesen und zeichnen; Fall: eine Art fällt aus. Komponente `Netzbild` interaktiv.
+- `eingriffe` (`eingriffe-des-menschen`): Fälle Düngung (Algen, Sauerstoff), Fischbesatz, Begradigung/Versiegelung; im Netzbild Art entfernen und folgen; Ende: eigener Fall mit Urteil (Fakt oder Wertung, dafür/dagegen).
+
+**Muster der Übungen (Pattern):** `single-choice` Fall deuten (neue Beobachtung), `matching` Teil ↔ Aufgabe, `multiple-choice` Zuordnung (Biotop/Biozönose) mit Grenzfällen, `ordering` Kette, `true-false` mit Begründung im Feedback, `number` Zählaufgaben (Zählbogen, Mittelwert, typische Fehlwerte). Mindestens die Hälfte je Seite Anwenden/Erklären/Deuten, Optionslänge und Position gemischt, richtige Option nicht am längsten. Rückmeldung je falscher Antwort mit Grund.
+**Bilder:** Artenfotos iNaturalist (CC0/BY/BY-SA, Urheber ins Feld `author`), alles im Nachweis; Schemata erst nach Suche, dann Fable. Alt-Texte beschreiben, was man sehen soll.
+**Daten:** `src/data/arten.yaml` (id, Name, Rolle, Merkmale, Bild, Lizenz) einmal, von beiden Komponenten gelesen (als Props).
+**Komponenten:** `Bestimmungsschluessel` (Props: Baum mit Fragen/Ja/Nein/Ergebnis, Karten; zeigt den Weg und die Art; prüft nichts, ist keine Übung) und `Netzbild` (Props: Knoten, Pfeile, Rollen, `stufe`, `entfernt`, Pfeilstil; zeigt den Zustand, Art-Entfernen als Knopf, Text der Folgen; nojs-Liste). Warum keine Blocks: kein Block zeichnet Netz mit Zustand.
+**Spätere Kapitel:** neues Kapitel = Ordner mit `chapter.yaml`, Seiten, `Netzbild` mit höherem `stufe`; Arten aus `arten.yaml`.
 
 ## Code
 
@@ -176,12 +194,20 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Muster: Seite nahrungsketten komplett (Struktur-Funktion-Tabelle, Fotos, Übungen, Komponente Netzbild), bei 360 und 1280 px prüfen
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Komponente Bestimmungsschluessel mit Test und nojs; Seite pflanzen-bestimmen (iNaturalist-Fotos, Nachweis)
+- [ ] Seite tiere-bestimmen mit Freiland-Anleitung
+- [ ] Seite biotop-biozoenose und Sammel-Wiederholung
+- [ ] Seite nahrungsnetz (Netzbild interaktiv)
+- [ ] Seite eingriffe (Fälle und Urteil)
+- [ ] Selbsteinschätzung der Kapitel, Glossar, Medienübersicht, Lizenzdateien, README
+- [ ] Struktur-Funktion-Tabelle und Prüfung der Übungen per Skript über alle Antworten
+<!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
