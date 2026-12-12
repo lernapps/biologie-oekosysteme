@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Eingriffe des Menschen
-description: "Beschreiben, wie Düngung, Fischbesatz und Begradigung ein Ökosystem verändern, und mit Gründen urteilen."
+description: "Beschreiben, wie Düngung, Fischbesatz, Versiegelung und Begradigung ein Ökosystem verändern, und mit Gründen urteilen."
 competencies: [eingriffe-des-menschen]
 blocks:
   - type: section
@@ -71,7 +71,7 @@ blocks:
         explanation: Eine Aussage darüber, was jemand gut oder schlecht findet.
       - type: definition
         term: Eingriff
-        explanation: Eine Änderung des Menschen an einem Ökosystem, zum Beispiel Düngung, Fischbesatz oder Begradigung.
+        explanation: Eine Änderung des Menschen an einem Ökosystem, zum Beispiel Düngung, Fischbesatz, Versiegelung oder Begradigung.
   - type: section
     id: uebung
     title: Übungen

@@ -5,7 +5,7 @@ pages: [wiederholung, pflanzen-bestimmen, tiere-bestimmen, biotop-biozoenose]
 selfAssessment:
   pages:
     - exercises:
-        - /wer-lebt-hier/pflanzen-bestimmen/#schluessel-anwenden
+        - /wer-lebt-hier/pflanzen-bestimmen/#fehler-schluessel
         - /wer-lebt-hier/pflanzen-bestimmen/#trennende-frage
         - /wer-lebt-hier/pflanzen-bestimmen/#luftkanaele
     - exercises:
