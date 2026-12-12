@@ -120,15 +120,15 @@ Interaktiv: Das Netzbild trennt Biotop und Biozönose. Grau und gestrichelt (Bio
 
 ### Aufgabe biotop-fehler
 
-- Aufgabe: Jona sagt: „Das Biotop ist nur das Wasser des Teichs. Alles andere ist die Biozönose.“ Was stimmt?
+- Aufgabe: Jona sagt: „Ein toter Baumstamm am Ufer gehört zur Biozönose, weil er mal ein Baum war.“ Selin sagt: „Er gehört zum Biotop.“ Wer hat recht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Jona hat recht, denn das Wasser ist der Lebensraum aller Tiere am Teich. – Das Wasser ist ein Teil des Biotops, aber nicht das ganze Biotop.
-  - ✗ Das Biotop sind die Tiere am Teich, die Biozönose sind die Pflanzen. – Tiere und Pflanzen sind beide Lebewesen und gehören zur Biozönose.
-  - ✓ Alles Nicht-Lebende gehört zum Biotop, auch Boden, Licht und Steine. – Die Biozönose besteht nur aus Lebewesen. Beides zusammen ist das Ökosystem.
-  - ✗ Biotop und Biozönose sind nur zwei verschiedene Wörter für dasselbe. – Das Biotop lebt nicht, die Biozönose besteht aus Lebewesen.
-- Lösung: Alles Nicht-Lebende gehört zum Biotop, auch Boden, Licht und Steine.
-- Erklärung: Wer Biotop und Biozönose verwechselt, fragt am besten: Lebt es oder nicht?
+  - ✗ Jona, denn was einmal gelebt hat, bleibt für immer ein Lebewesen im Teich. – Die Biozönose besteht aus Lebewesen, die jetzt leben. Der tote Stamm lebt nicht mehr.
+  - ✗ Beide, denn Biotop und Biozönose sind nur zwei verschiedene Wörter für dasselbe. – Das Biotop lebt nicht, die Biozönose besteht aus Lebewesen.
+  - ✗ Keiner, denn Totholz ist nur Abfall und gehört gar nicht zum Teich dazu. – Totholz ist Teil des Lebensraums, zum Beispiel als Versteck.
+  - ✓ Selin, der Stamm lebt nicht mehr, seine Pilze und Tiere aber schon. – Der Stamm gehört zum Biotop, seine Bewohner zur Biozönose.
+- Lösung: Selin, der Stamm lebt nicht mehr, seine Pilze und Tiere aber schon.
+- Erklärung: Frage immer: Lebt es jetzt? Wenn nein, gehört es zum Biotop.
 - Link: [../?via=tutor#biotop-fehler](../?via=tutor#biotop-fehler)
 
 ### Aufgabe sommer-trocken

@@ -42,7 +42,7 @@
 </details>
 <p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
 <p class="explainer-tutor-status" role="status" aria-live="polite"></p>
-<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧netz/nahrungsnetz/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"biologie-oekosysteme","page":{"id":"nahrungsnetz","title":"Das Nahrungsnetz","exercises":[{"id":"nur-pflanzenfresser","section":"uebung","numbered":false},{"id":"linse-faellt-aus","section":"uebung","numbered":false},{"id":"ohne-zersetzer","section":"uebung","numbered":false},{"id":"nur-fresser","section":"uebung","numbered":false}],"sections":["einstieg","erklaerung","uebung","rueckblick"]},"tutor":"netz/nahrungsnetz/tutor/","markdown":"netz/nahrungsnetz/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧netz/nahrungsnetz/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"biologie-oekosysteme","page":{"id":"nahrungsnetz","title":"Das Nahrungsnetz","exercises":[{"id":"nur-pflanzenfresser","section":"uebung","numbered":false},{"id":"linse-faellt-aus","section":"uebung","numbered":false},{"id":"ohne-zersetzer","section":"uebung","numbered":false},{"id":"frosch-faellt-aus","section":"uebung","numbered":false}],"sections":["einstieg","erklaerung","uebung","rueckblick"]},"tutor":"netz/nahrungsnetz/tutor/","markdown":"netz/nahrungsnetz/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
 
@@ -198,29 +198,41 @@
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"ohne-zersetzer","text":"Ein Teich wird fünf Jahre lang beobachtet. Laub, tote Pflanzen und tote Tiere werden nicht zerlegt, weil es keine Zersetzer gibt. Was passiert vermutlich?","explanation":"Pflanzen brauchen Mineralstoffe. Sie kommen aus dem Zerlegen von Totem zurück.","links":[],"type":"single-choice","options":[{"text":"Nichts, denn Pflanzen holen sich alles Nötige aus dem Wasser.","correct":false,"info":"Mineralstoffe im Wasser werden von den Pflanzen verbraucht und müssen nachkommen."},{"text":"Es gibt mehr Pflanzen, weil mehr Material auf dem Boden liegt.","correct":false,"info":"Tote Reste sind für Pflanzen nicht aufnehmbar, bevor sie zerlegt sind."},{"text":"Die Tiere fressen das Tote, und alles geht weiter wie bisher.","correct":false,"info":"Verbraucher fressen meist Lebendes. Totes zu Mineralstoffen zerlegen vor allem Pilze und Bakterien."},{"text":"Mineralstoffe bleiben im Toten gebunden. Pflanzen fehlen sie.","correct":true,"info":"Zersetzer geben Mineralstoffe zurück, ohne sie schließt sich der Kreislauf nicht."}]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/4" data-block-id="280bc92d" data-block-type="true-false" data-block-order="10">
-<div class="explainer-exercise explainer-question" id="nur-fresser">
+<div class="explainer-block" data-block="uebung/4" data-block-id="b6b985c0" data-block-type="single-choice" data-block-order="10">
+<div class="explainer-exercise explainer-question" id="frosch-faellt-aus">
 <p class="explainer-exercise-label">Aufgabe</p>
-<div class="question" id="frage-nur-fresser" data-id="nur-fresser" data-type="true-false">
+<div class="question" id="frage-frosch-faellt-aus" data-id="frosch-faellt-aus" data-type="single-choice">
 <form class="question-form" novalidate>
 <fieldset>
-<legend class="question-text">Selin sagt: Verschwindet eine Art aus dem Netz, kann ihre Beute zunehmen, und ihre Fresser verlieren Nahrung. Stimmt das?</legend>
-<label class="question-option"><input type="radio" name="frage-nur-fresser" value="true"> <span>Stimmt</span></label>
-<label class="question-option"><input type="radio" name="frage-nur-fresser" value="false"> <span>Stimmt nicht</span></label>
+<legend class="question-text">Der Teichfrosch verschwindet aus dem Netz, weil sein Teich austrocknet. Was ist vermutlich zu erwarten?</legend>
+<label class="question-option"><input type="radio" name="frage-frosch-faellt-aus" value="0"> <span>Schnecke und Libelle werden weniger, weil der Frosch sie vorher vor anderen beschützt hat.</span></label>
+<label class="question-option"><input type="radio" name="frage-frosch-faellt-aus" value="1"> <span>Schnecke und Libelle werden nicht mehr gefressen, der Reiher hat weniger Nahrung.</span></label>
+<label class="question-option"><input type="radio" name="frage-frosch-faellt-aus" value="2"> <span>Nur der Graureiher bemerkt es, Schnecke und Libelle bleiben ganz gleich wie vorher.</span></label>
+<label class="question-option"><input type="radio" name="frage-frosch-faellt-aus" value="3"> <span>Der Rotfuchs frisst nun Frösche und braucht dafür keine Enten mehr zu jagen.</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
-<p><strong>Richtige Antwort:</strong> Die Aussage stimmt.</p>
-<p class="question-explanation">Die Beute wird nicht mehr gefressen und kann zunehmen. Die Fresser haben eine Nahrungsquelle weniger. Die Folgen ziehen durch das ganze Netz.</p>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Schnecke und Libelle werden weniger, weil der Frosch sie vorher vor anderen beschützt hat.</strong></p><p>Der Frosch frisst sie, er schützt sie nicht.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Schnecke und Libelle werden nicht mehr gefressen, der Reiher hat weniger Nahrung.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Die Beute des Frosches kann zunehmen. Sein Fresser, der Reiher, verliert eine Nahrungsquelle.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Nur der Graureiher bemerkt es, Schnecke und Libelle bleiben ganz gleich wie vorher.</strong></p><p>Auch die Beute des Frosches spürt es, denn sie wird nicht mehr gefressen.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Der Rotfuchs frisst nun Frösche und braucht dafür keine Enten mehr zu jagen.</strong></p><p>Im Netz führt kein Pfeil vom Frosch zum Fuchs.</p></li>
+</ul>
+<p class="question-explanation">Fällt eine Art weg, trifft es ihre Beute und ihre Fresser.</p>
 </div>
 <p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
 </form>
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
-<p><strong>Richtige Antwort:</strong> Die Aussage stimmt.</p>
-<p class="question-explanation">Die Beute wird nicht mehr gefressen und kann zunehmen. Die Fresser haben eine Nahrungsquelle weniger. Die Folgen ziehen durch das ganze Netz.</p>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Schnecke und Libelle werden weniger, weil der Frosch sie vorher vor anderen beschützt hat.</strong></p><p>Der Frosch frisst sie, er schützt sie nicht.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Schnecke und Libelle werden nicht mehr gefressen, der Reiher hat weniger Nahrung.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Die Beute des Frosches kann zunehmen. Sein Fresser, der Reiher, verliert eine Nahrungsquelle.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Nur der Graureiher bemerkt es, Schnecke und Libelle bleiben ganz gleich wie vorher.</strong></p><p>Auch die Beute des Frosches spürt es, denn sie wird nicht mehr gefressen.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Der Rotfuchs frisst nun Frösche und braucht dafür keine Enten mehr zu jagen.</strong></p><p>Im Netz führt kein Pfeil vom Frosch zum Fuchs.</p></li>
+</ul>
+<p class="question-explanation">Fällt eine Art weg, trifft es ihre Beute und ihre Fresser.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"nur-fresser","text":"Selin sagt: Verschwindet eine Art aus dem Netz, kann ihre Beute zunehmen, und ihre Fresser verlieren Nahrung. Stimmt das?","explanation":"Die Beute wird nicht mehr gefressen und kann zunehmen. Die Fresser haben eine Nahrungsquelle weniger. Die Folgen ziehen durch das ganze Netz.","links":[],"type":"true-false","answer":true},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"frosch-faellt-aus","text":"Der Teichfrosch verschwindet aus dem Netz, weil sein Teich austrocknet. Was ist vermutlich zu erwarten?","explanation":"Fällt eine Art weg, trifft es ihre Beute und ihre Fresser.","links":[],"type":"single-choice","options":[{"text":"Schnecke und Libelle werden weniger, weil der Frosch sie vorher vor anderen beschützt hat.","correct":false,"info":"Der Frosch frisst sie, er schützt sie nicht."},{"text":"Schnecke und Libelle werden nicht mehr gefressen, der Reiher hat weniger Nahrung.","correct":true,"info":"Die Beute des Frosches kann zunehmen. Sein Fresser, der Reiher, verliert eine Nahrungsquelle."},{"text":"Nur der Graureiher bemerkt es, Schnecke und Libelle bleiben ganz gleich wie vorher.","correct":false,"info":"Auch die Beute des Frosches spürt es, denn sie wird nicht mehr gefressen."},{"text":"Der Rotfuchs frisst nun Frösche und braucht dafür keine Enten mehr zu jagen.","correct":false,"info":"Im Netz führt kein Pfeil vom Frosch zum Fuchs."}]},"rendered":{}}</script>
 </div>
 </div>
 </section>
@@ -271,7 +283,7 @@
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"biologie-oekosysteme","app":"Ökosysteme: Wer lebt hier und wie hängt alles zusammen?","root":"../../","repository":"lernapps/biologie-oekosysteme","revision":"827679c","page":{"title":"Das Nahrungsnetz","order":5}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"biologie-oekosysteme","app":"Ökosysteme: Wer lebt hier und wie hängt alles zusammen?","root":"../../","repository":"lernapps/biologie-oekosysteme","revision":"fd61051","page":{"title":"Das Nahrungsnetz","order":5}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

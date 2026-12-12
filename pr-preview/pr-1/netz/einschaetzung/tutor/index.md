@@ -58,7 +58,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A1: Aufgabe kette-ordnen der Seite „Nahrungsketten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A2: Aufgabe pfeil-lesen der Seite „Nahrungsketten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe loeffler-schnabel der Seite „Nahrungsketten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A4: Aufgabe nur-fresser der Seite „Das Nahrungsnetz“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A4: Aufgabe frosch-faellt-aus der Seite „Das Nahrungsnetz“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A5: Aufgabe ohne-zersetzer der Seite „Das Nahrungsnetz“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A6: Aufgabe algen-sauerstoff der Seite „Eingriffe des Menschen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A7: Aufgabe versiegelung-fall der Seite „Eingriffe des Menschen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

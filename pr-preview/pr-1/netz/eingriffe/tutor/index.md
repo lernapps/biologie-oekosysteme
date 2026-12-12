@@ -112,27 +112,28 @@ Du kannst beschreiben, wie ein Eingriff durch das Netz zieht, und du trennst Fak
 
 ### Aufgabe artenzahl-bach
 
-- Aufgabe: Eine Klasse zählt Tierarten an zwei Abschnitten desselben Baches. Abschnitt A ist naturnah mit Kurven, Steinen und Kiesbänken. Abschnitt B wurde begradigt. Um wie viele Arten ist es in B weniger als in A?
-- Antwortformat: eine Zahl eintippen (Arten)
-- Lösung: 12 Arten
-- Erklärung: 18 minus 6 sind 12 Arten weniger. Im glatten, überall gleich tiefen Bett fehlen Verstecke und ruhige Stellen. Darum leben dort weniger Arten.
-- Typische Fehler und was die App sagt:
-  - 6: Das ist die Artenzahl in B. Gefragt ist der Unterschied.
-  - 24: Das ist die Summe beider Abschnitte. Gefragt ist der Unterschied.
-  - 18: Das ist die Artenzahl in A. Gefragt ist der Unterschied.
+- Aufgabe: Eine Klasse zählt Tierarten an zwei Abschnitten eines Baches. Jona sagt, im begradigten Abschnitt B gebe es weniger Arten, also schade die Begradigung. Selin fragt zuerst etwas anderes. Was muss man wissen, bevor man A und B vergleicht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ob der Abschnitt A für Spaziergänger schöner aussieht als der Abschnitt B. – Aussehen ist eine Wertung. Für den Vergleich zählt, wie gezählt wurde.
+  - ✗ Ob in Abschnitt B mehr Fische leben als in Abschnitt A zusammen. – Das beantwortet die Frage nicht. Gefragt ist, ob die Zählung vergleichbar ist.
+  - ✓ Ob beide Abschnitte gleich lang und gleich weit gezählt wurden. – Wer länger oder auf mehr Strecke zählt, findet mehr Arten. Nur dann sind die Zahlen vergleichbar.
+  - ✗ Nichts, denn 18 ist größer als 6, und damit ist der Fall klar. – Eine Zahl allein beweist nichts, wenn die Zählung verschieden war.
+- Lösung: Ob beide Abschnitte gleich lang und gleich weit gezählt wurden.
+- Erklärung: Fakten brauchen eine faire Messung. Erst bei gleicher Zähldauer und Strecke sagt der Unterschied etwas über die Begradigung.
 - Link: [../?via=tutor#artenzahl-bach](../?via=tutor#artenzahl-bach)
 
 ### Aufgabe versiegelung-fall
 
-- Aufgabe: Neben einem Bach wird ein großer Parkplatz mit Asphalt gebaut. Nach starkem Regen steigt der Bach schneller und höher als früher. Was erklärt das am besten?
+- Aufgabe: Ein Bach hat nach demselben Regen an zwei Messstellen unterschiedliche Pegel. Was lässt sich aus der Tabelle schließen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Regen versickert nicht und läuft schnell in den Bach. – Weil der Boden versiegelt ist, versickert weniger Wasser.
-  - ✗ Der Asphalt gibt gespeichertes Wasser ab und füllt den Bach. – Asphalt enthält kein Wasser. Er lässt Regen nicht in den Boden.
-  - ✗ Weniger Fische im Bach lassen das Wasser nicht mehr abfließen. – Fische beeinflussen den Wasserstand nicht.
-  - ✗ Pflanzen am Ufer nehmen im Regen kein Wasser mehr auf. – Pflanzen bremsen und verdunsten Wasser, doch der entscheidende Unterschied ist der versiegelte Boden.
-- Lösung: Der Regen versickert nicht und läuft schnell in den Bach.
-- Erklärung: Versiegelte Flächen lassen Regen nicht versickern. Das Wasser läuft schnell ab und belastet den Bach.
+  - ✗ Unterhalb des Parkplatzes hat es mehr geregnet als unterhalb der Wiese, darum steigt der Bach dort stärker. – Beide haben dieselbe Regenmenge bekommen, 30 mm.
+  - ✗ Die Wiese gibt Wasser ab und lässt den Bach dort sehr viel schneller steigen als sonst. – Die Wiese lässt Regen versickern. Darum steigt der Bach dort langsamer.
+  - ✗ Der Bach ist unterhalb der Wiese viel tiefer und steigt darum weniger stark an. – Über die Tiefe sagt die Tabelle nichts. Sie zeigt nur den Anstieg.
+  - ✓ Der Bach steigt unter dem Parkplatz höher und schneller, Regen versickert dort nicht. – Versiegelte Flächen lassen Regen nicht in den Boden, er fließt rasch ab.
+- Lösung: Der Bach steigt unter dem Parkplatz höher und schneller, Regen versickert dort nicht.
+- Erklärung: Aus den Zahlen liest du nur den Unterschied. Der Grund dafür ist, dass Regen auf versiegelter Fläche schnell abfließt.
 - Link: [../?via=tutor#versiegelung-fall](../?via=tutor#versiegelung-fall)
 
 ### Aufgabe fakt-wertung
@@ -140,10 +141,10 @@ Du kannst beschreiben, wie ein Eingriff durch das Netz zieht, und du trennst Fak
 - Aufgabe: Mia und Jona streiten über Fischbesatz. Welche Sätze sind Fakten, die man prüfen kann? Wähle alle aus.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Karpfen fressen Kaulquappen und Libellenlarven. – Das lässt sich im Teich beobachten und zählen.
+  - ✓ Karpfen fressen Schnecken und Insektenlarven. – Das lässt sich im Teich beobachten und zählen.
   - ✗ Zu viele Karpfen schaden dem Teich. – „Schaden“ ist eine Wertung. Prüfbar ist nur, wie viele Karpfen es gibt und was sich ändert.
   - ✓ Nach dem Besatz gab es im Teich weniger Libellenlarven als vorher. – Das lässt sich durch Zählen prüfen.
   - ✓ Im Teich leben 40 Karpfen. – Das lässt sich fangen und zählen.
-- Lösung: Karpfen fressen Kaulquappen und Libellenlarven.; Nach dem Besatz gab es im Teich weniger Libellenlarven als vorher.; Im Teich leben 40 Karpfen.
+- Lösung: Karpfen fressen Schnecken und Insektenlarven.; Nach dem Besatz gab es im Teich weniger Libellenlarven als vorher.; Im Teich leben 40 Karpfen.
 - Erklärung: Fakten lassen sich beobachten oder zählen. Wertungen sagen, was jemand gut oder schlecht findet.
 - Link: [../?via=tutor#fakt-wertung](../?via=tutor#fakt-wertung)

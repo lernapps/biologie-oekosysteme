@@ -126,10 +126,15 @@ Interaktiv: Das Netzbild enthält vier Karten von Pflanzen: Wasserlinse, Seerose
 
 ### Aufgabe fehler-schluessel
 
-- Aufgabe: Jona baut einen Schlüssel für Schilf und Rohrkolben. Seine erste Frage lautet: „Ist die Pflanze groß?“ Selin schlägt vor, stattdessen zu fragen: „Trägt sie oben einen braunen Kolben?“ Ist Selins Frage besser?
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Selins Frage ist besser. Jeder schätzt „groß“ anders, und eine junge Pflanze ist noch klein. Ein junges Schilf würde als Rohrkolben bestimmt. Der Kolben ist ein festes Merkmal, das du sofort siehst.
+- Aufgabe: Jona baut einen Schlüssel für drei Arten. Frage 1: Ist die Pflanze größer als ein Meter? Ja: Schilf. Nein: weiter zu Frage 2. Frage 2: Schwimmt sie auf dem Wasser? Ja: Seerose. Nein: Wasserlinse. Welcher Fehler steckt im Schlüssel?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Frage 2 ist falsch, denn auch die Wasserlinse schwimmt auf dem Wasser, nicht nur die Seerose. – Das stimmt, aber Frage 2 allein lässt sich retten. Der Hauptfehler liegt in Frage 1.
+  - ✗ Ein Schlüssel darf nur Fragen mit Zahlen enthalten und keine Fragen nach dem Standort. – Gute Fragen fragen nach festen, sichtbaren Merkmalen, nicht nach Zahlen.
+  - ✗ Es fehlt die Frage nach der Farbe der Blüten, die man im Sommer gut sehen kann. – Die Blütenfarbe ist als Merkmal schlecht, denn sie hängt von der Jahreszeit ab.
+  - ✓ Frage 1 fragt nach der Größe, aber junge Pflanzen sind klein. – Ein junges Schilf wäre kleiner als ein Meter und käme zu Frage 2.
+- Lösung: Frage 1 fragt nach der Größe, aber junge Pflanzen sind klein.
+- Erklärung: Auch Frage 2 hat einen Fehler. Doch Frage 1 zeigt den Grundfehler. Feste, sichtbare Merkmale machen einen Schlüssel verlässlich.
 - Link: [../?via=tutor#fehler-schluessel](../?via=tutor#fehler-schluessel)
 
 ### Aufgabe luftkanaele

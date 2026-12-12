@@ -74,7 +74,7 @@ Der Hallimasch hat keinen Pfeil. Von jedem Lebewesen führt nach seinem Tod ein 
 
 - Aufgabe `ohne-zersetzer` (unten)
 
-- Aufgabe `nur-fresser` (unten)
+- Aufgabe `frosch-faellt-aus` (unten)
 
 ### Das hast du geschafft
 
@@ -119,10 +119,15 @@ Du kannst ein Nahrungsnetz lesen und sagen, was ein Wegfall bedeutet. Auf der n�
 - Erklärung: Pflanzen brauchen Mineralstoffe. Sie kommen aus dem Zerlegen von Totem zurück.
 - Link: [../?via=tutor#ohne-zersetzer](../?via=tutor#ohne-zersetzer)
 
-### Aufgabe nur-fresser
+### Aufgabe frosch-faellt-aus
 
-- Aufgabe: Selin sagt: Verschwindet eine Art aus dem Netz, kann ihre Beute zunehmen, und ihre Fresser verlieren Nahrung. Stimmt das?
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Die Beute wird nicht mehr gefressen und kann zunehmen. Die Fresser haben eine Nahrungsquelle weniger. Die Folgen ziehen durch das ganze Netz.
-- Link: [../?via=tutor#nur-fresser](../?via=tutor#nur-fresser)
+- Aufgabe: Der Teichfrosch verschwindet aus dem Netz, weil sein Teich austrocknet. Was ist vermutlich zu erwarten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Schnecke und Libelle werden weniger, weil der Frosch sie vorher vor anderen beschützt hat. – Der Frosch frisst sie, er schützt sie nicht.
+  - ✓ Schnecke und Libelle werden nicht mehr gefressen, der Reiher hat weniger Nahrung. – Die Beute des Frosches kann zunehmen. Sein Fresser, der Reiher, verliert eine Nahrungsquelle.
+  - ✗ Nur der Graureiher bemerkt es, Schnecke und Libelle bleiben ganz gleich wie vorher. – Auch die Beute des Frosches spürt es, denn sie wird nicht mehr gefressen.
+  - ✗ Der Rotfuchs frisst nun Frösche und braucht dafür keine Enten mehr zu jagen. – Im Netz führt kein Pfeil vom Frosch zum Fuchs.
+- Lösung: Schnecke und Libelle werden nicht mehr gefressen, der Reiher hat weniger Nahrung.
+- Erklärung: Fällt eine Art weg, trifft es ihre Beute und ihre Fresser.
+- Link: [../?via=tutor#frosch-faellt-aus](../?via=tutor#frosch-faellt-aus)
