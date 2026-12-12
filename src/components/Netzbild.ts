@@ -2,7 +2,7 @@
 // Pfeilrichtung: von = wird gefressen, nach = frisst. Die Spitze zeigt zum Fresser; Stoffe und Energie gehen mit.
 // TODO(app-templates #405): Pfeilstil (Farbe, Form) nach der Festlegung des Kreislauf-/Netzpfeils anpassen (Prop `pfeilStil`).
 
-export type Rolle = "erzeuger" | "verbraucher" | "zersetzer";
+export type Rolle = "erzeuger" | "verbraucher" | "zersetzer" | "biotop";
 
 export interface Knoten {
   id: string;

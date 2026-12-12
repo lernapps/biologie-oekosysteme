@@ -1,0 +1,166 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Biotop und Biozönose
+description: "Beschreiben, was ein Ökosystem ist: Biotop und Biozönose am Teich und an anderen Orten."
+competencies: [oekosystem-grundbegriffe]
+blocks:
+  - type: section
+    id: einstieg
+    title: Alles, was am Teich ist
+    blocks:
+      - type: text
+        text: |
+          Du kannst nach dieser Seite sagen, was zu einem Ökosystem gehört und was nicht lebt. Du kennst jetzt viele Arten am Teich. Aber am Teich ist noch mehr als Pflanzen und Tiere.
+
+          Frau Berg bittet: „Schreibt alles auf, was ihr am Teich seht.“ Mia macht zwei Spalten: „lebt“ und „lebt nicht“. Sieh dir das Foto an und überlege, was in welche Spalte käme.
+      - type: figure
+        image: images/schilf.jpg
+        alt: "Ein Teichufer. Im Vordergrund steht hohes Schilf, dahinter sind Bäume. Zwischen dem Schilf liegt Wasser, darüber ist der Himmel bewölkt."
+        caption: Das Ufer des Teichs am Waldrand. Mia schreibt alles auf, was sie sieht.
+        source: https://www.inaturalist.org/observations/412205491
+        author: Katrin Simon
+        licence: CC-BY-4.0
+  - type: section
+    id: erklaerung
+    title: Lebensraum und Lebensgemeinschaft
+    blocks:
+      - type: text
+        text: |
+          Ein **Ökosystem** ist ein Ort mit allem, was dort lebt und was dort ist. Es hat zwei Teile:
+
+          - Das **Biotop** ist der Lebensraum, also alles, was nicht lebt: Wasser, Boden, Licht, Wärme, Luft, Steine und Totholz.
+          - Die **Biozönose** ist die Lebensgemeinschaft, also alle Lebewesen: Pflanzen, Tiere, Pilze und Bakterien.
+
+          Beide gehören zusammen, denn das Biotop bestimmt, welche Lebewesen dort leben können. Ein Ökosystem kann groß oder klein sein: ein Wald, ein Teich oder nur ein Baumstumpf.
+      - type: definition
+        term: Biotop
+        explanation: Der Lebensraum. Alles, was dort nicht lebt, zum Beispiel Wasser, Boden und Licht.
+      - type: definition
+        term: Biozönose
+        explanation: Die Lebensgemeinschaft. Alle Lebewesen an einem Ort.
+      - type: definition
+        term: Ökosystem
+        explanation: Biotop und Biozönose zusammen. Es ist ein Ort mit allem, was dort ist und lebt.
+      - type: text
+        text: |
+          Beim Teich hat jeder Teil des Biotops eine Aufgabe für die Biozönose:
+
+          - **Wasser:** Es füllt das Becken. Weil Wasser Stoffe löst, nehmen Pflanzen und Algen Mineralstoffe daraus auf, und Tiere schwimmen darin.
+          - **Licht:** Es kommt von oben. Weil Blattgrün Licht braucht, wachsen Pflanzen nur dort, wo Licht hinkommt.
+          - **Schlamm am Grund:** Er ist weich. Weil die Wurzeln der Seerose darin Halt finden, bleibt sie an ihrem Platz.
+          - **Totholz und Steine:** Sie sind hart und haben Ritzen. Weil Tiere sich darin verstecken, finden sie Schutz.
+          Ein Vergleich mit einem Haus passt nur zum Wohnen. Das Biotop ändert sich, ein Haus nicht von allein.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: multiple-choice
+        id: biozoenose-funde
+        text: Selin schreibt ihre Funde vom Teich auf. Welche gehören zur Biozönose? Wähle alle aus.
+        options:
+          - text: Der Schlamm am Grund
+            correct: false
+            info: Schlamm lebt nicht, er gehört zum Biotop. Die Tiere und Pilze im Schlamm gehören zur Biozönose.
+          - text: Ein Teichfrosch am Ufer
+            correct: true
+            info: Der Frosch ist ein Lebewesen.
+          - text: Ein Blatt, das tot auf dem Grund liegt
+            correct: false
+            info: Das Blatt lebt nicht mehr und zählt zum Biotop, solange es nur daliegt.
+          - text: Ein Hallimasch am Totholz
+            correct: true
+            info: Pilze sind Lebewesen und gehören zur Biozönose.
+          - text: Das Sonnenlicht auf dem Wasser
+            correct: false
+            info: Licht lebt nicht. Es gehört zum Biotop.
+          - text: Grüne Fäden im Wasser, die Algen sind
+            correct: true
+            info: Algen sind Lebewesen.
+        explanation: "Die Biozönose besteht nur aus Lebewesen. Was nicht mehr oder noch nie gelebt hat, gehört zum Biotop."
+      - type: single-choice
+        id: biotop-wiese
+        text: Die Klasse besucht danach eine Wiese mit einem kleinen Bach. Welche Antwort nennt nur Teile des Biotops der Wiese?
+        options:
+          - text: Gras, Blumen und Hummeln
+            correct: false
+            info: Das sind Lebewesen, sie gehören zur Biozönose.
+          - text: Boden, Sonnenlicht, Regen, Wärme und das Wasser des Baches
+            correct: true
+            info: Nichts davon lebt, alles gehört zum Lebensraum.
+          - text: Mäuse, Boden und Wasser
+            correct: false
+            info: Mäuse sind Lebewesen. Boden und Wasser gehören zum Biotop.
+          - text: Alle Pflanzen und der Boden
+            correct: false
+            info: Die Pflanzen sind Lebewesen und gehören zur Biozönose.
+        explanation: "Das Biotop erkennst du daran, dass nichts darin lebt. Dazu gehört auch der Bach, solange du das Wasser selbst meinst und nicht die Fische."
+      - type: single-choice
+        id: biotop-fehler
+        text: "Jona sagt: „Das Biotop ist nur das Wasser des Teichs. Alles andere ist die Biozönose.“ Was stimmt?"
+        options:
+          - text: Jona hat recht, denn das Wasser ist der Lebensraum der Tiere.
+            correct: false
+            info: Das Wasser ist ein Teil des Biotops, aber nicht das ganze Biotop.
+          - text: Zum Biotop gehört alles Nicht-Lebende am Ort, auch Boden, Licht und Steine. Die Biozönose besteht nur aus Lebewesen.
+            correct: true
+            info: Beides zusammen ist das Ökosystem.
+          - text: Das Biotop sind die Tiere, die Biozönose sind die Pflanzen.
+            correct: false
+            info: Tiere und Pflanzen sind beide Lebewesen und gehören zur Biozönose.
+          - text: Biotop und Biozönose sind zwei Wörter für dasselbe.
+            correct: false
+            info: Das Biotop lebt nicht, die Biozönose besteht aus Lebewesen.
+        explanation: "Wer Biotop und Biozönose verwechselt, fragt am besten: Lebt es oder nicht?"
+      - type: single-choice
+        id: sommer-trocken
+        text: "Im heißen Sommer sinkt das Wasser im Teich, und die Flachwasserzone fällt trocken. Was ändert sich vermutlich in der Biozönose?"
+        options:
+          - text: Nichts, denn die Lebewesen sind unabhängig vom Wasser.
+            correct: false
+            info: Wasser gehört zum Biotop, und das Biotop bestimmt, wer leben kann.
+          - text: Es gibt vermutlich weniger Wasserpflanzen und Wassertiere, weil ihr Lebensraum kleiner wird.
+            correct: true
+            info: Fällt ein Teil des Biotops weg, finden dort weniger Arten, was sie brauchen.
+          - text: Es kommen mehr Wassertiere, weil sie näher zusammenrücken.
+            correct: false
+            info: Näher zusammen heißt nicht mehr Tiere. Weniger Raum und weniger Wasser bedeuten weniger Leben.
+          - text: Die Biozönose wird zum Biotop.
+            correct: false
+            info: Lebewesen werden nicht zum Biotop, wenn sich der Ort ändert.
+        explanation: "Biotop und Biozönose hängen zusammen. Ändert sich das Biotop, ändert sich meist auch, wer dort leben kann."
+      - type: matching
+        id: biotop-aufgabe
+        text: "Was bedeutet dieser Teil des Biotops für die Lebewesen am Teich? Verbinde."
+        pairs:
+          - { left: Licht, right: "Pflanzen können Traubenzucker herstellen" }
+          - { left: Schlamm, right: Wurzeln der Seerose finden Halt }
+          - { left: Totholz, right: Tiere finden ein Versteck }
+          - { left: Wasser, right: Algen nehmen Mineralstoffe daraus auf }
+        explanation: Jeder Teil des Biotops hat eine Aufgabe für die Biozönose.
+  - type: section
+    id: rueckblick
+    title: Das hast du geschafft
+    blocks:
+      - type: text
+        text: Das Netzbild zeigt jetzt, was lebt und was nicht lebt. Die Lebewesen sind farbig, das Biotop ist grau und gestrichelt. Als Nächstes fragst du, wer von wem lebt.
+      - type: vue-component
+        component: Netzbild
+        props:
+          titel: Das Netzbild mit Biotop und Biozönose
+          hoehe: 200
+          knoten:
+            - { id: wasser, name: Wasser, rolle: biotop, x: 0, y: 0 }
+            - { id: licht, name: Licht, rolle: biotop, x: 100, y: 0 }
+            - { id: schlamm, name: Schlamm, rolle: biotop, x: 0, y: 34 }
+            - { id: totholz, name: Totholz, rolle: biotop, x: 100, y: 34 }
+            - { id: seerose, name: Seerose, rolle: erzeuger, x: 0, y: 70 }
+            - { id: ente, name: Stockente, rolle: verbraucher, x: 100, y: 70 }
+            - { id: hallimasch, name: Hallimasch, rolle: zersetzer, x: 50, y: 100 }
+          pfeile: []
+          erzeuger: Erzeuger
+          verbraucher: Verbraucher
+          zersetzer: Zersetzer
+          biotop: Biotop, nicht lebend
+          pfeilListe: Die Pfeile als Liste
+          pfeilText: "{von} wird gefressen von {nach}."
+        nojs: |
+          Das Netzbild trennt Biotop und Biozönose. Grau und gestrichelt (Biotop): Wasser, Licht, Schlamm, Totholz. Farbig (Biozönose): Seerose (Erzeuger), Stockente (Verbraucher), Hallimasch (Zersetzer). Pfeile gibt es noch nicht.

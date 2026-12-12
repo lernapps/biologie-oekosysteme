@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wer lebt hier?
 summary: Du bestimmst Pflanzen und Tiere am Teich mit einem Bestimmungsschlüssel und beschreibst den Teich als Ökosystem.
-pages: [wiederholung, pflanzen-bestimmen, tiere-bestimmen]
+pages: [wiederholung, pflanzen-bestimmen, tiere-bestimmen, biotop-biozoenose]

@@ -6,7 +6,13 @@ const props = defineProps<{
   /** Titel des Bildes für Screenreader. */
   titel: string;
   /** Die Karten: Name, Rolle und Platz (x, y in Prozent). */
-  knoten: { id: string; name: string; rolle: "erzeuger" | "verbraucher" | "zersetzer"; x: number; y: number }[];
+  knoten: {
+    id: string;
+    name: string;
+    rolle: "erzeuger" | "verbraucher" | "zersetzer" | "biotop";
+    x: number;
+    y: number;
+  }[];
   /** Pfeile von der Art, die gefressen wird, zu der, die frisst. */
   pfeile: { von: string; nach: string }[];
   /** Höhe der Zeichenfläche in Pixel (Breite ist 360). */
@@ -15,6 +21,8 @@ const props = defineProps<{
   erzeuger: string;
   verbraucher: string;
   zersetzer: string;
+  /** Name der Rolle „Biotop“ (Nicht-Lebendes), nur wenn solche Karten vorkommen. */
+  biotop?: string;
   /** Vorlage je Pfeil für die Liste unter dem Bild: {von} und {nach}. */
   pfeilText: string;
   /** Überschrift der Pfeilliste. */
@@ -124,6 +132,9 @@ function schalte(id: string) {
     <ul class="legende">
       <li><span class="zeichen erzeuger" aria-hidden="true"></span>{{ erzeuger }}</li>
       <li><span class="zeichen verbraucher" aria-hidden="true"></span>{{ verbraucher }}</li>
+      <li v-if="knoten.some((k) => k.rolle === 'biotop')">
+        <span class="zeichen biotop" aria-hidden="true"></span>{{ biotop }}
+      </li>
       <li v-if="knoten.some((k) => k.rolle === 'zersetzer')">
         <span class="zeichen zersetzer" aria-hidden="true"></span>{{ zersetzer }}
       </li>
@@ -233,6 +244,11 @@ function schalte(id: string) {
 }
 .zeichen.verbraucher {
   background: #ffd29a;
+  border-radius: 2px;
+}
+.zeichen.biotop {
+  background: #d9dee3;
+  border-style: dashed;
   border-radius: 2px;
 }
 .zeichen.zersetzer {
