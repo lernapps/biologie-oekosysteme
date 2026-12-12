@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 1 }
+failedChecks: { app-content-guide: 1, checks-pass: 2 }
 ---
 
 # Plan: biologie-oekosysteme, first version
@@ -190,7 +190,7 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-explainer`.
 - [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in

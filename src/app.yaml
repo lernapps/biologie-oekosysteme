@@ -1,10 +1,9 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: biologie/umwelt
+title: "Ökosysteme: Wer lebt hier und wie hängt alles zusammen?"
+intro: |
+  Die Klasse 6b besucht mit Frau Berg einen Teich am Waldrand. Jona, Selin und Mia haben Lupe, Notizheft und einen Zählbogen dabei. Du begleitest sie.
+  Du bestimmst, wer am Teich lebt, und trägst jede Art als Karte in ein **Netzbild** ein. Das Netzbild wächst von Seite zu Seite: erst die Arten, dann die Pfeile, die zeigen, wer von wem lebt, am Ende ein Eingriff des Menschen.
 languages: [de]
-chapters: [thema]
+chapters: [netz]

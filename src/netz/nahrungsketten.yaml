@@ -1,0 +1,185 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Nahrungsketten
+description: "Eine Nahrungskette am Teich aufstellen und jedem Lebewesen seine Rolle geben: Erzeuger, Verbraucher oder Zersetzer."
+competencies: [nahrungsbeziehungen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer frisst hier was?
+    blocks:
+      - type: text
+        text: |
+          Du kannst nach dieser Seite eine Nahrungskette vom Teich aufstellen und jedem Lebewesen seine Rolle geben.
+
+          Mia schaut am Teichrand genau hin und schreibt auf, was sie sieht.
+      - type: figure
+        image: images/ente-wasserlinse.jpg
+        alt: "Eine dunkle Ente schwimmt auf einem grünen Teppich aus winzigen Pflanzen. Sie hat den Kopf ins Wasser getaucht, nur der Hinterleib mit den Füßen ragt heraus."
+        caption: "Mias erste Beobachtung: Die Ente taucht den Kopf in den grünen Teppich. Der Teppich besteht aus Wasserlinsen, das sind winzige Wasserpflanzen."
+        source: https://www.inaturalist.org/observations/31016755
+        author: agujaceratops
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Dann sieht Mia am Ufer einen Rotfuchs, der zu den Enten schaut. Sie notiert:
+
+          *Wasserlinse, Ente, Fuchs: Wer hat etwas von wem?*
+  - type: section
+    id: erklaerung
+    title: So hängen die Lebewesen zusammen
+    blocks:
+      - type: section
+        id: kette
+        title: Eine Kette aus Fressen und Gefressenwerden
+        blocks:
+          - type: text
+            text: |
+              Jedes Lebewesen braucht Nahrung für Stoffe zum Wachsen und Energie zum Leben. Eine **Nahrungskette** zeigt, wer wen frisst: Die Wasserlinse wird von der Ente gefressen, die Ente vom Fuchs.
+
+              Zwischen die Arten kommt ein **Pfeil**. Er heißt „wird gefressen von“ und zeigt zum Fresser, denn Stoffe und Energie wandern in diese Richtung. Der Pfeil zeigt also nicht auf die Beute.
+          - type: vue-component
+            component: Netzbild
+            props:
+              titel: Nahrungskette am Teich
+              hoehe: 220
+              knoten:
+                - { id: linse, name: Wasserlinse, rolle: erzeuger, x: 50, y: 4 }
+                - { id: ente, name: Stockente, rolle: verbraucher, x: 50, y: 50 }
+                - { id: fuchs, name: Rotfuchs, rolle: verbraucher, x: 50, y: 96 }
+              pfeile:
+                - { von: linse, nach: ente }
+                - { von: ente, nach: fuchs }
+              erzeuger: Erzeuger
+              verbraucher: Verbraucher
+              zersetzer: Zersetzer
+              pfeilListe: Die Pfeile als Liste
+              pfeilText: "{von} wird gefressen von {nach}."
+            nojs: |
+              Nahrungskette am Teich mit drei Karten untereinander: Wasserlinse (Erzeuger), Stockente (Verbraucher), Rotfuchs (Verbraucher). Zwei Pfeile: Die Wasserlinse wird von der Stockente gefressen, die Stockente vom Rotfuchs.
+      - type: section
+        id: rollen
+        title: Drei Rollen, jede mit eigenem Bau
+        blocks:
+          - type: text
+            text: |
+              Jedes Lebewesen hat eine Rolle. Zu ihr gehört ein Bau, der zur Aufgabe passt.
+          - type: text
+            text: |
+              - **Erzeuger:** Grüne Blätter mit Blattgrün. Aufgabe: Mit Licht stellen sie aus Wasser und Kohlenstoffdioxid Traubenzucker her (Fotosynthese). Weil das Blattgrün das Licht auffängt, können nur sie Nahrung aus Licht bauen, darum beginnt jede Kette mit einem Erzeuger.
+              - **Verbraucher:** Sie haben kein Blattgrün und müssen fressen. Ihr Bau passt zu ihrer Nahrung. Die Ente hat einen breiten, flachen Schnabel mit feinen Rändern, weil sie damit Wasserlinsen aus dem Wasser seiht. Der Fuchs hat lange, spitze Eckzähne, weil er damit Beute festhält und tötet.
+              - **Zersetzer:** Sie leben von Totem, zum Beispiel von Laub und Holz. Pilze bestehen aus feinen Fäden. Weil die Fäden überall ins tote Holz wachsen, kommen sie an viel Nahrung. Dabei zerlegen sie es und geben Mineralstoffe an den Boden zurück, die Pflanzen wieder aufnehmen.
+          - type: text
+            text: Das Sieb passt nur zur Aufgabe des Schnabels. Der Schnabel lebt und wächst, ein Sieb nicht.
+          - type: figure
+            image: images/rotfuchs.jpg
+            alt: "Ein junger Rotfuchs sitzt zwischen Gras und Laub und schaut zur Kamera. Das Fell ist rotbraun, die Ohren sind groß und spitz."
+            caption: Ein Rotfuchs ist ein Verbraucher. Sein Gebiss passt zu Fleisch als Nahrung.
+            source: https://www.inaturalist.org/observations/408993564
+            author: Kai Löhr
+            licence: CC-BY-4.0
+          - type: figure
+            image: images/hallimasch.jpg
+            alt: "Mehrere honigbraune Pilze mit Hut und Stiel wachsen aus einem morschen Baumstamm. Die Hüte sind schuppig."
+            caption: Der Hallimasch ist ein Zersetzer. Seine Fäden stecken im Holz.
+            source: https://www.inaturalist.org/observations/320882290
+            author: Heiko Weber
+            licence: CC-BY-4.0
+          - type: definition
+            term: Erzeuger
+            explanation: "Lebewesen mit Blattgrün, das Traubenzucker herstellt. Auch: Produzent."
+          - type: definition
+            term: Verbraucher
+            explanation: "Lebewesen, das andere Lebewesen frisst. Auch: Konsument."
+          - type: definition
+            term: Zersetzer
+            explanation: "Lebewesen, das von Totem lebt und es in Mineralstoffe zerlegt, zum Beispiel Pilze. Auch: Destruent."
+          - type: definition
+            term: Nahrungskette
+            explanation: Eine Reihe von Lebewesen, bei der jedes vom nächsten gefressen wird.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: ordering
+        id: kette-ordnen
+        text: "Jona sieht, wie eine Libellenlarve eine Kaulquappe packt. Selin sieht Kaulquappen, die Algen von einem Stein raspeln. Mia sieht einen Teichfrosch, der nach der Libellenlarve schnappt. Ordne die Kette in der Richtung der Pfeile, vom Erzeuger zum Endverbraucher."
+        items:
+          - Alge
+          - Kaulquappe
+          - Libellenlarve
+          - Teichfrosch
+        explanation: Die Pfeile laufen zum Fresser. Die Alge ist der Erzeuger, die anderen drei sind Verbraucher.
+      - type: single-choice
+        id: pfeil-richtung
+        text: "Jona setzt einen Pfeil vom Rotfuchs zur Stockente. Er sagt: „Der Fuchs geht auf die Ente los, also zeigt der Pfeil auf die Ente.“ Stimmt das?"
+        options:
+          - text: Ja, der Pfeil zeigt dorthin, wo der Angriff hingeht.
+            correct: false
+            info: So zeigt ein Pfeil im Comic. In der Nahrungskette zeigt er den Weg der Stoffe.
+          - text: Ja, denn der Fuchs ist stärker und steht darum vorn in der Kette.
+            correct: false
+            info: Stärke entscheidet nicht. Es zählt, wer von wem gefressen wird.
+          - text: Nein, der Pfeil muss von der Ente zum Fuchs zeigen, denn Stoffe und Energie gehen von der Ente zum Fuchs.
+            correct: true
+            info: Der Pfeil heißt „wird gefressen von“ und zeigt zum Fresser.
+          - text: Nein, der Pfeil muss weg, weil Füchse im Teich keine Rolle spielen.
+            correct: false
+            info: Auch Tiere am Ufer gehören dazu, wenn sie vom Teich leben.
+        explanation: Die Energie steckt in der Nahrung und wandert vom Gefressenen zum Fresser. Diesen Weg zeigt der Pfeil.
+      - type: multiple-choice
+        id: erzeuger-wahl
+        text: Selin zählt am Teich. Welche ihrer Funde sind Erzeuger? Wähle alle aus.
+        options:
+          - text: Hallimasch am Totholz
+            correct: false
+            info: Pilze sind keine Pflanzen. Sie haben kein Blattgrün und sind Zersetzer.
+          - text: Seerose mit Schwimmblättern
+            correct: true
+            info: Die grünen Blätter der Seerose fangen Licht und stellen Traubenzucker her.
+          - text: Fadenalge im Wasser
+            correct: true
+            info: Auch Algen haben Blattgrün, obwohl sie keine Blätter haben.
+          - text: Wasserfloh im Wasser
+            correct: false
+            info: Der Wasserfloh ist ein Tier und ein Verbraucher.
+        explanation: Erzeuger erkennst du am Blattgrün. Pilze und Tiere haben keins.
+      - type: single-choice
+        id: zersetzer-ast
+        text: Am Ufer liegt ein abgebrochener Ast. Selin legt im Frühling einen Stein daneben. Nach zwei Jahren ist der Ast weich und krümelig, darunter ist dunkle Erde. Was ist geschehen?
+        options:
+          - text: Der Regen hat das Holz in dieser Zeit aufgelöst.
+            correct: false
+            info: Regen löst Holz nicht auf. Ohne Zersetzer bleibt es lange liegen.
+          - text: Pilze und andere Zersetzer haben das Holz zerlegt. Die Stoffe stehen den Pflanzen wieder zur Verfügung.
+            correct: true
+            info: Zersetzer zerlegen Totes in Mineralstoffe. Pflanzen nehmen sie wieder auf.
+          - text: Das Holz ist verdunstet wie Wasser.
+            correct: false
+            info: Holz verdunstet nicht. Es wird zerlegt.
+          - text: Die Ente hat das Holz gefressen.
+            correct: false
+            info: Enten fressen kein Holz. Ihr Schnabel seiht Wasser.
+        explanation: "Tote Pflanzen und Tiere verschwinden nicht von allein. Zersetzer schließen den Kreislauf: Aus Totem werden Mineralstoffe, aus denen Pflanzen wachsen."
+      - type: single-choice
+        id: schnabel-bau
+        text: "Mia sieht zwei Wasservögel. Vogel X hat einen langen, spitzen Schnabel mit scharfen Rändern und einen langen Hals. Vogel Y hat einen breiten, flachen Schnabel mit feinen Lamellen. Was passt zur Nahrung?"
+        options:
+          - text: X fängt Fische, Y seiht kleine Pflanzen und Tiere aus dem Wasser.
+            correct: true
+            info: Der spitze Schnabel hält Fische fest, die feinen Lamellen halten kleine Nahrung zurück.
+          - text: X seiht kleine Pflanzen aus dem Wasser, Y fängt Fische.
+            correct: false
+            info: Das ist umgekehrt. Ein flacher Schnabel greift keine Fische, ein spitzer seiht nicht.
+          - text: Beide fangen Fische, denn alle Wasservögel fressen Fisch.
+            correct: false
+            info: Viele Wasservögel fressen Pflanzen, zum Beispiel Wasserlinsen.
+          - text: Die Schnabelform sagt nichts über die Nahrung.
+            correct: false
+            info: Das Gegenteil stimmt. Der Bau des Schnabels passt zur Nahrung.
+        explanation: Vom Bau kannst du auf die Aufgabe schließen. Spitzer Schnabel greift, flacher Schnabel mit feinen Rändern seiht.
+  - type: section
+    id: rueckblick
+    title: Das hast du geschafft
+    blocks:
+      - type: text
+        text: Du kannst eine Nahrungskette aufstellen und jedem Lebewesen seine Rolle geben. Im echten Teich fressen die meisten Tiere mehr als eine Art. Dann reicht eine Kette nicht. Das kommt als Nächstes.

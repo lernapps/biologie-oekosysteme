@@ -58,3 +58,11 @@ Klexikon (CC BY-SA 4.0: Ökosystem, Biotop, Nahrungskette, Teich, Dünger), BfN/
 3. Netzbild mit höherem `stufe` weiterführen (Kap. 3: Messwerte, Kap. 5: neue Pfeiltypen, Kap. 6: Energiepfeile).
 4. Struktur-Funktion-Tabelle ergänzen, Übungen nach den Mustern, Selbsteinschätzung des Kapitels.
 5. `npx --no -- lernapps check`, Seiten bei 360 und 1280 px ansehen, Prüfer (Lernende und Fach), commit.
+
+## Rules learned from mistakes
+
+- Netzbild: Die Spitze des Pfeils zeigt zum Fresser („wird gefressen von“). Jede Seite, die Pfeile zeigt, sagt es im Text (Fehlvorstellung: Pfeil zeigt zum Angegriffenen).
+- Vergleiche (Sieb, Verpackung) immer mit dem Hinweis, wo sie nicht passen.
+- Eine Seite hat höchstens 350 Wörter Lesetext und 350 Wörter in Übungen und Rückmeldungen (`explainer-text-load`).
+- Artenfotos von iNaturalist: `author` mit Klarnamen oder Nutzername, Quelle ist die Beobachtungs-URL, `licence` CC-BY-4.0 / CC-BY-SA-4.0 / CC0-1.0, Bild höchstens 1024 px (large), unter 300 kB.
+- Der Einstieg verrät keinen Zusammenhang, den die Seite erst erklärt.
