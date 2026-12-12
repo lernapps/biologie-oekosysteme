@@ -259,12 +259,12 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Code; Checkpoints Recherche, Plan und Musterseite bestanden. Veröffentlichen gemeldet, vom Orchestrator mit vier Auflagen zurückgegeben (Steckbrief und Stoffpfeile, Netzbild in Kapitel 2, Fachquellen, leichte Übungen). Auflagen umgesetzt, neue Meldung folgt.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Vier Antworten des Orchestrators (Plan, Musterseite, Veröffentlichen mit Auflagen) und eine Mitteilung des Menschen („Weiter“).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+Figuren der Klasse 6b (Jona, Selin, Mia, Frau Berg); Kette Wasserlinse, Stockente, Rotfuchs, weil Fische und Libellenlarven bei iNaturalist nicht in brauchbarer Qualität zu finden waren; Symbole für den Zersetzer-Kasten (braunes Blatt, Raute); Tierkarte ohne Feld „Rolle“ (die Rollen kommen erst in Kapitel 2); Fakten zu Versiegelung, Düngung und Begradigung nur teilweise durch Wikipedia, Klexikon, UBA und BfN belegt.

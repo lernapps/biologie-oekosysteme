@@ -53,7 +53,6 @@ blocks:
               - **Körperbedeckung:** Federn
               - **Fortbewegung:** schwimmen, fliegen
               - **Nahrung:** Pflanzen, kleine Tiere
-              - **Rolle:** Verbraucher
       - type: example
         title: Die Tierkarte der Teichfrosch
         blocks:
@@ -73,7 +72,6 @@ blocks:
               - **Körperbedeckung:** glatte, feuchte Haut
               - **Fortbewegung:** springen, schwimmen
               - **Nahrung:** Insekten, Schnecken
-              - **Rolle:** Verbraucher
       - type: example
         title: Die Tierkarte der Graureiher
         blocks:
@@ -93,7 +91,6 @@ blocks:
               - **Körperbedeckung:** Federn
               - **Fortbewegung:** gehen, fliegen
               - **Nahrung:** Fische, Frösche
-              - **Rolle:** Verbraucher
       - type: figure
         image: images/spitzschlammschnecke.jpg
         alt: "Eine Schnecke mit spitzem, hellbraunem Haus kriecht unter Wasser über den Grund."
