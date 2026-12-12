@@ -34,20 +34,66 @@ blocks:
           - **Spitzschlammschnecke (kurz: Schnecke):** Ein Haus aus Kalk auf dem Rücken. Weil das Haus hart ist, schützt es den weichen Körper.
           - **Königslibelle (kurz: Libelle):** Sechs Beine und vier lange, durchsichtige Flügel. Weil sie vier Flügel hat, fliegt sie schnell und fängt Insekten im Flug.
           Der Vergleich mit einem Paddel gilt nur für die Form: Der Fuß lebt und wächst, ein Paddel nicht.
-      - type: figure
-        image: images/stockente.jpg
-        alt: "Eine Stockente schwimmt auf dem Wasser. Der Kopf ist grün schillernd, der Schnabel gelb, die Brust braun."
-        caption: Stockente (Männchen) auf dem Wasser.
-        source: https://www.inaturalist.org/observations/254569465
-        author: Karsten Ste
-        licence: CC-BY-4.0
-      - type: figure
-        image: images/teichfrosch.jpg
-        alt: "Ein grüner Frosch mit dunklen Flecken sitzt am Rand eines Beckens, hinter ihm liegt Wasser."
-        caption: Teichfrosch am Wasserrand.
-        source: https://www.inaturalist.org/observations/357605945
-        author: Katrin Simon
-        licence: CC-BY-4.0
+      - type: example
+        title: Die Tierkarte der Stockente
+        blocks:
+          - type: figure
+            image: images/stockente.jpg
+            alt: "Eine Stockente schwimmt auf dem Wasser. Der Kopf ist grün schillernd, der Schnabel gelb, die Brust braun."
+            caption: Stockente (Männchen) auf dem Wasser.
+            source: https://www.inaturalist.org/observations/254569465
+            author: Karsten Ste
+            licence: CC-BY-4.0
+          - type: text
+            text: |
+              **Stockente**
+
+              - **Klasse:** Vögel
+              - **Lebensraum:** Teiche, Seen, Flüsse
+              - **Körperbedeckung:** Federn
+              - **Fortbewegung:** schwimmen, fliegen
+              - **Nahrung:** Pflanzen, kleine Tiere
+              - **Rolle:** Verbraucher
+      - type: example
+        title: Die Tierkarte der Teichfrosch
+        blocks:
+          - type: figure
+            image: images/teichfrosch.jpg
+            alt: "Ein grüner Frosch mit dunklen Flecken sitzt am Rand eines Beckens, hinter ihm liegt Wasser."
+            caption: Teichfrosch am Wasserrand.
+            source: https://www.inaturalist.org/observations/357605945
+            author: Katrin Simon
+            licence: CC-BY-4.0
+          - type: text
+            text: |
+              **Teichfrosch**
+
+              - **Klasse:** Lurche
+              - **Lebensraum:** Teich und Ufer
+              - **Körperbedeckung:** glatte, feuchte Haut
+              - **Fortbewegung:** springen, schwimmen
+              - **Nahrung:** Insekten, Schnecken
+              - **Rolle:** Verbraucher
+      - type: example
+        title: Die Tierkarte der Graureiher
+        blocks:
+          - type: figure
+            image: images/graureiher.jpg
+            alt: "Ein grauer Vogel sitzt auf einem Ast. Er hat einen langen, spitzen Schnabel und einen langen Hals."
+            caption: Graureiher. Am Teich steht er im flachen Wasser.
+            source: https://www.inaturalist.org/observations/103982370
+            author: joba102
+            licence: CC-BY-4.0
+          - type: text
+            text: |
+              **Graureiher**
+
+              - **Klasse:** Vögel
+              - **Lebensraum:** Ufer, flaches Wasser
+              - **Körperbedeckung:** Federn
+              - **Fortbewegung:** gehen, fliegen
+              - **Nahrung:** Fische, Frösche
+              - **Rolle:** Verbraucher
       - type: figure
         image: images/spitzschlammschnecke.jpg
         alt: "Eine Schnecke mit spitzem, hellbraunem Haus kriecht unter Wasser über den Grund."
@@ -150,14 +196,16 @@ blocks:
             info: Tiere besitzen keine Gewässer. Ihr Körper bestimmt, wo sie leben können.
         explanation: Aus dem Bau liest du ab, wo und wie ein Tier lebt.
       - type: matching
-        id: tier-merkmal
-        text: Verbinde jedes Tier mit einem Merkmal, das zu ihm passt.
+        id: bau-lebensweise
+        text: Diese drei Tiere sind nicht im Schlüssel. Schließe vom Bau auf die Lebensweise und verbinde.
         pairs:
-          - { left: Graureiher, right: "langer, spitzer Schnabel und Stelzbeine" }
-          - { left: Stockente, right: Schwimmhaut zwischen den Zehen }
-          - { left: Spitzschlammschnecke, right: Haus aus Kalk }
-          - { left: Königslibelle, right: sechs Beine und vier Flügel }
-        explanation: Jedes Merkmal ist fest und gut zu sehen. Darum eignet es sich für einen Schlüssel.
+          - {
+              left: "Eisvogel: kurze Beine, langer spitzer Schnabel",
+              right: "stößt ins Wasser und fängt kleine Fische",
+            }
+          - { left: "Biber: Schwimmhäute an den Hinterfüßen", right: "schwimmt und taucht gut" }
+          - { left: "Maulwurf: breite Grabschaufeln an den Vorderfüßen", right: "gräbt Gänge in der Erde" }
+        explanation: Der Bau passt zur Lebensweise. Wer den Bau kennt, kann auf die Aufgabe schließen, auch bei einem Tier, das er nicht kennt.
       - type: number
         id: zaehlbogen
         text: "Selin zählt zehn Minuten am Teich und macht Striche. Stockente: 7. Teichfrosch: 3. Königslibelle: 11. Graureiher: 1. Wie viele Striche hat sie insgesamt gemacht?"

@@ -28,24 +28,34 @@ blocks:
           Ein **Eingriff** ist, wenn Menschen etwas an einem Ökosystem ändern. Er trifft zuerst das Biotop oder eine Art und zieht dann durch das Nahrungsnetz. Vier Beispiele:
 
           - **Düngung:** Dünger enthält Mineralstoffe. Regen spült ihn in den Teich. Weil Algen damit stark wachsen, wird das Wasser grün. Sterben sie ab, zerlegen Zersetzer sie und verbrauchen dabei Sauerstoff. Darum fehlt den Fischen der Sauerstoff im Wasser.
-          - **Fischbesatz:** Angler setzen viele Karpfen ein. Weil Karpfen Kaulquappen und Libellenlarven fressen, gibt es bald weniger davon.
+          - **Fischbesatz:** Angler setzen viele Karpfen ein. Weil Karpfen am Grund Schnecken und Insektenlarven fressen, gibt es bald weniger Schnecken. Dann hat der Teichfrosch weniger Nahrung.
           - **Versiegelung:** Asphalt und Beton decken den Boden ab. Weil das Regenwasser nicht versickern kann, läuft es schnell in den Bach, und der Boden bekommt weniger Wasser.
-          - **Begradigung:** Ein Bach wird in ein gerades, glattes Bett gelegt. Weil dort alles gleich tief ist, fehlen Verstecke und ruhige Stellen. Darum leben weniger Arten im Bach.
+          - **Begradigung:** Ein Bach wird in ein gerades, glattes Bett gelegt. Weil ein gleichförmiges Bett wenig Laichplätze und Verstecke bietet, verschlechtern sich die Lebensbedingungen für viele Fische.
       - type: vue-component
         component: Netzbild
         props:
-          titel: Das Netz nach dem Fischbesatz
-          hoehe: 200
+          titel: Das Nahrungsnetz mit dem eingesetzten Karpfen
+          hoehe: 290
           knoten:
-            - { id: alge, name: Fadenalge, rolle: erzeuger, x: 50, y: 0 }
-            - { id: kaulquappe, name: Kaulquappe, rolle: verbraucher, x: 0, y: 50 }
-            - { id: larve, name: Libellenlarve, rolle: verbraucher, x: 100, y: 50 }
+            - { id: linse, name: Wasserlinse, rolle: erzeuger, x: 0, y: 0 }
+            - { id: alge, name: Fadenalge, rolle: erzeuger, x: 60, y: 0 }
+            - { id: ente, name: Stockente, rolle: verbraucher, x: 0, y: 34 }
+            - { id: schnecke, name: Schnecke, rolle: verbraucher, x: 50, y: 34 }
+            - { id: libelle, name: Libelle, rolle: verbraucher, x: 100, y: 34 }
+            - { id: fuchs, name: Rotfuchs, rolle: verbraucher, x: 0, y: 68 }
+            - { id: frosch, name: Teichfrosch, rolle: verbraucher, x: 75, y: 68 }
+            - { id: pilz, name: Hallimasch, rolle: zersetzer, x: 0, y: 100 }
             - { id: karpfen, name: Karpfen, rolle: verbraucher, x: 50, y: 100 }
+            - { id: reiher, name: Graureiher, rolle: verbraucher, x: 100, y: 100 }
           pfeile:
-            - { von: alge, nach: kaulquappe }
-            - { von: kaulquappe, nach: larve }
-            - { von: kaulquappe, nach: karpfen }
-            - { von: larve, nach: karpfen }
+            - { von: linse, nach: ente }
+            - { von: linse, nach: schnecke }
+            - { von: alge, nach: schnecke }
+            - { von: ente, nach: fuchs }
+            - { von: schnecke, nach: frosch }
+            - { von: libelle, nach: frosch }
+            - { von: frosch, nach: reiher }
+            - { von: schnecke, nach: karpfen }
           entfernbar: true
           entfernenText: "Wähle eine Art und sieh, wen es betrifft. Der Karpfen wurde vom Menschen eingesetzt:"
           folgeStart: "Noch ist keine Art entfernt."
@@ -59,10 +69,10 @@ blocks:
           pfeilListe: Die Pfeile als Liste
           pfeilText: "{von} wird gefressen von {nach}."
         nojs: |
-          Netz nach dem Fischbesatz mit vier Karten: Fadenalge (Erzeuger), Kaulquappe, Libellenlarve und Karpfen (Verbraucher). Pfeile: Fadenalge wird gefressen von Kaulquappe. Kaulquappe wird gefressen von Libellenlarve und von Karpfen. Libellenlarve wird gefressen von Karpfen.
+          Das Nahrungsnetz vom Teich mit dem eingesetzten Karpfen. Neun Karten wie auf der Seite davor, dazu Karpfen. Neuer Pfeil: Schnecke wird gefressen von Karpfen. Mit dem Knopf Karpfen kann man die Folgen ansehen.
       - type: text
         text: |
-          Wer über einen Eingriff urteilt, trennt zwei Dinge. Ein **Fakt** lässt sich prüfen: „Nach der Begradigung fließt das Wasser schneller.“ Eine **Wertung** sagt, was jemand gut oder schlecht findet: „Ein gerader Bach ist schöner.“ Ein gutes Urteil stützt die Wertung auf Fakten.
+          Wer über einen Eingriff urteilt, trennt zwei Dinge. Ein **Fakt** lässt sich prüfen: „Nach der Begradigung gibt es weniger Laichplätze für Fische.“ Eine **Wertung** sagt, was jemand gut oder schlecht findet: „Ein gerader Bach ist schöner.“ Ein gutes Urteil stützt die Wertung auf Fakten.
       - type: definition
         term: Fakt
         explanation: Eine Aussage, die man prüfen kann, zum Beispiel durch Beobachten oder Zählen.
@@ -95,38 +105,43 @@ blocks:
         explanation: Die vielen Algen werden zum Problem, wenn sie sterben. Dann wird viel Totes zerlegt, und das braucht Sauerstoff.
       - type: single-choice
         id: besatz-folgen
-        text: Angler setzen viele Karpfen in einen Teich. Was passiert vermutlich zuerst, wenn du das Netz oben ansiehst?
+        text: Angler setzen viele Karpfen ein. Sie fressen am Grund Schnecken. Schau auf das Netz. Welche Folgen sind zu erwarten?
         options:
-          - text: Die Fadenalge nimmt zuerst ab, weil Karpfen sie sehr gern fressen.
+          - text: Nur die Schnecke ändert sich, alle anderen Arten im Netz merken nichts davon und bleiben gleich.
             correct: false
-            info: Im Netz führt kein Pfeil von der Alge zum Karpfen.
-          - text: Es ändert sich nichts, denn ein Karpfen ist nur ein einzelnes Tier.
-            correct: false
-            info: Viele Karpfen fressen viel. Ein Eingriff verändert das Netz.
-          - text: Die Kaulquappen werden mehr, weil Karpfen sie vor Feinden schützen.
-            correct: false
-            info: Karpfen fressen sie, sie schützen sie nicht.
-          - text: Kaulquappen und Libellenlarven nehmen ab, sie werden gefressen.
+            info: Die Folgen ziehen durch das Netz, auch zum Teichfrosch.
+          - text: Weniger Schnecken, weniger Nahrung für den Frosch, Linse und Alge werden weniger gefressen.
             correct: true
-            info: Die Pfeile führen von Kaulquappe und Libellenlarve zum Karpfen.
-        explanation: Ein neuer Fresser trifft zuerst seine Beute.
-      - type: single-choice
-        id: bach-vergleich
-        text: Zwei Bachabschnitte werden verglichen. Der erste hat Kurven, Steine und Kiesbänke. Der zweite wurde begradigt und ist glatt und überall gleich tief. In welchem leben vermutlich mehr Arten, und warum?
-        options:
-          - text: Im begradigten, weil das Wasser dort schneller fließt und mehr Sauerstoff aufnimmt.
+            info: "Zwei Schritte: Die Schnecke wird weniger. Ihre Fresser verlieren Nahrung, und ihre Beute wird weniger gefressen."
+          - text: Der Teichfrosch hat mehr Nahrung, weil die Karpfen die Schnecken für ihn sammeln und übrig lassen.
             correct: false
-            info: Schneller Wasserfluss ersetzt keine Verstecke und ruhigen Stellen.
-          - text: In beiden gleich viele, denn in beiden Abschnitten fließt derselbe Bach.
+            info: Karpfen fressen die Schnecken selbst. Für den Frosch bleiben weniger.
+          - text: Der Graureiher verliert sofort alle Nahrung und verschwindet vom Teich.
             correct: false
-            info: Das Biotop ist verschieden, darum leben dort verschiedene Arten.
-          - text: Im kurvigen, denn Verstecke und Strömungen bieten viele Lebensräume.
-            correct: true
-            info: Steine und Kiesbänke sind Verstecke. Der Bau des Baches passt zu vielen Arten.
-          - text: Im begradigten, weil er sauberer und aufgeräumter aussieht.
-            correct: false
-            info: Wie ein Bach aussieht, sagt nichts über die Zahl der Arten.
-        explanation: Das Biotop bestimmt, wer leben kann. Ein gleichmäßiger Bach bietet weniger Lebensräume.
+            info: Der Reiher frisst Frösche. Die Folge kommt später und nicht sofort.
+        explanation: Ein neuer Fresser trifft zuerst seine Beute. Dann ziehen die Folgen weiter durch das Netz.
+      - type: number
+        id: artenzahl-bach
+        text: Eine Klasse zählt Tierarten an zwei Abschnitten desselben Baches. Abschnitt A ist naturnah mit Kurven, Steinen und Kiesbänken. Abschnitt B wurde begradigt. Um wie viele Arten ist es in B weniger als in A?
+        material:
+          - type: table
+            caption: Gezählte Tierarten (Beispielwerte)
+            header: ["Abschnitt", "Arten"]
+            rowHeaders: true
+            rows:
+              - ["A naturnah", "18"]
+              - ["B begradigt", "6"]
+        answer: 12
+        tolerance: 0
+        unit: Arten
+        mistakes:
+          - answer: 6
+            message: Das ist die Artenzahl in B. Gefragt ist der Unterschied.
+          - answer: 24
+            message: Das ist die Summe beider Abschnitte. Gefragt ist der Unterschied.
+          - answer: 18
+            message: Das ist die Artenzahl in A. Gefragt ist der Unterschied.
+        explanation: 18 minus 6 sind 12 Arten weniger. Im glatten, überall gleich tiefen Bett fehlen Verstecke und ruhige Stellen. Darum leben dort weniger Arten.
       - type: single-choice
         id: versiegelung-fall
         text: Neben einem Bach wird ein großer Parkplatz mit Asphalt gebaut. Nach starkem Regen steigt der Bach schneller und höher als früher. Was erklärt das am besten?
@@ -161,23 +176,6 @@ blocks:
             correct: true
             info: Das lässt sich fangen und zählen.
         explanation: Fakten lassen sich beobachten oder zählen. Wertungen sagen, was jemand gut oder schlecht findet.
-      - type: single-choice
-        id: urteil-begruendung
-        text: "Selin und Jona urteilen über den Fischbesatz. Jona sagt: „Karpfen sind schön anzusehen, also ist es gut.“ Selin sagt: „Mit vielen Karpfen werden Kaulquappen und Libellenlarven weniger, also ist es für den Teich schlecht.“ Wessen Urteil ist besser begründet?"
-        options:
-          - text: Jonas Urteil, denn Schönheit lässt sich gut erkennen und genießen.
-            correct: false
-            info: Schön ist eine Wertung. Sie sagt nichts darüber, was im Teich geschieht.
-          - text: Beide gleich, denn jedes Urteil ist nur eine Meinung von vielen.
-            correct: false
-            info: Ein Urteil mit prüfbarem Fakt ist besser begründet als eines ohne.
-          - text: Selins, denn sie nennt eine prüfbare Folge im Netz.
-            correct: true
-            info: Die Folge lässt sich zählen. Die Wertung „schlecht“ bleibt trotzdem ihre Entscheidung.
-          - text: Keins, denn über Teiche darf nur eine Lehrkraft urteilen.
-            correct: false
-            info: Jeder darf urteilen. Entscheidend ist, wie gut die Gründe sind.
-        explanation: Ein gutes Urteil stützt eine Wertung auf Fakten. Ein anderer Mensch darf trotzdem anders werten, wenn er andere Gründe hat.
   - type: section
     id: rueckblick
     title: Das hast du geschafft

@@ -41,11 +41,17 @@ blocks:
             component: Netzbild
             props:
               titel: Nahrungskette am Teich
-              hoehe: 220
+              hoehe: 290
               knoten:
-                - { id: linse, name: Wasserlinse, rolle: erzeuger, x: 50, y: 4 }
-                - { id: ente, name: Stockente, rolle: verbraucher, x: 50, y: 50 }
-                - { id: fuchs, name: Rotfuchs, rolle: verbraucher, x: 50, y: 96 }
+                - { id: linse, name: Wasserlinse, rolle: erzeuger, x: 0, y: 0 }
+                - { id: alge, name: Fadenalge, rolle: erzeuger, x: 60, y: 0 }
+                - { id: ente, name: Stockente, rolle: verbraucher, x: 0, y: 34 }
+                - { id: schnecke, name: Schnecke, rolle: verbraucher, x: 50, y: 34 }
+                - { id: libelle, name: Libelle, rolle: verbraucher, x: 100, y: 34 }
+                - { id: fuchs, name: Rotfuchs, rolle: verbraucher, x: 0, y: 68 }
+                - { id: frosch, name: Teichfrosch, rolle: verbraucher, x: 75, y: 68 }
+                - { id: pilz, name: Hallimasch, rolle: zersetzer, x: 0, y: 100 }
+                - { id: reiher, name: Graureiher, rolle: verbraucher, x: 100, y: 100 }
               pfeile:
                 - { von: linse, nach: ente }
                 - { von: ente, nach: fuchs }
@@ -55,7 +61,7 @@ blocks:
               pfeilListe: Die Pfeile als Liste
               pfeilText: "{von} wird gefressen von {nach}."
             nojs: |
-              Nahrungskette am Teich mit drei Karten untereinander: Wasserlinse (Erzeuger), Stockente (Verbraucher), Rotfuchs (Verbraucher). Zwei Pfeile: Die Wasserlinse wird von der Stockente gefressen, die Stockente vom Rotfuchs.
+              Nahrungskette am Teich in einem Netz aus neun Karten. Erzeuger: Wasserlinse, Fadenalge. Verbraucher: Stockente, Schnecke, Libelle, Rotfuchs, Teichfrosch, Graureiher. Zersetzer: Hallimasch. Zwei Pfeile: Die Wasserlinse wird von der Stockente gefressen, die Stockente vom Rotfuchs. Die anderen Karten haben noch keine Pfeile.
       - type: section
         id: rollen
         title: Drei Rollen, jede mit eigenem Bau
@@ -70,6 +76,34 @@ blocks:
               - **Zersetzer:** Sie leben vor allem von Totem, zum Beispiel von Laub und Holz. Pilze bestehen aus feinen Fäden. Weil die Fäden überall ins tote Holz wachsen, kommen sie an viel Nahrung. Dabei zerlegen sie es und geben Mineralstoffe an den Boden zurück. Das sind Salze, die Pflanzen zum Wachsen aufnehmen.
           - type: text
             text: "Der Vergleich mit einem Sieb gilt nur für die Form: Der Schnabel lebt und wächst, ein Sieb nicht."
+          - type: labelled-figure
+            image: images/stoffe-kasten-blatt.svg
+            alt: "Ein grüner Kasten mit einem Blatt. Von links gehen drei Pfeile hinein: ein Wellenpfeil mit Sonne (1 Licht), ein Pfeil mit Tropfen (2 Wasser), ein Pfeil mit grauem Kreis (3 Kohlenstoffdioxid). Nach rechts gehen zwei Pfeile heraus: einer mit rosa Sechseck (4 Traubenzucker), einer mit rotem Ring (5 Sauerstoff)."
+            caption: "Der Erzeuger als Kasten. Der Wellenpfeil zeigt Energie, die geraden Pfeile zeigen Stoffe."
+            legend: true
+            labels:
+              - { marker: "1", x: 22, y: 30, text: Licht }
+              - { marker: "2", x: 22, y: 50, text: Wasser }
+              - { marker: "3", x: 22, y: 70, text: Kohlenstoffdioxid }
+              - { marker: "4", x: 78, y: 37.5, text: Traubenzucker }
+              - { marker: "5", x: 78, y: 62.5, text: Sauerstoff }
+            source: eigene Zeichnung, Kopie aus lernapps/biologie-stoffwechsel
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
+          - type: labelled-figure
+            image: images/stoffe-kasten-zersetzer.svg
+            alt: "Ein hellbrauner Kasten mit einem Pilz. Von links gehen zwei Pfeile hinein: ein brauner Pfeil mit Blatt (1 Totes) und ein Pfeil mit rotem Ring (2 Sauerstoff). Nach rechts gehen drei Pfeile heraus: einer mit grüner Raute (3 Mineralstoffe), einer mit grauem Kreis (4 Kohlenstoffdioxid) und ein Wellenpfeil mit Blitz (5 Energie als Wärme)."
+            caption: "Der Zersetzer als Kasten. Die Mineralstoffe gehen zurück in den Boden, Pflanzen nehmen sie wieder auf."
+            legend: true
+            labels:
+              - { marker: "1", x: 6.25, y: 37.5, text: Totes (Laub und Holz) }
+              - { marker: "2", x: 6.25, y: 62.5, text: Sauerstoff }
+              - { marker: "3", x: 93.75, y: 30, text: Mineralstoffe }
+              - { marker: "4", x: 93.75, y: 50, text: Kohlenstoffdioxid }
+              - { marker: "5", x: 93.75, y: 70, text: Energie als Wärme }
+            source: eigene Zeichnung
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
           - type: figure
             image: images/rotfuchs.jpg
             alt: "Ein junger Rotfuchs sitzt zwischen Gras und Laub und schaut zur Kamera. Das Fell ist rotbraun, die Ohren sind groß und spitz."

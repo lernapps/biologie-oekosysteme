@@ -77,22 +77,22 @@ blocks:
             info: Es sind Algen, und Algen sind Lebewesen.
         explanation: "Die Biozönose besteht nur aus Lebewesen. Was nicht mehr oder noch nie gelebt hat, gehört zum Biotop."
       - type: single-choice
-        id: biotop-wiese
-        text: Die Klasse besucht danach eine Wiese mit einem kleinen Bach. Welche Antwort nennt nur Teile des Biotops der Wiese?
+        id: loewenzahn-schatten
+        text: Auf der Wiese blüht der Löwenzahn überall. Am Rand im Waldschatten wächst er kaum, obwohl Boden und Regen gleich sind. Welcher Teil des Biotops erklärt das am besten?
         options:
-          - text: Gras, Blumen, Hummeln und Schmetterlinge
+          - text: Der Boden, denn Wald und Wiese haben vermutlich verschiedene Erde.
             correct: false
-            info: Das sind Lebewesen, sie gehören zur Biozönose.
-          - text: Mäuse, Boden, Regen und das Wasser des Baches
+            info: Im Text steht, Boden und Regen sind gleich. Der Boden erklärt den Unterschied nicht.
+          - text: Das Wasser, denn im Schatten regnet es offenbar weniger als auf der Wiese.
             correct: false
-            info: Mäuse sind Lebewesen. Boden, Regen und Wasser gehören zum Biotop.
-          - text: Alle Pflanzen, der Boden und das Sonnenlicht
+            info: Der Regen ist laut Aufgabe gleich.
+          - text: Die Hummeln, denn sie meiden Waldränder und bestäuben dort nicht.
             correct: false
-            info: Die Pflanzen sind Lebewesen und gehören zur Biozönose.
-          - text: Boden, Regen, Licht und Bachwasser
+            info: Hummeln gehören zur Biozönose. Gefragt war ein Teil des Biotops.
+          - text: Das Licht, denn im Schatten kommt wenig Licht für den Traubenzucker an.
             correct: true
-            info: Nichts davon lebt, alles gehört zum Lebensraum.
-        explanation: "Das Biotop erkennst du daran, dass nichts darin lebt. Dazu gehört auch der Bach, solange du das Wasser selbst meinst und nicht die Fische."
+            info: Das Licht gehört zum Biotop und bestimmt, wo Pflanzen wachsen können.
+        explanation: Ein Teil des Biotops, hier das Licht, bestimmt, welche Lebewesen an einem Ort wachsen können.
       - type: single-choice
         id: biotop-fehler
         text: "Jona sagt: „Das Biotop ist nur das Wasser des Teichs. Alles andere ist die Biozönose.“ Was stimmt?"

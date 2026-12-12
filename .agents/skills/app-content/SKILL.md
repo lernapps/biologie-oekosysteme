@@ -45,18 +45,19 @@ Musterseite: `src/netz/nahrungsketten.yaml`. Komponenten: `Netzbild` (Karten Erz
 
 ## Figures
 
-Echte Fotos der Arten (iNaturalist CC0/CC BY/CC BY-SA, Commons über web-fetch; Urheber im Feld `author`, Lizenz als SPDX in `licence`, Quelle = Beobachtungs-URL), Alt-Text sagt, was man sehen soll. Netzbild-Farben und Formen: Erzeuger grün (Kreis), Verbraucher orange (Quadrat), Zersetzer braun (Raute); Unterschied immer auch durch Form und Beschriftung. Pfeilstil ist Prop der Komponente und wird nach #405 angepasst. Schemata erst nach Suche freier Vorlagen, dann Fable; eigene Werke CC BY-SA 4.0, Urheber Oliver Jägle. Bilder unter 300 kB, mindestens 1200 px breit.
+Echte Fotos der Arten (iNaturalist CC0/CC BY/CC BY-SA, Commons über web-fetch; Urheber im Feld `author`, Lizenz als SPDX in `licence`, Quelle = Beobachtungs-URL), Alt-Text sagt, was man sehen soll. Netzbild-Farben und Formen: Erzeuger grün (Kreis), Verbraucher orange (Quadrat), Zersetzer braun (Raute); Unterschied immer auch durch Form und Beschriftung. Stoffpfeile nach #405 nur, wo Stoffe fließen: `stoffe-kasten-blatt.svg` (Kopie aus lernapps/biologie-stoffwechsel) und `stoffe-kasten-zersetzer.svg` (eigen, gleicher Stil; neue Symbole: braunes Blatt = Totes #7A4B22, Raute = Mineralstoffe #1F6F54). „Wird gefressen von“ bleibt der Pfeil des Netzbilds. Tierkarten nach #406 als `example`-Kasten mit Foto und Liste „**Feld:** Wert“ (Klasse, Lebensraum, Körperbedeckung, Fortbewegung, Nahrung, Rolle) für Stockente, Graureiher, Teichfrosch. Das Netzbild bleibt in Kapitel 2 über Kette, Netz und Eingriff dasselbe (gleiche Plätze). Schemata erst nach Suche freier Vorlagen, dann Fable; eigene Werke CC BY-SA 4.0, Urheber Oliver Jägle. Bilder unter 300 kB, mindestens 1200 px breit.
 
 ## Sources
 
-Klexikon (CC BY-SA 4.0: Ökosystem, Biotop, Nahrungskette, Teich, Dünger), BfN/UBA/NABU (zu belegen vor dem Schreiben zu Eutrophierung und Begradigung). Fakten, keine Sätze. Nicht gefolgt: Klexikon „Pflanzen holen Bausteine aus dem Boden“ (Fotosynthese-Seiten von #407/#405 gelten).
+Geöffnet und gelesen (Fakten, keine Sätze): Klexikon „Ökosystem“, „Biotop“, „Nahrungskette“, „Teich“, „Dünger“ (CC BY-SA 4.0); UBA „Umweltbelastungen der Landwirtschaft“ (https://www.umweltbundesamt.de/themen/landwirtschaft/umweltbelastungen-der-landwirtschaft: Düngung ist Hauptverursacher der Nährstoffüberversorgung von Gewässern); BfN „Ökologische Durchgängigkeit“ (https://www.bfn.de/oekologische-durchgaengigkeit: Begradigung beeinträchtigt Lebensräume und Laichplätze, Lebensbedingungen vieler Fische verschlechtert); Wikipedia „Eutrophierung“, „Bodenversiegelung“, „Karpfen“, „Stockente“, „Weiße Seerose“, „Große Brennnessel“ (durch Prüfer gelesen; Algenblüte → Absterben → Sauerstoff zehrender Abbau, weniger Versickerung und mehr Oberflächenabfluss, Karpfen fressen Insektenlarven, Schnecken, Würmer).
+Nicht belegbar, darum nicht im Text: Strömungsvielfalt und Hochwasser durch Begradigung, Auswirkungen von Fischbesatz auf Amphibien und Libellenlarven (nur Karpfen frisst Schnecken, Larven). Nicht geöffnet: KMK-Text, NABU. Nicht gefolgt: Klexikon „Pflanzen holen Bausteine aus dem Boden“.
 
 ## Adding a chapter or round
 
 1. Kompetenz aus `map/biologie` (strand `umwelt`), Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten anlegen, Kapitel in `src/app.yaml` eintragen.
 2. Arten nur aus `src/data/arten.yaml` (id, Name, Rolle, Bild, Lizenz) verwenden; neue Arten dort ergänzen und Bild nachweisen.
 3. Netzbild mit höherem `stufe` weiterführen (Kap. 3: Messwerte, Kap. 5: neue Pfeiltypen, Kap. 6: Energiepfeile).
-4. Struktur-Funktion-Tabelle ergänzen, Übungen nach den Mustern, 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (Kapitel 1 und 2 haben je neun Übungen).
+4. Struktur-Funktion-Tabelle ergänzen, Übungen nach den Mustern, 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (Kapitel 1 und 2 haben je neun Übungen in der Selbsteinschätzung).
 5. `npx --no -- lernapps check`, Seiten bei 360 und 1280 px ansehen, Prüfer (Lernende und Fach), commit.
 
 ## Rules learned from mistakes

@@ -127,30 +127,22 @@ blocks:
     title: Übungen
     blocks:
       - type: single-choice
-        id: schluessel-anwenden
-        text: Mia findet diese Pflanze am Ufer. Nutze den Schlüssel. Welche Art ist es?
-        material:
-          - type: figure
-            image: images/rohrkolben.jpg
-            alt: "Hohe, schmale Blätter. Dazwischen stehen zwei braune, dicke Kolben wie Würste auf langen Stielen."
-            caption: Mias Fund am Ufer.
-            source: https://www.inaturalist.org/observations/386842677
-            author: Llydia (darrkflower)
-            licence: CC0-1.0
+        id: schluessel-winter
+        text: Im Winter findet Mia am Ufer eine Pflanze mit langen, schmalen Blättern. Der braune Kolben ist aufgeplatzt und hängt als weiße Wolle am Stiel. Sie benutzt den Schlüssel und kommt bei „Schilf“ an. Was stimmt?
         options:
-          - text: Schilf
-            correct: false
-            info: Schilf trägt oben keinen braunen Kolben.
-          - text: Brennnessel
-            correct: false
-            info: Die Brennnessel hat breite, gezähnte Blätter, keine schmalen.
-          - text: Rohrkolben
+          - text: Es ist ein Rohrkolben, aber im Winter fehlt der Kolben. Darum landet er bei Schilf.
             correct: true
-            info: Schwimmen? Nein. Schmal? Ja. Kolben? Ja.
-          - text: Seerose
+            info: Ein Schlüssel funktioniert nur, wenn das gefragte Merkmal zu sehen ist. Im Winter fehlt es.
+          - text: Das Ergebnis passt, denn die Pflanze hat schmale Blätter wie das Schilf, mehr braucht es nicht.
             correct: false
-            info: Die Seerose schwimmt mit runden Blättern auf dem Wasser.
-        explanation: Der Weg im Schlüssel lautet Nein, Ja, Ja.
+            info: Schilf hat schmale Blätter, aber der Rohrkolben auch. Das trennt die beiden nicht.
+          - text: Der Schlüssel ist falsch, weil er den Rohrkolben gar nicht kennt und nur Schilf kennt.
+            correct: false
+            info: Der Schlüssel kennt den Rohrkolben. Er findet ihn über den braunen Kolben.
+          - text: Die Pflanze ist eine Brennnessel, weil sie am Ufer steht und im Winter anders aussieht.
+            correct: false
+            info: Die Brennnessel hat breite, gezähnte Blätter.
+        explanation: Ein Bestimmungsschlüssel braucht Merkmale, die du zur Zeit der Beobachtung sehen kannst. Prüfe das Ergebnis am Foto oder an einem zweiten Merkmal.
       - type: single-choice
         id: trennende-frage
         text: Schilf und Rohrkolben sehen ähnlich aus. Beide haben schmale Blätter und stehen am Wasser. Welche Frage trennt die beiden am besten?
