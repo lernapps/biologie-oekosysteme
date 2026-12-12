@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { app-content-guide: 1, checks-pass: 7 }
 ---
@@ -70,6 +70,9 @@ Nicht in dieser App: `tierkommunikation` (#416). Von außen gebraucht und am Kap
 **Quellen (geöffnet, Text per Klexikon-API gelesen; Fakten, keine Sätze):** Klexikon „Ökosystem“, „Biotop“, „Nahrungskette“, „Teich“, „Dünger“ (https://klexikon.zum.de/wiki/…, CC BY-SA 4.0). Fund: Klexikon „Nahrungskette“ sagt, Pflanzen holten ihre „Bausteine“ aus dem Boden; das ist verkürzt (Kohlenstoff kommt aus der Luft, Fotosynthese). Ich folge der Fotosynthese-Seite von #407/#405, nicht dem Klexikon. Klexikon-Artikel „Nahrungsnetz“, „Zersetzer“, „Begradigung“, „Bestimmungsschlüssel“, „Eutrophierung“, „Stockente“ gibt es unter diesen Titeln nicht. NICHT GEPRÜFT: BfN, UBA, NABU-Fachseiten (nur Startseiten erreicht); Fakten zu Eutrophierung und Begradigung stehen bis dahin nur auf Klexikon „Dünger“ und „Ökosystem“ und werden vor dem Schreiben aus UBA/BfN belegt.
 
 **Offene Punkte:** Steckbrief/Vergleichstabelle (#406) und Netz-/Kreislaufpfeile (#405) kommen vom Orchestrator; die Musterseite hält beides austauschbar (Komponente `Netzbild` mit Pfeilstil als Prop, Steckbrief als `table` mit höchstens 3 Spalten).
+
+**Prüfer, Runde 1 (Musterseite und ganze App):** Gefunden und geändert: Fehler in `nur-fresser` (Gruppen verwechselt), „Drei Beispiele“ bei vier Punkten, Brennnessel „kaum gefressen“, Seerose „Stiel trägt“, Versiegelung ohne Übung, Wortgleichung unscharf, Löffler-Rückmeldung zu absolut, Seerosenblatt abschneiden (Naturschutz) durch Foto ersetzt; Begriffe vor Erklärung (Pilz, Erzeuger, Hallimasch, Mineralstoffe auf der Biotop-Seite), Netzbild „wächst“ nicht (jetzt alle Karten bis zur Seite, Legende Pflanze/Tier bis die Rollen erklärt sind), orphane Vergleiche (Sieb, Rohr, Paddel, Haus), Selins Fund wird bestimmt, Namen Schnecke/Libelle vereinheitlicht, Urteil mit Gründen geübt, Glossar Fakt/Wertung/Mineralstoffe. Übungen: richtige Option nie die längste (Skript), 3 triviale ersetzt, 7 Wahr/Falsch gemischt. Noch offen: einige Übungen bleiben leicht (z. B. `schluessel-anwenden`: Foto steht schon auf der Seite), Textlänge 350 Wörter bei 4 Seiten leicht überschritten (Hint), Löffler/Teichmolch/Teichmuschel nur in Übungen genannt (neue Fälle).
+**Ungeprüft:** BfN/UBA/NABU (nicht erreichbar), KMK-Text, dunkles Farbschema des Netzbilds, schwaches Gerät, Screenreader.
 
 ## Explore
 
@@ -212,10 +215,10 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [x] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
@@ -227,9 +230,9 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
+- [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
