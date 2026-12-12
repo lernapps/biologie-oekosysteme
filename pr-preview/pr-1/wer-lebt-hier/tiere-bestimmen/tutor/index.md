@@ -71,7 +71,6 @@ Bild: Eine Stockente schwimmt auf dem Wasser. Der Kopf ist grün schillernd, der
 - **Körperbedeckung:** Federn
 - **Fortbewegung:** schwimmen, fliegen
 - **Nahrung:** Pflanzen, kleine Tiere
-- **Rolle:** Verbraucher
 
 **Beispiel: Die Tierkarte der Teichfrosch**
 
@@ -84,7 +83,6 @@ Bild: Ein grüner Frosch mit dunklen Flecken sitzt am Rand eines Beckens, hinter
 - **Körperbedeckung:** glatte, feuchte Haut
 - **Fortbewegung:** springen, schwimmen
 - **Nahrung:** Insekten, Schnecken
-- **Rolle:** Verbraucher
 
 **Beispiel: Die Tierkarte der Graureiher**
 
@@ -97,7 +95,6 @@ Bild: Ein grauer Vogel sitzt auf einem Ast. Er hat einen langen, spitzen Schnabe
 - **Körperbedeckung:** Federn
 - **Fortbewegung:** gehen, fliegen
 - **Nahrung:** Fische, Frösche
-- **Rolle:** Verbraucher
 
 Bild: Eine Schnecke mit spitzem, hellbraunem Haus kriecht unter Wasser über den Grund. Bildunterschrift: Spitzschlammschnecke unter Wasser.
 
