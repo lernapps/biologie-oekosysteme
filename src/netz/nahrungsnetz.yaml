@@ -32,7 +32,7 @@ blocks:
         text: |
           Die Schnecke frisst zwei Arten, und die Wasserlinse wird von zwei Arten gefressen. Die Ketten hängen zusammen. Wenn du alle zusammen zeichnest, entsteht ein **Nahrungsnetz**. Jeder Pfeil heißt „wird gefressen von“ und zeigt zum Fresser, wie bei der Kette.
 
-          Das Netz hat einen Bau, der etwas nützt. Weil eine Art mehrere Nahrungsquellen hat, bricht nicht alles zusammen, wenn eine wegfällt. Das Netz ist dadurch stabiler als eine einzelne Kette.
+          Das Netz hat einen Bau, der etwas nützt. Die Schnecke frisst zwei Arten. Fällt eine weg, bleibt ihr die andere. Weil Arten mehrere Nahrungsquellen haben, bricht nicht alles zusammen. Der Rotfuchs und die Ente haben im Bild nur eine Quelle und sind dafür gefährdet.
       - type: vue-component
         component: Netzbild
         props:
@@ -133,12 +133,12 @@ blocks:
         explanation: Pflanzen brauchen Mineralstoffe. Sie kommen aus dem Zerlegen von Totem zurück.
       - type: true-false
         id: nur-fresser
-        text: "Selin sagt: Wenn eine Art aus dem Netz verschwindet, merken es nur die Arten, die sie gefressen hat. Stimmt das?"
-        answer: false
-        explanation: Auch die Beute der verschwundenen Art merkt es. Sie wird nicht mehr gefressen und kann zunehmen. Und ihre Fresser verlieren Nahrung. Die Folgen ziehen durch das ganze Netz.
+        text: "Selin sagt: Verschwindet eine Art aus dem Netz, kann ihre Beute zunehmen, und ihre Fresser verlieren Nahrung. Stimmt das?"
+        answer: true
+        explanation: Die Beute wird nicht mehr gefressen und kann zunehmen. Die Fresser haben eine Nahrungsquelle weniger. Die Folgen ziehen durch das ganze Netz.
   - type: section
     id: rueckblick
     title: Das hast du geschafft
     blocks:
       - type: text
-        text: Du kannst ein Nahrungsnetz lesen und sagen, was ein Wegfall bedeutet. Auf der nächsten Seite greift ein Mensch in den Teich ein.
+        text: Du kannst ein Nahrungsnetz lesen und sagen, was ein Wegfall bedeutet. Auf der nächsten Seite greift ein Mensch ein.

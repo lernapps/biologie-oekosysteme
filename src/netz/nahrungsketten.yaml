@@ -94,6 +94,9 @@ blocks:
             term: Zersetzer
             explanation: "Lebewesen, das von Totem lebt und es in Mineralstoffe zerlegt, zum Beispiel Pilze. Auch: Destruent."
           - type: definition
+            term: Mineralstoffe
+            explanation: Salze im Boden und im Wasser. Pflanzen nehmen sie auf und brauchen sie zum Wachsen.
+          - type: definition
             term: Nahrungskette
             explanation: Eine Reihe von Lebewesen, bei der jedes vom nächsten gefressen wird.
   - type: section

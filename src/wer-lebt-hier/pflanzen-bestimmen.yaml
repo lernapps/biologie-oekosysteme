@@ -42,9 +42,9 @@ blocks:
               - **Seerose:** Breites, flaches Schwimmblatt, der Stiel ist voller Luftkanäle. Weil Luft leicht ist, macht sie Blatt und Stiel leicht, darum schwimmt das Blatt im Licht auf dem Wasser. Durch die Kanäle kommt auch Luft zur Wurzel im Schlamm.
               - **Wasserlinse:** Winzige runde Blättchen, jedes mit einer kurzen Wurzel. Weil sie so klein und leicht sind, treiben sie zu einem grünen Teppich zusammen und fangen alle Licht.
               - **Schilf:** Schmale Blätter und hohler, glatter Halm. Weil ein Rohr leicht und stabil ist, hält der Halm Wind aus und wächst im Wasser hoch.
-              - **Rohrkolben:** Schmale Blätter und oben ein brauner, dicker Kolben. Der Kolben ist ein dichter Blütenstand, der den Wind nutzt.
+              - **Rohrkolben:** Schmale Blätter und oben ein brauner, dicker Kolben. Weil der Kolben so auffällt, erkennst du die Art schon von weitem.
               - **Brennnessel:** Gezähnte Blätter mit Brennhaaren. Weil die Haare brennen, meiden viele Tiere sie, darum bleiben ihre Blätter oft heil. Sie steht am Ufer auf Land.
-              Vergleiche wie das Sieb oder das Rohr passen nur zur Aufgabe. Die Pflanzen leben und wachsen.
+              Der Vergleich mit dem Rohr passt nur zur Aufgabe. Der Halm lebt und wächst.
           - type: figure
             image: images/schilf.jpg
             alt: "Hohes Schilf am Ufer eines Teiches, der Wald steht dahinter. Die Halme sind schlank, die Blätter lang und schmal."
@@ -78,7 +78,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Ein **Bestimmungsschlüssel** stellt dir Fragen. Du antwortest mit Ja oder Nein, und jede Antwort führt zur nächsten Frage, bis nur noch eine Art übrig ist. Jede Frage teilt die Arten in zwei Gruppen, wie bei einer Gabelung. Eine gute Frage fragt nach einem festen Merkmal, das du sofort siehst. Probiere den Schlüssel für die fünf Pflanzen aus.
+              Ein **Bestimmungsschlüssel** stellt dir Fragen. Du antwortest mit Ja oder Nein, und jede Antwort führt zur nächsten Frage, bis nur noch eine Art übrig ist. Jede Frage teilt die Arten in zwei Gruppen, wie bei einer Gabelung. Eine gute Frage fragt nach einem festen Merkmal, das du sofort siehst. Probiere den Schlüssel an den Fotos auf dieser Seite aus.
           - type: vue-component
             component: Bestimmungsschluessel
             props:
@@ -140,7 +140,7 @@ blocks:
         options:
           - text: Schilf
             correct: false
-            info: Schilf trägt keinen braunen Kolben, sondern eine lockere Rispe.
+            info: Schilf trägt oben keinen braunen Kolben.
           - text: Brennnessel
             correct: false
             info: Die Brennnessel hat breite, gezähnte Blätter, keine schmalen.
@@ -170,9 +170,9 @@ blocks:
         explanation: Eine gute Frage fragt nach einem festen Merkmal, das sich bei einer Art nicht ändert und bei der anderen fehlt.
       - type: true-false
         id: fehler-schluessel
-        text: "Jona baut einen Schlüssel für Schilf und Rohrkolben. Seine erste Frage lautet: „Ist die Pflanze groß?“ Bei Ja kommt Schilf, bei Nein kommt Rohrkolben. Jona sagt: Das ist eine gute Frage für einen Schlüssel. Stimmt das?"
-        answer: false
-        explanation: Die Frage taugt nicht. Jeder schätzt „groß“ anders, und eine junge Pflanze ist noch klein. Ein junges Schilf würde als Rohrkolben bestimmt. Gute Fragen fragen nach festen Merkmalen, die du sofort siehst.
+        text: "Jona baut einen Schlüssel für Schilf und Rohrkolben. Seine erste Frage lautet: „Ist die Pflanze groß?“ Selin schlägt vor, stattdessen zu fragen: „Trägt sie oben einen braunen Kolben?“ Ist Selins Frage besser?"
+        answer: true
+        explanation: Selins Frage ist besser. Jeder schätzt „groß“ anders, und eine junge Pflanze ist noch klein. Ein junges Schilf würde als Rohrkolben bestimmt. Der Kolben ist ein festes Merkmal, das du sofort siehst.
       - type: single-choice
         id: luftkanaele
         text: Selin sieht auf einem Foto einen Seerosenstiel im Querschnitt. Er ist voller kleiner, mit Luft gefüllter Röhren. Was ist der Nutzen dieses Baus?
@@ -207,9 +207,9 @@ blocks:
             - { id: schilf, name: Schilf, rolle: erzeuger, x: 0, y: 100 }
             - { id: rohr, name: Rohrkolben, rolle: erzeuger, x: 100, y: 100 }
           pfeile: []
-          erzeuger: Erzeuger
-          verbraucher: Verbraucher
-          zersetzer: Zersetzer
+          erzeuger: Pflanze
+          verbraucher: Tier
+          zersetzer: Pilz
           pfeilListe: Die Pfeile als Liste
           pfeilText: "{von} wird gefressen von {nach}."
         nojs: |

@@ -30,7 +30,7 @@ blocks:
           - Das **Biotop** ist der Lebensraum, also alles, was nicht lebt: Wasser, Boden, Licht, Wärme, Luft, Steine und Totholz.
           - Die **Biozönose** ist die Lebensgemeinschaft, also alle Lebewesen: Pflanzen, Tiere, Pilze und Bakterien.
 
-          Beide gehören zusammen, denn das Biotop bestimmt, welche Lebewesen dort leben können. Ein Ökosystem kann groß oder klein sein: ein Wald, ein Teich oder nur ein Baumstumpf.
+          Das Biotop ist wie das Zuhause der Lebewesen. Beide gehören zusammen, denn das Biotop bestimmt, welche Lebewesen dort leben können. Pilze sind weder Pflanzen noch Tiere, sie gehören aber auch zu den Lebewesen. Ein Ökosystem kann groß oder klein sein: ein Wald, ein Teich oder nur ein Baumstumpf.
       - type: definition
         term: Biotop
         explanation: Der Lebensraum. Alles, was dort nicht lebt, zum Beispiel Wasser, Boden und Licht.
@@ -44,7 +44,7 @@ blocks:
         text: |
           Beim Teich hat jeder Teil des Biotops eine Aufgabe für die Biozönose:
 
-          - **Wasser:** Es füllt das Becken. Weil Wasser Stoffe löst, nehmen Pflanzen und Algen Mineralstoffe daraus auf, und Tiere schwimmen darin.
+          - **Wasser:** Es füllt das Becken. Weil Wasser Stoffe löst, nehmen Pflanzen Salze daraus auf, und Tiere schwimmen darin.
           - **Licht:** Es kommt von oben. Weil Blattgrün Licht braucht, wachsen Pflanzen nur dort, wo Licht hinkommt.
           - **Schlamm am Grund:** Er ist weich. Weil die Wurzeln der Seerose darin Halt finden, bleibt sie an ihrem Platz.
           - **Totholz und Steine:** Sie sind hart und haben Ritzen. Weil Tiere sich darin verstecken, finden sie Schutz.
@@ -66,15 +66,15 @@ blocks:
           - text: Ein Blatt, das tot auf dem Grund liegt
             correct: false
             info: Das Blatt lebt nicht mehr und zählt zum Biotop, solange es nur daliegt.
-          - text: Ein Hallimasch am Totholz
+          - text: Ein Pilz am Totholz
             correct: true
             info: Pilze sind Lebewesen und gehören zur Biozönose.
           - text: Das Sonnenlicht auf dem Wasser
             correct: false
             info: Licht lebt nicht. Es gehört zum Biotop.
-          - text: Grüne Fäden im Wasser, die Algen sind
+          - text: Grüne Fäden im Wasser, die Licht nutzen und wachsen
             correct: true
-            info: Algen sind Lebewesen.
+            info: Es sind Algen, und Algen sind Lebewesen.
         explanation: "Die Biozönose besteht nur aus Lebewesen. Was nicht mehr oder noch nie gelebt hat, gehört zum Biotop."
       - type: single-choice
         id: biotop-wiese
@@ -134,33 +134,39 @@ blocks:
           - { left: Licht, right: "Pflanzen können Traubenzucker herstellen" }
           - { left: Schlamm, right: Wurzeln der Seerose finden Halt }
           - { left: Totholz, right: Tiere finden ein Versteck }
-          - { left: Wasser, right: Algen nehmen Mineralstoffe daraus auf }
+          - { left: Wasser, right: Pflanzen nehmen Salze daraus auf }
         explanation: Jeder Teil des Biotops hat eine Aufgabe für die Biozönose.
   - type: section
     id: rueckblick
     title: Das hast du geschafft
     blocks:
       - type: text
-        text: Das Netzbild zeigt jetzt, was lebt und was nicht lebt. Die Lebewesen sind farbig, das Biotop ist grau und gestrichelt. Als Nächstes fragst du, wer von wem lebt.
+        text: Im Netzbild sind die Lebewesen farbig und das Biotop ist grau und gestrichelt. Als Nächstes fragst du, wer von wem lebt.
       - type: vue-component
         component: Netzbild
         props:
           titel: Das Netzbild mit Biotop und Biozönose
-          hoehe: 200
+          hoehe: 290
           knoten:
             - { id: wasser, name: Wasser, rolle: biotop, x: 0, y: 0 }
-            - { id: licht, name: Licht, rolle: biotop, x: 100, y: 0 }
-            - { id: schlamm, name: Schlamm, rolle: biotop, x: 0, y: 34 }
-            - { id: totholz, name: Totholz, rolle: biotop, x: 100, y: 34 }
-            - { id: seerose, name: Seerose, rolle: erzeuger, x: 0, y: 70 }
-            - { id: ente, name: Stockente, rolle: verbraucher, x: 100, y: 70 }
-            - { id: hallimasch, name: Hallimasch, rolle: zersetzer, x: 50, y: 100 }
+            - { id: licht, name: Licht, rolle: biotop, x: 50, y: 0 }
+            - { id: schlamm, name: Schlamm, rolle: biotop, x: 100, y: 0 }
+            - { id: totholz, name: Totholz, rolle: biotop, x: 0, y: 25 }
+            - { id: linse, name: Wasserlinse, rolle: erzeuger, x: 50, y: 25 }
+            - { id: rose, name: Seerose, rolle: erzeuger, x: 100, y: 25 }
+            - { id: schilf, name: Schilf, rolle: erzeuger, x: 0, y: 50 }
+            - { id: rohr, name: Rohrkolben, rolle: erzeuger, x: 50, y: 50 }
+            - { id: ente, name: Stockente, rolle: verbraucher, x: 100, y: 50 }
+            - { id: reiher, name: Graureiher, rolle: verbraucher, x: 0, y: 75 }
+            - { id: frosch, name: Teichfrosch, rolle: verbraucher, x: 50, y: 75 }
+            - { id: libelle, name: Libelle, rolle: verbraucher, x: 100, y: 75 }
+            - { id: schnecke, name: Schnecke, rolle: verbraucher, x: 50, y: 100 }
           pfeile: []
-          erzeuger: Erzeuger
-          verbraucher: Verbraucher
-          zersetzer: Zersetzer
+          erzeuger: Pflanze
+          verbraucher: Tier
+          zersetzer: Pilz
           biotop: Biotop, nicht lebend
           pfeilListe: Die Pfeile als Liste
           pfeilText: "{von} wird gefressen von {nach}."
         nojs: |
-          Das Netzbild trennt Biotop und Biozönose. Grau und gestrichelt (Biotop): Wasser, Licht, Schlamm, Totholz. Farbig (Biozönose): Seerose (Erzeuger), Stockente (Verbraucher), Hallimasch (Zersetzer). Pfeile gibt es noch nicht.
+          Das Netzbild trennt Biotop und Biozönose. Grau und gestrichelt (Biotop, nicht lebend): Wasser, Licht, Schlamm, Totholz. Farbig (Biozönose): vier Pflanzen (Wasserlinse, Seerose, Schilf, Rohrkolben) und fünf Tiere (Stockente, Graureiher, Teichfrosch, Libelle, Schnecke). Pfeile gibt es noch nicht.

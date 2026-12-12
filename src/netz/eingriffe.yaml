@@ -64,6 +64,12 @@ blocks:
         text: |
           Wer über einen Eingriff urteilt, trennt zwei Dinge. Ein **Fakt** lässt sich prüfen: „Nach der Begradigung fließt das Wasser schneller.“ Eine **Wertung** sagt, was jemand gut oder schlecht findet: „Ein gerader Bach ist schöner.“ Ein gutes Urteil stützt die Wertung auf Fakten.
       - type: definition
+        term: Fakt
+        explanation: Eine Aussage, die man prüfen kann, zum Beispiel durch Beobachten oder Zählen.
+      - type: definition
+        term: Wertung
+        explanation: Eine Aussage darüber, was jemand gut oder schlecht findet.
+      - type: definition
         term: Eingriff
         explanation: Eine Änderung des Menschen an einem Ökosystem, zum Beispiel Düngung, Fischbesatz oder Begradigung.
   - type: section
@@ -165,9 +171,26 @@ blocks:
             correct: false
             info: Das ist eine Wertung, eine Meinung über den Teich.
         explanation: Fakten lassen sich beobachten oder zählen. Wertungen sagen, was jemand gut oder schlecht findet.
+      - type: single-choice
+        id: urteil-begruendung
+        text: "Selin und Jona urteilen über den Fischbesatz. Jona sagt: „Karpfen sind schön anzusehen, also ist es gut.“ Selin sagt: „Mit vielen Karpfen werden Kaulquappen und Libellenlarven weniger, also ist es für den Teich schlecht.“ Wessen Urteil ist besser begründet?"
+        options:
+          - text: Selins Urteil, denn sie nennt eine prüfbare Folge im Netz.
+            correct: true
+            info: Die Folge lässt sich zählen. Die Wertung „schlecht“ bleibt trotzdem ihre Entscheidung.
+          - text: Jonas Urteil, denn Schönheit lässt sich gut erkennen.
+            correct: false
+            info: Schön ist eine Wertung. Sie sagt nichts darüber, was im Teich geschieht.
+          - text: Beide gleich, denn jedes Urteil ist nur eine Meinung.
+            correct: false
+            info: Ein Urteil mit prüfbarem Fakt ist besser begründet als eines ohne.
+          - text: Keins, denn über Teiche darf nur eine Lehrkraft urteilen.
+            correct: false
+            info: Jeder darf urteilen. Entscheidend ist, wie gut die Gründe sind.
+        explanation: Ein gutes Urteil stützt eine Wertung auf Fakten. Ein anderer Mensch darf trotzdem anders werten, wenn er andere Gründe hat.
   - type: section
     id: rueckblick
     title: Das hast du geschafft
     blocks:
       - type: text
-        text: Du kannst beschreiben, wie ein Eingriff durch das Netz zieht, und du trennst Fakten von Wertungen. Damit ist das Netzbild für Klasse 5 und 6 vollständig. Später misst du, was ein Ökosystem prägt, und fragst, wie es sich verändert.
+        text: Du kannst beschreiben, wie ein Eingriff durch das Netz zieht, und du trennst Fakten von Wertungen. Damit hast du die Kapitel für Klasse 5 und 6 durchgearbeitet. Später misst du, was ein Ökosystem prägt, und fragst, wie es sich verändert.
