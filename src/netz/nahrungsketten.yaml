@@ -147,16 +147,16 @@ blocks:
         id: zersetzer-versuch
         text: Selin vergräbt zwei gleiche Äste in zwei Eimern. Beide stehen kühl und gleich feucht. Im ersten Eimer ist frische Walderde, im zweiten Erde, die zuvor stark erhitzt wurde. Nach einem Jahr ist der Ast im ersten Eimer weich und krümelig, im zweiten fast unverändert. Was erklärt das?
         options:
-          - text: Die Hitze hat dem Ast im zweiten Eimer die Stoffe entzogen.
+          - text: In der Walderde lebten Zersetzer, in der erhitzten Erde nicht.
+            correct: true
+            info: Hitze tötet die Zersetzer in der Erde. Ohne sie bleibt das Holz fest.
+          - text: Die Hitze hat dem Ast im zweiten Eimer die Stoffe entzogen, darum bleibt er fest.
             correct: false
             info: Die Hitze wirkte nur auf die Erde, nicht auf den Ast.
           - text: Die frische Erde enthält Wasser, das Holz weich macht.
             correct: false
             info: Beide Eimer sind gleich feucht. Wasser erklärt den Unterschied nicht.
-          - text: In der Walderde lebten Zersetzer, in der erhitzten Erde nicht mehr.
-            correct: true
-            info: Hitze tötet die Zersetzer in der Erde. Ohne sie bleibt das Holz fest.
-          - text: Holz wird von allein weich, wenn genug Zeit vergeht.
+          - text: Holz wird von allein weich, wenn genug Zeit vergeht und es feucht bleibt.
             correct: false
             info: Dann wäre auch der zweite Ast weich geworden.
         explanation: Beide Eimer unterscheiden sich nur in der Erde. Wo Zersetzer lebten, wurde das Holz zerlegt.
@@ -164,16 +164,16 @@ blocks:
         id: loeffler-schnabel
         text: Mia sieht einen Löffler. Sein Schnabel ist lang und vorn zu einem Löffel verbreitert. Er schwenkt ihn im flachen Wasser hin und her. Wovon lebt er vermutlich?
         options:
-          - text: Er fängt große Fische, weil sein Schnabel lang ist.
+          - text: Er fängt große Fische, weil sein Schnabel so lang ist.
             correct: false
             info: Wer Fische greift, braucht einen spitzen Schnabel mit scharfen Rändern, keinen verbreiterten.
-          - text: Er seiht kleine Tiere aus dem Wasser, wie die Ente mit ihrem flachen Schnabel.
+          - text: Er seiht kleine Tiere aus dem Wasser, wie die Ente.
             correct: true
             info: Ein breiter Schnabel im Wasser hält kleine Nahrung zurück.
-          - text: Er knackt Samen am Ufer, weil er ein Löffel ist.
+          - text: Er knackt Samen am Ufer, weil sein Schnabel ein Löffel ist.
             correct: false
             info: Zum Knacken braucht man einen kurzen, kräftigen Schnabel.
-          - text: Er jagt Mäuse im Gras, wie der Fuchs.
+          - text: Er jagt Mäuse im Gras, wie der Fuchs, mit seinem langen Schnabel.
             correct: false
             info: Er schwenkt den Schnabel im Wasser, nicht im Gras.
         explanation: Vom Bau des Schnabels schließt du auf die Nahrung. Breit und flach im Wasser heißt seihen.

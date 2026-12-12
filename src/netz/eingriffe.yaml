@@ -29,6 +29,7 @@ blocks:
 
           - **Düngung:** Dünger enthält Mineralstoffe. Regen spült ihn in den Teich. Weil Algen damit stark wachsen, wird das Wasser grün. Sterben sie ab, zerlegen Zersetzer sie und verbrauchen dabei Sauerstoff. Darum fehlt den Fischen die Luft zum Atmen.
           - **Fischbesatz:** Angler setzen viele Karpfen ein. Weil Karpfen Kaulquappen und Libellenlarven fressen, gibt es bald weniger davon.
+          - **Versiegelung:** Asphalt und Beton decken den Boden ab. Weil das Regenwasser nicht versickern kann, läuft es schnell in den Bach, und der Boden bekommt weniger Wasser.
           - **Begradigung:** Ein Bach wird in ein gerades, glattes Bett gelegt. Weil dort alles gleich tief ist, fehlen Verstecke und ruhige Stellen. Darum leben weniger Arten im Bach.
       - type: vue-component
         component: Netzbild
@@ -83,15 +84,15 @@ blocks:
         id: algen-sauerstoff
         text: Selin wundert sich. Algen stellen bei der Fotosynthese Sauerstoff her. Warum fehlt den Fischen im grünen Teich trotzdem Sauerstoff?
         options:
-          - text: Der Dünger vergiftet die Fische direkt.
+          - text: Der Dünger vergiftet die Fische sofort, sobald er im Wasser ist.
             correct: false
             info: Der Dünger wirkt vor allem über die Algen. Die Fische ersticken am Sauerstoffmangel.
-          - text: Die Algen nehmen den Fischen den Platz weg.
-            correct: false
-            info: Platz ist hier nicht das Problem. Es fehlt Sauerstoff im Wasser.
-          - text: Beim Zerlegen der abgestorbenen Algen verbrauchen die Zersetzer den Sauerstoff.
+          - text: Zersetzer verbrauchen beim Zerlegen toter Algen Sauerstoff.
             correct: true
             info: Zersetzer brauchen Sauerstoff, wenn sie viel Totes zerlegen.
+          - text: Die vielen Algen nehmen den Fischen den Platz zum Schwimmen weg.
+            correct: false
+            info: Platz ist hier nicht das Problem. Es fehlt Sauerstoff im Wasser.
           - text: Algen stellen keinen Sauerstoff her, sie verbrauchen ihn nur.
             correct: false
             info: Algen stellen bei Licht Sauerstoff her. Der Mangel kommt, wenn viele absterben.
@@ -100,18 +101,18 @@ blocks:
         id: besatz-folgen
         text: Angler setzen viele Karpfen in einen Teich. Was passiert vermutlich zuerst, wenn du das Netz oben ansiehst?
         options:
-          - text: Kaulquappen und Libellenlarven werden weniger, weil mehr von ihnen gefressen werden.
-            correct: true
-            info: Die Pfeile führen von Kaulquappe und Libellenlarve zum Karpfen.
-          - text: Die Fadenalge wird weniger, weil Karpfen sie fressen.
+          - text: Die Fadenalge nimmt zuerst ab, weil Karpfen sie sehr gern fressen.
             correct: false
             info: Im Netz führt kein Pfeil von der Alge zum Karpfen.
-          - text: Die Kaulquappen werden mehr, weil Karpfen sie schützen.
-            correct: false
-            info: Karpfen fressen sie, sie schützen sie nicht.
           - text: Es ändert sich nichts, denn ein Karpfen ist nur ein einzelnes Tier.
             correct: false
             info: Viele Karpfen fressen viel. Ein Eingriff verändert das Netz.
+          - text: Die Kaulquappen werden mehr, weil Karpfen sie vor Feinden schützen.
+            correct: false
+            info: Karpfen fressen sie, sie schützen sie nicht.
+          - text: Kaulquappen und Libellenlarven nehmen ab, sie werden gefressen.
+            correct: true
+            info: Die Pfeile führen von Kaulquappe und Libellenlarve zum Karpfen.
         explanation: Ein neuer Fresser trifft zuerst seine Beute.
       - type: single-choice
         id: bach-vergleich
@@ -120,13 +121,13 @@ blocks:
           - text: Im begradigten, weil das Wasser dort schneller fließt und mehr Sauerstoff aufnimmt.
             correct: false
             info: Schneller Wasserfluss ersetzt keine Verstecke und ruhigen Stellen.
-          - text: In beiden gleich viele, denn Wasser bleibt Wasser.
+          - text: In beiden gleich viele, denn in beiden Abschnitten fließt derselbe Bach.
             correct: false
             info: Das Biotop ist verschieden, darum leben dort verschiedene Arten.
-          - text: Im kurvigen, weil dort viele Verstecke und verschiedene Strömungen mehrere Lebensräume bieten.
+          - text: Im kurvigen, denn Verstecke und Strömungen bieten viele Lebensräume.
             correct: true
             info: Steine und Kiesbänke sind Verstecke. Der Bau des Baches passt zu vielen Arten.
-          - text: Im begradigten, weil er sauberer aussieht.
+          - text: Im begradigten, weil er sauberer und aufgeräumter aussieht.
             correct: false
             info: Wie ein Bach aussieht, sagt nichts über die Zahl der Arten.
         explanation: Das Biotop bestimmt, wer leben kann. Ein gleichmäßiger Bach bietet weniger Lebensräume.

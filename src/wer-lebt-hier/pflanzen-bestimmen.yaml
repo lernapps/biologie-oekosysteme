@@ -94,20 +94,20 @@ blocks:
               schritte:
                 - {
                     id: schwimmt,
-                    frage: Schwimmt die Pflanze mit ihren Blättern auf dem Wasser?,
+                    frage: "Schwimmt die Pflanze mit ihren Blättern auf dem Wasser?",
                     ja: winzig,
                     nein: gras,
                   }
                 - {
                     id: winzig,
-                    frage: Sind die Blättchen winzig und kleiner als ein Fingernagel?,
+                    frage: "Sind die Blättchen winzig und kleiner als ein Fingernagel?",
                     ja: linse,
                     nein: rose,
                   }
                 - { id: gras, frage: "Sind die Blätter lang und schmal wie Gras?", ja: kolben, nein: nessel }
                 - {
                     id: kolben,
-                    frage: Trägt sie oben einen braunen Kolben wie eine Wurst?,
+                    frage: "Trägt sie oben einen braunen Kolben wie eine Wurst?",
                     ja: rohrkolben,
                     nein: schilf,
                   }
@@ -177,15 +177,15 @@ blocks:
         id: luftkanaele
         text: Selin schneidet ein Seerosenblatt am Stiel quer durch. Im Stiel sieht sie viele kleine, mit Luft gefüllte Röhren. Was ist der Nutzen dieses Baus?
         options:
-          - text: Die Röhren saugen Wasser aus dem Teich nach oben.
+          - text: Die Röhren saugen Wasser aus dem Teich nach oben zum Blatt.
             correct: false
             info: Die Röhren sind mit Luft gefüllt, nicht mit Wasser.
-          - text: Die Röhren schützen die Pflanze vor Fressfeinden.
-            correct: false
-            info: Das tun bei der Brennnessel die Brennhaare.
-          - text: Das Blatt wird leicht und schwimmt, und Luft kommt zur Wurzel im Schlamm.
+          - text: Das Blatt schwimmt, und Luft kommt zur Wurzel.
             correct: true
             info: Der Bau passt zum Ort. Im Schlamm gibt es wenig Luft.
+          - text: Die Röhren schützen die Pflanze vor hungrigen Fressfeinden.
+            correct: false
+            info: Das tun bei der Brennnessel die Brennhaare.
           - text: Die Röhren lassen das Blatt untergehen, damit es kühl bleibt.
             correct: false
             info: Das Blatt liegt oben, damit es Licht bekommt.

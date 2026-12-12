@@ -121,15 +121,15 @@ blocks:
           - text: Nichts, denn Pflanzen holen sich alles Nötige aus dem Wasser.
             correct: false
             info: Mineralstoffe im Wasser werden von den Pflanzen verbraucht und müssen nachkommen.
-          - text: Die Mineralstoffe bleiben in toten Resten gebunden. Den Pflanzen fehlen sie.
-            correct: true
-            info: Zersetzer geben Mineralstoffe zurück, ohne sie schließt sich der Kreislauf nicht.
           - text: Es gibt mehr Pflanzen, weil mehr Material auf dem Boden liegt.
             correct: false
             info: Tote Reste sind für Pflanzen nicht aufnehmbar, bevor sie zerlegt sind.
           - text: Die Tiere fressen das Tote, und alles geht weiter wie bisher.
             correct: false
             info: Verbraucher fressen Lebende. Tote Reste zerlegen die Zersetzer.
+          - text: Mineralstoffe bleiben im Toten gebunden. Pflanzen fehlen sie.
+            correct: true
+            info: Zersetzer geben Mineralstoffe zurück, ohne sie schließt sich der Kreislauf nicht.
         explanation: Pflanzen brauchen Mineralstoffe. Sie kommen aus dem Zerlegen von Totem zurück.
       - type: true-false
         id: nur-fresser

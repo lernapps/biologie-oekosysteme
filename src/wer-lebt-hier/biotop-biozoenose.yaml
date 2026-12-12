@@ -80,33 +80,33 @@ blocks:
         id: biotop-wiese
         text: Die Klasse besucht danach eine Wiese mit einem kleinen Bach. Welche Antwort nennt nur Teile des Biotops der Wiese?
         options:
-          - text: Gras, Blumen und Hummeln
+          - text: Gras, Blumen, Hummeln und Schmetterlinge
             correct: false
             info: Das sind Lebewesen, sie gehören zur Biozönose.
-          - text: Boden, Sonnenlicht, Regen, Wärme und das Wasser des Baches
-            correct: true
-            info: Nichts davon lebt, alles gehört zum Lebensraum.
-          - text: Mäuse, Boden und Wasser
+          - text: Mäuse, Boden, Regen und das Wasser des Baches
             correct: false
-            info: Mäuse sind Lebewesen. Boden und Wasser gehören zum Biotop.
-          - text: Alle Pflanzen und der Boden
+            info: Mäuse sind Lebewesen. Boden, Regen und Wasser gehören zum Biotop.
+          - text: Alle Pflanzen, der Boden und das Sonnenlicht
             correct: false
             info: Die Pflanzen sind Lebewesen und gehören zur Biozönose.
+          - text: Boden, Regen, Licht und Bachwasser
+            correct: true
+            info: Nichts davon lebt, alles gehört zum Lebensraum.
         explanation: "Das Biotop erkennst du daran, dass nichts darin lebt. Dazu gehört auch der Bach, solange du das Wasser selbst meinst und nicht die Fische."
       - type: single-choice
         id: biotop-fehler
         text: "Jona sagt: „Das Biotop ist nur das Wasser des Teichs. Alles andere ist die Biozönose.“ Was stimmt?"
         options:
-          - text: Jona hat recht, denn das Wasser ist der Lebensraum der Tiere.
+          - text: Jona hat recht, denn das Wasser ist der Lebensraum aller Tiere am Teich.
             correct: false
             info: Das Wasser ist ein Teil des Biotops, aber nicht das ganze Biotop.
-          - text: Zum Biotop gehört alles Nicht-Lebende am Ort, auch Boden, Licht und Steine. Die Biozönose besteht nur aus Lebewesen.
-            correct: true
-            info: Beides zusammen ist das Ökosystem.
-          - text: Das Biotop sind die Tiere, die Biozönose sind die Pflanzen.
+          - text: Das Biotop sind die Tiere am Teich, die Biozönose sind die Pflanzen.
             correct: false
             info: Tiere und Pflanzen sind beide Lebewesen und gehören zur Biozönose.
-          - text: Biotop und Biozönose sind zwei Wörter für dasselbe.
+          - text: Alles Nicht-Lebende gehört zum Biotop, auch Boden, Licht und Steine.
+            correct: true
+            info: Die Biozönose besteht nur aus Lebewesen. Beides zusammen ist das Ökosystem.
+          - text: Biotop und Biozönose sind nur zwei verschiedene Wörter für dasselbe.
             correct: false
             info: Das Biotop lebt nicht, die Biozönose besteht aus Lebewesen.
         explanation: "Wer Biotop und Biozönose verwechselt, fragt am besten: Lebt es oder nicht?"
@@ -114,16 +114,16 @@ blocks:
         id: sommer-trocken
         text: "Im heißen Sommer sinkt das Wasser im Teich, und die Flachwasserzone fällt trocken. Was ändert sich vermutlich in der Biozönose?"
         options:
-          - text: Nichts, denn die Lebewesen sind unabhängig vom Wasser.
-            correct: false
-            info: Wasser gehört zum Biotop, und das Biotop bestimmt, wer leben kann.
-          - text: Es gibt vermutlich weniger Wasserpflanzen und Wassertiere, weil ihr Lebensraum kleiner wird.
+          - text: Weniger Wassertiere und Wasserpflanzen, der Lebensraum schrumpft.
             correct: true
             info: Fällt ein Teil des Biotops weg, finden dort weniger Arten, was sie brauchen.
-          - text: Es kommen mehr Wassertiere, weil sie näher zusammenrücken.
+          - text: Nichts, denn die Lebewesen am Teich sind unabhängig vom Wasser dort.
+            correct: false
+            info: Wasser gehört zum Biotop, und das Biotop bestimmt, wer leben kann.
+          - text: Mehr Wassertiere, weil sie im kleineren Teich näher zusammenrücken.
             correct: false
             info: Näher zusammen heißt nicht mehr Tiere. Weniger Raum und weniger Wasser bedeuten weniger Leben.
-          - text: Die Biozönose wird zum Biotop.
+          - text: Die Biozönose wird zum Biotop, wenn sich der Ort so stark verändert.
             correct: false
             info: Lebewesen werden nicht zum Biotop, wenn sich der Ort ändert.
         explanation: "Biotop und Biozönose hängen zusammen. Ändert sich das Biotop, ändert sich meist auch, wer dort leben kann."

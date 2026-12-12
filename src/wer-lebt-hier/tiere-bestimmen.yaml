@@ -119,32 +119,32 @@ blocks:
         id: schluessel-grenze
         text: Mia findet einen Haubentaucher. Er hat Federn, einen spitzen Schnabel, aber kurze Beine, weit hinten am Körper. Sie bestimmt ihn mit dem Schlüssel und bekommt „Stockente“. Warum ist das falsch?
         options:
-          - text: Mia hat sich bei einer Frage verklickt.
+          - text: Mia hat sich bestimmt bei einer der Fragen verklickt.
             correct: false
             info: Auch ohne Verklicken endet der Weg bei der Ente. Der Schlüssel hat keinen anderen Platz für das Tier.
-          - text: Haubentaucher und Stockente gehören zur selben Art.
+          - text: Haubentaucher und Stockente gehören zur selben Art der Vögel.
             correct: false
             info: Es sind zwei verschiedene Arten mit unterschiedlichem Bau.
-          - text: Der Schlüssel kennt nur fünf Arten. Ein anderes Tier landet trotzdem bei einer davon.
-            correct: true
-            info: Ein Schlüssel gilt nur für die Arten, die in ihm stehen.
-          - text: Ein Schlüssel zeigt, wie nah verwandt zwei Tiere sind.
+          - text: Ein Schlüssel zeigt vor allem, wie nah verwandt zwei Tiere sind.
             correct: false
             info: Er sortiert nach sichtbaren Merkmalen, nicht nach Verwandtschaft.
+          - text: Der Schlüssel kennt nur diese fünf Arten.
+            correct: true
+            info: Ein Schlüssel gilt nur für die Arten, die in ihm stehen. Ein anderes Tier landet trotzdem bei einer davon.
         explanation: Passt das Tier nicht zu seinem Ergebnis, stimmen oft die Merkmale nicht. Dann brauchst du einen größeren Schlüssel.
       - type: single-choice
         id: reiher-ente
         text: Mia sieht, wie der Reiher regungslos im flachen Wasser steht. Die Ente schwimmt weiter draußen auf tiefem Wasser. Warum lebt jeder dort, wo er lebt?
         options:
-          - text: Der Reiher ist schwerer als die Ente und kann darum nicht schwimmen.
-            correct: false
-            info: Das Gewicht erklärt es nicht. Entscheidend ist der Bau der Füße und Beine.
-          - text: Die Ente mag tiefes Wasser lieber, das ist Gewohnheit.
-            correct: false
-            info: Es liegt am Körperbau. Die Ente hat Schwimmhäute und paddelt.
-          - text: Der Reiher steht mit langen Beinen im flachen Wasser, die Ente paddelt mit Schwimmhäuten über tiefem Wasser.
+          - text: Lange Beine zum Stehen im Flachen, Schwimmhäute zum Paddeln im Tiefen.
             correct: true
             info: Der Bau passt zum Ort.
+          - text: Der Reiher ist viel schwerer als die Ente und kann darum nicht schwimmen.
+            correct: false
+            info: Das Gewicht erklärt es nicht. Entscheidend ist der Bau der Füße und Beine.
+          - text: Die Ente mag tiefes Wasser lieber als flaches, das ist reine Gewohnheit.
+            correct: false
+            info: Es liegt am Körperbau. Die Ente hat Schwimmhäute und paddelt.
           - text: Der Reiher darf nur im Flachen stehen, weil die Enten das tiefe Wasser besitzen.
             correct: false
             info: Tiere besitzen keine Gewässer. Ihr Körper bestimmt, wo sie leben können.
