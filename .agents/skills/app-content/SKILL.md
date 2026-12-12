@@ -14,7 +14,7 @@ Biologie, Klasse 5-6, alle Schulformen. Orientierung: KMK-Bildungsstandards Biol
 ## Competencies
 
 Kapitel `wer-lebt-hier` (Ordner `src/wer-lebt-hier/`):
-- `arten-bestimmen`: „Ich kann Pflanzen und Tiere mit einem Bestimmungsschlüssel oder einer Bestimmungs-App bestimmen.“ Seiten `pflanzen-bestimmen`, `tiere-bestimmen`.
+- `arten-bestimmen`: „Ich kann Pflanzen und Tiere mit einem Bestimmungsschlüssel oder einer Bestimmungs-App bestimmen.“ Seiten `pflanzen-bestimmen`, `tiere-bestimmen` (mit Freiland-Anleitung).
 - `oekosystem-grundbegriffe`: „Ich kann an einem heimischen Ökosystem wie Wiese, Wald oder Gewässer beschreiben, was Lebensraum (Biotop) und Lebensgemeinschaft (Biozönose) sind.“ Seite `biotop-biozoenose`.
 - Sammel-Wiederholung `wiederholung` (`pflanzenorgane`, `fotosynthese`).
 
@@ -41,7 +41,7 @@ Erzeuger, Verbraucher, Zersetzer (KMK 2024); Glossar nennt auch Produzent, Konsu
 - Aussage prüfen (`true-false`): Begründung im Feedback.
 - Zählen/Rechnen (`number`): Zählbogen, typische Fehlwerte.
 - Schlüssel anwenden: Foto + Schlüssel (Komponente `Bestimmungsschluessel`), Frage danach als `single-choice` mit Material.
-Musterseite: `src/netz/nahrungsketten.yaml`.
+Musterseite: `src/netz/nahrungsketten.yaml`. Komponenten: `Netzbild` (Karten Erzeuger/Verbraucher/Zersetzer/Biotop, Pfeile „wird gefressen von“, Knopf „Art entfernen“ mit `entfernbar: true`, Pfeilliste als Text) und `Bestimmungsschluessel` (Ja-Nein-Schlüssel, Props `schritte`, `ergebnisse`); beide ohne Logik für Übungen, sie zeigen nur.
 
 ## Figures
 
@@ -56,7 +56,7 @@ Klexikon (CC BY-SA 4.0: Ökosystem, Biotop, Nahrungskette, Teich, Dünger), BfN/
 1. Kompetenz aus `map/biologie` (strand `umwelt`), Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten anlegen, Kapitel in `src/app.yaml` eintragen.
 2. Arten nur aus `src/data/arten.yaml` (id, Name, Rolle, Bild, Lizenz) verwenden; neue Arten dort ergänzen und Bild nachweisen.
 3. Netzbild mit höherem `stufe` weiterführen (Kap. 3: Messwerte, Kap. 5: neue Pfeiltypen, Kap. 6: Energiepfeile).
-4. Struktur-Funktion-Tabelle ergänzen, Übungen nach den Mustern, Selbsteinschätzung des Kapitels.
+4. Struktur-Funktion-Tabelle ergänzen, Übungen nach den Mustern, 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (Kapitel 1 und 2 haben je neun Übungen).
 5. `npx --no -- lernapps check`, Seiten bei 360 und 1280 px ansehen, Prüfer (Lernende und Fach), commit.
 
 ## Rules learned from mistakes

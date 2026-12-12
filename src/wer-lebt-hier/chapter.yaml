@@ -2,3 +2,17 @@
 title: Wer lebt hier?
 summary: Du bestimmst Pflanzen und Tiere am Teich mit einem Bestimmungsschlüssel und beschreibst den Teich als Ökosystem.
 pages: [wiederholung, pflanzen-bestimmen, tiere-bestimmen, biotop-biozoenose]
+selfAssessment:
+  pages:
+    - exercises:
+        - /wer-lebt-hier/pflanzen-bestimmen/#schluessel-anwenden
+        - /wer-lebt-hier/pflanzen-bestimmen/#trennende-frage
+        - /wer-lebt-hier/pflanzen-bestimmen/#luftkanaele
+    - exercises:
+        - /wer-lebt-hier/tiere-bestimmen/#schluessel-grenze
+        - /wer-lebt-hier/tiere-bestimmen/#reiher-ente
+        - /wer-lebt-hier/tiere-bestimmen/#zaehlbogen
+    - exercises:
+        - /wer-lebt-hier/biotop-biozoenose/#biozoenose-funde
+        - /wer-lebt-hier/biotop-biozoenose/#biotop-fehler
+        - /wer-lebt-hier/biotop-biozoenose/#sommer-trocken
