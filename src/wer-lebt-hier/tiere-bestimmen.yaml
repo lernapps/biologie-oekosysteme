@@ -33,7 +33,7 @@ blocks:
           - **Teichfrosch:** Lange Hinterbeine mit Schwimmhäuten und glatte, feuchte Haut. Weil die Hinterbeine stark abstoßen, springt und schwimmt er schnell. Die feuchte Haut trocknet in der Sonne aus, darum bleibt er am Wasser.
           - **Spitzschlammschnecke (kurz: Schnecke):** Ein Haus aus Kalk auf dem Rücken. Weil das Haus hart ist, schützt es den weichen Körper.
           - **Königslibelle (kurz: Libelle):** Sechs Beine und vier lange, durchsichtige Flügel. Weil sie vier Flügel hat, fliegt sie schnell und fängt Insekten im Flug.
-          Der Vergleich mit dem Paddel passt nur zur Aufgabe. Die Füße leben und wachsen.
+          Der Vergleich mit einem Paddel gilt nur für die Form: Der Fuß lebt und wächst, ein Paddel nicht.
       - type: figure
         image: images/stockente.jpg
         alt: "Eine Stockente schwimmt auf dem Wasser. Der Kopf ist grün schillernd, der Schnabel gelb, die Brust braun."
@@ -160,18 +160,18 @@ blocks:
         explanation: Jedes Merkmal ist fest und gut zu sehen. Darum eignet es sich für einen Schlüssel.
       - type: number
         id: zaehlbogen
-        text: "Selin zählt zehn Minuten am Teich und macht Striche. Stockente: 7. Teichfrosch: 3. Königslibelle: 11. Graureiher: 1. Wie viele Tiere hat sie insgesamt gezählt?"
+        text: "Selin zählt zehn Minuten am Teich und macht Striche. Stockente: 7. Teichfrosch: 3. Königslibelle: 11. Graureiher: 1. Wie viele Striche hat sie insgesamt gemacht?"
         answer: 22
         tolerance: 0
-        unit: Tiere
+        unit: Striche
         mistakes:
           - answer: 4
-            message: Das sind die Arten. Gefragt sind alle Tiere zusammen.
+            message: Das sind die Arten. Gefragt sind alle Striche zusammen.
           - answer: 21
             message: Der Graureiher fehlt in deiner Summe.
           - answer: 11
-            message: Das ist nur die häufigste Art. Gefragt sind alle Tiere zusammen.
-        explanation: 7 + 3 + 11 + 1 sind 22 Tiere in 4 Arten.
+            message: Das ist nur die häufigste Art. Gefragt sind alle Striche zusammen.
+        explanation: 7 + 3 + 11 + 1 sind 22 Striche bei 4 Arten.
       - type: single-choice
         id: zaehlung-deuten
         text: Selin macht für die Königslibelle 11 Striche in zehn Minuten. Mia sagt, am Teich fliegen genau 11 Libellen. Was lässt sich aus dem Zählbogen wirklich schließen?

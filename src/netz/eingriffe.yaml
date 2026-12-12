@@ -11,7 +11,7 @@ blocks:
         text: |
           Du kannst nach dieser Seite beschreiben, wie ein Eingriff des Menschen ein Ökosystem verändert, und dein Urteil mit Gründen stützen. Die Teichlebewesen hängen im Nahrungsnetz zusammen, jetzt greift ein Mensch ein.
 
-          Jona erzählt: „Am Nachbarteich ist im Sommer das Wasser grün, und tote Fische treiben darin. Davor wurde das Feld daneben gedüngt.“ Selin nimmt eine Wasserprobe und sieht unter dem Mikroskop viele grüne Fäden.
+          Jona erzählt: „Am Nachbarteich ist im Sommer das Wasser grün und trüb, und tote Fische treiben darin. Davor wurde das Feld daneben gedüngt.“ Selin nimmt eine Wasserprobe und sieht unter dem Mikroskop viele grüne Fäden.
       - type: figure
         image: images/spirogyra.jpg
         alt: "Ein langer, durchsichtiger Faden unter dem Mikroskop. Darin windet sich ein grünes Band in Spiralen."
@@ -27,7 +27,7 @@ blocks:
         text: |
           Ein **Eingriff** ist, wenn Menschen etwas an einem Ökosystem ändern. Er trifft zuerst das Biotop oder eine Art und zieht dann durch das Nahrungsnetz. Vier Beispiele:
 
-          - **Düngung:** Dünger enthält Mineralstoffe. Regen spült ihn in den Teich. Weil Algen damit stark wachsen, wird das Wasser grün. Sterben sie ab, zerlegen Zersetzer sie und verbrauchen dabei Sauerstoff. Darum fehlt den Fischen die Luft zum Atmen.
+          - **Düngung:** Dünger enthält Mineralstoffe. Regen spült ihn in den Teich. Weil Algen damit stark wachsen, wird das Wasser grün. Sterben sie ab, zerlegen Zersetzer sie und verbrauchen dabei Sauerstoff. Darum fehlt den Fischen der Sauerstoff im Wasser.
           - **Fischbesatz:** Angler setzen viele Karpfen ein. Weil Karpfen Kaulquappen und Libellenlarven fressen, gibt es bald weniger davon.
           - **Versiegelung:** Asphalt und Beton decken den Boden ab. Weil das Regenwasser nicht versickern kann, läuft es schnell in den Bach, und der Boden bekommt weniger Wasser.
           - **Begradigung:** Ein Bach wird in ein gerades, glattes Bett gelegt. Weil dort alles gleich tief ist, fehlen Verstecke und ruhige Stellen. Darum leben weniger Arten im Bach.
@@ -142,7 +142,7 @@ blocks:
             info: Fische beeinflussen den Wasserstand nicht.
           - text: Pflanzen am Ufer nehmen im Regen kein Wasser mehr auf.
             correct: false
-            info: Pflanzen nehmen nur wenig Wasser auf. Entscheidend ist der Boden darunter.
+            info: Pflanzen bremsen und verdunsten Wasser, doch der entscheidende Unterschied ist der versiegelte Boden.
         explanation: Versiegelte Flächen lassen Regen nicht versickern. Das Wasser läuft schnell ab und belastet den Bach.
       - type: multiple-choice
         id: fakt-wertung
@@ -151,15 +151,15 @@ blocks:
           - text: Karpfen fressen Kaulquappen und Libellenlarven.
             correct: true
             info: Das lässt sich im Teich beobachten und zählen.
-          - text: Fische im Teich sind wichtiger als Frösche.
+          - text: Zu viele Karpfen schaden dem Teich.
             correct: false
-            info: Das ist eine Wertung. Jeder kann es anders sehen.
+            info: „Schaden“ ist eine Wertung. Prüfbar ist nur, wie viele Karpfen es gibt und was sich ändert.
           - text: Nach dem Besatz gab es im Teich weniger Libellenlarven als vorher.
             correct: true
             info: Das lässt sich durch Zählen prüfen.
-          - text: Ein Teich ohne Karpfen ist langweilig.
-            correct: false
-            info: Das ist eine Wertung, eine Meinung über den Teich.
+          - text: Im Teich leben 40 Karpfen.
+            correct: true
+            info: Das lässt sich fangen und zählen.
         explanation: Fakten lassen sich beobachten oder zählen. Wertungen sagen, was jemand gut oder schlecht findet.
       - type: single-choice
         id: urteil-begruendung

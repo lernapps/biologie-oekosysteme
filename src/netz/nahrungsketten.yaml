@@ -69,7 +69,7 @@ blocks:
               - **Verbraucher:** Sie haben kein Blattgrün und müssen andere Lebewesen fressen. Ihr Bau passt zu ihrer Nahrung. Die Ente hat einen breiten, flachen Schnabel mit feinen Rändern. Sie seiht damit wie mit einem Sieb: Das Wasser läuft ab, die Wasserlinsen bleiben hängen. Der Fuchs hat vorn lange, spitze Zähne, die Eckzähne. Weil sie tief in Fleisch eindringen, hält er damit Beute fest.
               - **Zersetzer:** Sie leben von Totem, zum Beispiel von Laub und Holz, nicht von Lebendigem. Pilze bestehen aus feinen Fäden. Weil die Fäden überall ins tote Holz wachsen, kommen sie an viel Nahrung. Dabei zerlegen sie es und geben Mineralstoffe an den Boden zurück. Das sind Salze, die Pflanzen zum Wachsen aufnehmen.
           - type: text
-            text: Das Sieb passt nur zur Aufgabe. Der Schnabel lebt und wächst, ein Sieb nicht.
+            text: "Der Vergleich mit einem Sieb gilt nur für die Form: Der Schnabel lebt und wächst, ein Sieb nicht."
           - type: figure
             image: images/rotfuchs.jpg
             alt: "Ein junger Rotfuchs sitzt zwischen Gras und Laub und schaut zur Kamera. Das Fell ist rotbraun, die Ohren sind groß und spitz."
@@ -169,7 +169,7 @@ blocks:
         options:
           - text: Er fängt große Fische, weil sein Schnabel so lang ist.
             correct: false
-            info: Fische greifen Vögel meist mit spitzem oder hakigem Schnabel, nicht mit einem verbreiterten.
+            info: Vögel, die Fische greifen, haben meist einen spitzen oder hakigen Schnabel, keinen verbreiterten.
           - text: Er seiht kleine Tiere aus dem Wasser, wie die Ente.
             correct: true
             info: Ein breiter Schnabel im Wasser hält kleine Nahrung zurück.

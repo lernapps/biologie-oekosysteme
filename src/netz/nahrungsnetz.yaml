@@ -32,7 +32,7 @@ blocks:
         text: |
           Die Schnecke frisst zwei Arten, und die Wasserlinse wird von zwei Arten gefressen. Die Ketten hängen zusammen. Wenn du alle zusammen zeichnest, entsteht ein **Nahrungsnetz**. Jeder Pfeil heißt „wird gefressen von“ und zeigt zum Fresser, wie bei der Kette.
 
-          Das Netz hat einen Bau, der etwas nützt. Die Schnecke frisst zwei Arten. Fällt eine weg, bleibt ihr die andere. Weil Arten mehrere Nahrungsquellen haben, bricht nicht alles zusammen. Der Rotfuchs und die Ente haben im Bild nur eine Quelle und sind dafür gefährdet.
+          Das Netz hat einen Bau, der etwas nützt. Die Schnecke frisst zwei Arten. Fällt eine weg, bleibt ihr die andere. Weil Arten mehrere Nahrungsquellen haben, bricht nicht alles zusammen. Im Bild hat der Rotfuchs nur eine Quelle, die Ente auch. Fällt sie weg, sind beide besonders verwundbar. In der Natur fressen beide meist mehr, das Bild zeigt nur einen Ausschnitt.
       - type: vue-component
         component: Netzbild
         props:
@@ -72,7 +72,7 @@ blocks:
           Nahrungsnetz mit neun Karten. Erzeuger: Wasserlinse, Fadenalge. Verbraucher: Stockente, Schnecke, Libelle, Rotfuchs, Teichfrosch, Graureiher. Zersetzer: Hallimasch. Pfeile: Wasserlinse wird gefressen von Stockente und Schnecke. Fadenalge wird gefressen von Schnecke. Stockente wird gefressen von Rotfuchs. Schnecke und Libelle werden gefressen von Teichfrosch. Teichfrosch wird gefressen von Graureiher.
       - type: text
         text: |
-          Der Hallimasch hat keinen Pfeil. Von jedem Lebewesen führt nach seinem Tod ein Pfeil zu den Zersetzern, doch das würde das Bild füllen. Die Zersetzer zerlegen alles Tote in Mineralstoffe, und Erzeuger nehmen sie auf. Ohne sie blieben die Mineralstoffe in toten Resten gebunden. So schließen die Zersetzer einen Kreislauf.
+          Der Hallimasch hat keinen Pfeil. Von jedem Lebewesen führt nach seinem Tod ein Pfeil zu den Zersetzern, doch das würde das Bild füllen. Auch die Beute der Libelle, kleine Insekten, ist nicht gezeichnet. Die Zersetzer zerlegen alles Tote in Mineralstoffe, und Erzeuger nehmen sie auf. Ohne sie blieben die Mineralstoffe in toten Resten gebunden. So schließen die Zersetzer einen Kreislauf.
       - type: definition
         term: Nahrungsnetz
         explanation: Mehrere Nahrungsketten, die zusammenhängen, weil Arten mehrere Nahrungsquellen haben.
@@ -99,7 +99,7 @@ blocks:
         explanation: Du liest es an den Pfeilen, die zu einem Tier führen. Kommen sie nur von Erzeugern, frisst es nur Pflanzen.
       - type: single-choice
         id: linse-faellt-aus
-        text: Im heißen Sommer sterben alle Wasserlinsen am Teich. Die Fadenalge bleibt. Wer leidet danach am meisten, die Stockente oder die Schnecke? Betrachte nur dieses Netz.
+        text: Ein Gift aus einem Zulauf tötet alle Wasserlinsen am Teich. Die Fadenalge bleibt. Wer leidet danach am meisten, die Stockente oder die Schnecke? Betrachte nur dieses Netz.
         options:
           - text: Die Schnecke, weil sie ohne Wasserlinsen sicher verhungert.
             correct: false
@@ -126,7 +126,7 @@ blocks:
             info: Tote Reste sind für Pflanzen nicht aufnehmbar, bevor sie zerlegt sind.
           - text: Die Tiere fressen das Tote, und alles geht weiter wie bisher.
             correct: false
-            info: Verbraucher fressen Lebende. Tote Reste zerlegen die Zersetzer.
+            info: Verbraucher fressen meist Lebendes. Totes zu Mineralstoffen zerlegen vor allem Pilze und Bakterien.
           - text: Mineralstoffe bleiben im Toten gebunden. Pflanzen fehlen sie.
             correct: true
             info: Zersetzer geben Mineralstoffe zurück, ohne sie schließt sich der Kreislauf nicht.
