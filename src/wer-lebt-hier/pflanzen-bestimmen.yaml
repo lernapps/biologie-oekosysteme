@@ -39,11 +39,11 @@ blocks:
               Der Bau einer Pflanze passt zu ihrem Ort, darum ist auch der Ort ein Merkmal.
           - type: text
             text: |
-              - **Seerose:** Breites, flaches Schwimmblatt, der Stiel ist voller Luftkanäle. Weil Luft leicht ist, trägt der Stiel das Blatt, darum liegt es im Licht auf dem Wasser. Durch die Kanäle kommt auch Luft zur Wurzel im Schlamm.
+              - **Seerose:** Breites, flaches Schwimmblatt, der Stiel ist voller Luftkanäle. Weil Luft leicht ist, macht sie Blatt und Stiel leicht, darum schwimmt das Blatt im Licht auf dem Wasser. Durch die Kanäle kommt auch Luft zur Wurzel im Schlamm.
               - **Wasserlinse:** Winzige runde Blättchen, jedes mit einer kurzen Wurzel. Weil sie so klein und leicht sind, treiben sie zu einem grünen Teppich zusammen und fangen alle Licht.
               - **Schilf:** Schmale Blätter und hohler, glatter Halm. Weil ein Rohr leicht und stabil ist, hält der Halm Wind aus und wächst im Wasser hoch.
               - **Rohrkolben:** Schmale Blätter und oben ein brauner, dicker Kolben. Der Kolben ist ein dichter Blütenstand, der den Wind nutzt.
-              - **Brennnessel:** Gezähnte Blätter mit Brennhaaren. Weil die Haare brennen, fressen Tiere sie kaum, darum bleiben ihre Blätter heil. Sie steht am Ufer auf Land.
+              - **Brennnessel:** Gezähnte Blätter mit Brennhaaren. Weil die Haare brennen, meiden viele Tiere sie, darum bleiben ihre Blätter oft heil. Sie steht am Ufer auf Land.
               Vergleiche wie das Sieb oder das Rohr passen nur zur Aufgabe. Die Pflanzen leben und wachsen.
           - type: figure
             image: images/schilf.jpg
@@ -175,7 +175,7 @@ blocks:
         explanation: Die Frage taugt nicht. Jeder schätzt „groß“ anders, und eine junge Pflanze ist noch klein. Ein junges Schilf würde als Rohrkolben bestimmt. Gute Fragen fragen nach festen Merkmalen, die du sofort siehst.
       - type: single-choice
         id: luftkanaele
-        text: Selin schneidet ein Seerosenblatt am Stiel quer durch. Im Stiel sieht sie viele kleine, mit Luft gefüllte Röhren. Was ist der Nutzen dieses Baus?
+        text: Selin sieht auf einem Foto einen Seerosenstiel im Querschnitt. Er ist voller kleiner, mit Luft gefüllter Röhren. Was ist der Nutzen dieses Baus?
         options:
           - text: Die Röhren saugen Wasser aus dem Teich nach oben zum Blatt.
             correct: false

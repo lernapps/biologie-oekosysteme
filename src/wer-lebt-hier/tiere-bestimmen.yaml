@@ -172,6 +172,23 @@ blocks:
           - answer: 11
             message: Das ist nur die häufigste Art. Gefragt sind alle Tiere zusammen.
         explanation: 7 + 3 + 11 + 1 sind 22 Tiere in 4 Arten.
+      - type: single-choice
+        id: zaehlung-deuten
+        text: Selin macht für die Königslibelle 11 Striche in zehn Minuten. Mia sagt, am Teich fliegen genau 11 Libellen. Was lässt sich aus dem Zählbogen wirklich schließen?
+        options:
+          - text: Es waren sicher 11 verschiedene Libellen am ganzen Teich.
+            correct: false
+            info: Dieselbe Libelle kann mehrfach über den Teich fliegen und mehrfach gezählt werden.
+          - text: Der Zählbogen sagt nichts, denn Zählen ist in der Biologie nutzlos.
+            correct: false
+            info: Zählen hilft beim Vergleichen, zum Beispiel an verschiedenen Tagen.
+          - text: Es gibt am Teich mehr Libellen als Enten, weil 11 größer als 7 ist.
+            correct: false
+            info: Die Zahlen zählen Sichtungen, die Zählung war nur zehn Minuten kurz.
+          - text: Sie wurde elfmal gesehen, die Zahl der Tiere ist unklar.
+            correct: true
+            info: Ein Strich zählt eine Beobachtung, nicht ein einzelnes Tier.
+        explanation: Strichlisten zeigen, wie oft du etwas gesehen hast. Für die Zahl der Tiere müsstest du sie unterscheiden können.
       - type: true-false
         id: app-vorschlag
         text: "Selin fotografiert ein Tier. Die Bestimmungs-App nennt „Teichfrosch“. Selin sagt: Dann ist es sicher ein Teichfrosch. Stimmt das?"

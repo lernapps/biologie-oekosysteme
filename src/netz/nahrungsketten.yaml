@@ -166,7 +166,7 @@ blocks:
         options:
           - text: Er fängt große Fische, weil sein Schnabel so lang ist.
             correct: false
-            info: Wer Fische greift, braucht einen spitzen Schnabel mit scharfen Rändern, keinen verbreiterten.
+            info: Fische greifen Vögel meist mit spitzem oder hakigem Schnabel, nicht mit einem verbreiterten.
           - text: Er seiht kleine Tiere aus dem Wasser, wie die Ente.
             correct: true
             info: Ein breiter Schnabel im Wasser hält kleine Nahrung zurück.

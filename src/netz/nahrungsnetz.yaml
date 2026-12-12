@@ -98,22 +98,22 @@ blocks:
             info: Im Netz frisst sie nur Wasserlinsen.
         explanation: Du liest es an den Pfeilen, die zu einem Tier führen. Kommen sie nur von Erzeugern, frisst es nur Pflanzen.
       - type: single-choice
-        id: ente-faellt-aus
-        text: Ein Fuchs hat alle Stockenten am Teich gefressen. Was folgt im Netz? Betrachte nur dieses Netz.
+        id: linse-faellt-aus
+        text: Im heißen Sommer sterben alle Wasserlinsen am Teich. Die Fadenalge bleibt. Wer leidet danach am meisten, die Stockente oder die Schnecke? Betrachte nur dieses Netz.
         options:
-          - text: Die Wasserlinse stirbt aus, denn die Ente hat sie vor Pilzen geschützt.
+          - text: Die Schnecke, weil sie ohne Wasserlinsen sicher verhungert.
             correct: false
-            info: Die Ente schützt die Linse nicht. Sie frisst sie.
-          - text: Nur der Rotfuchs ist betroffen, alle anderen Arten merken nichts.
-            correct: false
-            info: Auch die Wasserlinse ist betroffen, denn die Ente frisst sie nicht mehr.
-          - text: Die Linse wird weniger gefressen, der Fuchs hat hier keine Beute mehr.
+            info: Die Schnecke frisst auch Fadenalgen. Sie hat mehrere Nahrungsquellen.
+          - text: Die Stockente, sie frisst im Netz nur Wasserlinsen.
             correct: true
-            info: Die Linse hat einen Fresser weniger. Der Fuchs verliert hier seine einzige Beute.
-          - text: Die Schnecke und der Teichfrosch fressen mehr, weil die Ente fehlt.
+            info: Ohne Linse hat die Ente keine Nahrung mehr. Mehrere Nahrungsquellen machen ein Netz stabiler.
+          - text: Beide gleich schlimm, denn beide fressen Wasserlinsen.
             correct: false
-            info: Die Ente steht in keiner Kette von Schnecke und Frosch.
-        explanation: Eine fehlende Art trifft die Arten davor und dahinter im Netz.
+            info: Die Schnecke hat im Netz noch eine zweite Nahrung, die Ente nicht.
+          - text: Keine von beiden, denn Tiere finden immer anderes Futter.
+            correct: false
+            info: Im Netz hat die Ente keine andere Nahrung. In der Natur hängt es vom Ort ab.
+        explanation: Wer nur eine Nahrungsquelle hat, trifft ein Ausfall am härtesten.
       - type: single-choice
         id: ohne-zersetzer
         text: Ein Teich wird fünf Jahre lang beobachtet. Laub, tote Pflanzen und tote Tiere werden nicht zerlegt, weil es keine Zersetzer gibt. Was passiert vermutlich?
@@ -135,7 +135,7 @@ blocks:
         id: nur-fresser
         text: "Selin sagt: Wenn eine Art aus dem Netz verschwindet, merken es nur die Arten, die sie gefressen hat. Stimmt das?"
         answer: false
-        explanation: Auch die Arten, die von ihr gefressen wurden, merken es. Sie werden weniger gefressen und können zunehmen. Und die Arten, die sie gefressen hat, verlieren Nahrung. Die Folgen ziehen durch das ganze Netz.
+        explanation: Auch die Beute der verschwundenen Art merkt es. Sie wird nicht mehr gefressen und kann zunehmen. Und ihre Fresser verlieren Nahrung. Die Folgen ziehen durch das ganze Netz.
   - type: section
     id: rueckblick
     title: Das hast du geschafft
