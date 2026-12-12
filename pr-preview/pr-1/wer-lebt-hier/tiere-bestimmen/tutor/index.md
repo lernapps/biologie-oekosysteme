@@ -56,8 +56,8 @@ Auch Tiere bestimmst du an festen Merkmalen. Wie bei den Pflanzen passt ihr Bau 
 - **Stockente:** Zwischen den Zehen spannt eine Schwimmhaut. Weil sie wie ein Paddel mehr Wasser nach hinten schiebt, kommt die Ente schnell voran. Fett auf den Federn lässt Wasser abperlen, darum bleibt sie trocken.
 - **Graureiher:** Lange Beine, langer Hals und ein spitzer Schnabel. Weil er hoch steht, watet er im flachen Wasser und stößt auf Fische und Frösche. Schwimmhäute hat er keine. Zum Schwimmen ist er nicht gebaut.
 - **Teichfrosch:** Lange Hinterbeine mit Schwimmhäuten und glatte, feuchte Haut. Weil die Hinterbeine stark abstoßen, springt und schwimmt er schnell. Die feuchte Haut trocknet in der Sonne aus, darum bleibt er am Wasser.
-- **Spitzschlammschnecke (kurz: Schnecke):** Ein Haus aus Kalk auf dem Rücken. Weil das Haus hart ist, schützt es den weichen Körper.
-- **Königslibelle (kurz: Libelle):** Sechs Beine und vier lange, durchsichtige Flügel. Weil sie vier Flügel hat, fliegt sie schnell und fängt Insekten im Flug.
+- **Spitzschlammschnecke (kurz: Schnecke):** Ein Haus aus Kalk auf dem Rücken. Weil das Haus hart ist, schützt es den weichen Körper vor Feinden und vor dem Austrocknen. Mit der Raspelzunge schabt die Schnecke Algen ab.
+- **Königslibelle (kurz: Libelle):** Sechs Beine und vier lange, durchsichtige Flügel. Weil sie vier Flügel hat, wendet sie schnell und fängt Insekten im Flug. Ihre Larve lebt im Wasser und fängt Beute mit einer ausklappbaren Fangmaske.
 Der Vergleich mit einem Paddel gilt nur für die Form: Der Fuß lebt und wächst, ein Paddel nicht.
 
 **Beispiel: Die Tierkarte der Stockente**

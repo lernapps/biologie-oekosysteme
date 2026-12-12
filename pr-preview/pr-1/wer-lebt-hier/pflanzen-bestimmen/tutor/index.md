@@ -58,10 +58,10 @@ Eine **Art** erkennst du an **Merkmalen**. Das sind Eigenschaften, die du sehen 
 Der Bau einer Pflanze passt zu ihrem Ort, darum ist auch der Ort ein Merkmal.
 
 - **Seerose:** Breites, flaches Schwimmblatt, der Stiel ist voller Luftkanäle. Weil Luft leicht ist, macht sie Blatt und Stiel leicht, darum schwimmt das Blatt im Licht auf dem Wasser. Durch die Kanäle kommt auch Luft zur Wurzel im Schlamm. Auch Wurzeln atmen, und im Schlamm gibt es kaum Sauerstoff.
-- **Wasserlinse:** Winzige runde Blättchen, jedes mit einer kurzen Wurzel. Weil sie so klein und leicht sind, treiben sie zu einem grünen Teppich zusammen und fangen alle Licht.
+- **Wasserlinse:** Winzige runde Blättchen, jedes mit einer kurzen Wurzel. Die Wurzel hängt ins Wasser, nimmt dort Salze auf und hält das Blättchen im Gleichgewicht. Weil die Blättchen so klein und leicht sind, treiben sie zu einem grünen Teppich zusammen und fangen Licht.
 - **Schilf:** Schmale Blätter und hohler, glatter Halm. Weil ein Rohr leicht und stabil ist, hält der Halm Wind aus und wächst im Wasser hoch.
-- **Rohrkolben:** Schmale Blätter und oben ein brauner, dicker Kolben. Der Kolben besteht aus winzigen Blüten und später aus Samen. Weil er braun und dick ist, erkennst du die Art von weitem.
-- **Brennnessel:** Gezähnte Blätter mit Brennhaaren. Weil die Haare brennen, schützen sie vor vielen Fressfeinden, einige Raupen fressen sie trotzdem. Sie steht am Ufer auf nährstoffreichem Boden.
+- **Rohrkolben:** Schmale Blätter und oben ein brauner, dicker Kolben. Der Kolben ist ein dichter Blütenstand aus winzigen Blüten und trägt später Samen. Weil die Samen sehr leicht sind, verbreitet sie der Wind. Der dicke braune Kolben hilft dir auch beim Bestimmen.
+- **Brennnessel:** Gezähnte Blätter mit Brennhaaren. Der gezähnte Rand hilft nur beim Bestimmen, er hat keine besondere Aufgabe. Weil die Haare brennen, schützen sie vor vielen Fressfeinden, einige Raupen fressen sie trotzdem. Sie steht am Ufer auf nährstoffreichem Boden.
 Der Vergleich mit einem Rohr gilt nur für die Form: Der Halm lebt und wächst, ein Rohr nicht.
 
 Bild: Hohes Schilf am Ufer eines Teiches, der Wald steht dahinter. Die Halme sind schlank, die Blätter lang und schmal. Bildunterschrift: Schilf am Ufer. Seine Halme stehen im Wasser und im feuchten Boden.
