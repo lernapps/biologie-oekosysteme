@@ -5,59 +5,56 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Ökosysteme: Wer lebt hier und wie hängt alles zusammen?“ (lernapps/apps#415), Strang `biologie/umwelt`, Deutsch. Welle 1 baut Klasse 5-6; 7-8 und 9-10 kommen als Inkremente (`increment/7-8`, `increment/9-10`). Gemeinsame Regeln des Epics: `.epic/regeln.md` (gehen vor).
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Biologie, Klasse 5-6, alle Schulformen. Orientierung: KMK-Bildungsstandards Biologie (2024) und die Lernlandkarte `biologie` (https://lernapps.net/apps/map/biologie/). Kein Lehrplan nötig: die Karte gibt die Reihenfolge. Fachwörter wie die KMK.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Kapitel `wer-lebt-hier` (Ordner `src/wer-lebt-hier/`):
+- `arten-bestimmen`: „Ich kann Pflanzen und Tiere mit einem Bestimmungsschlüssel oder einer Bestimmungs-App bestimmen.“ Seiten `pflanzen-bestimmen`, `tiere-bestimmen`.
+- `oekosystem-grundbegriffe`: „Ich kann an einem heimischen Ökosystem wie Wiese, Wald oder Gewässer beschreiben, was Lebensraum (Biotop) und Lebensgemeinschaft (Biozönose) sind.“ Seite `biotop-biozoenose`.
+- Sammel-Wiederholung `wiederholung` (`pflanzenorgane`, `fotosynthese`).
+
+Kapitel `netz` (Ordner `src/netz/`):
+- `nahrungsbeziehungen`: „Ich kann Nahrungsketten und Nahrungsnetze zeichnen und darin Produzenten, Konsumenten und Destruenten zuordnen.“ Seiten `nahrungsketten`, `nahrungsnetz`.
+- `eingriffe-des-menschen`: „Ich kann an einem Beispiel beschreiben, wie Eingriffe des Menschen wie Düngung, Versiegelung oder Begradigung ein Ökosystem verändern.“ Seite `eingriffe`.
+
+Übungs-ids stehen je Seite in der Datei; sie sind sprechend (`kette-ordnen`, `pfeil-richtung`).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Jede Seite hat die Abschnitte `einstieg` (etwas beobachten, Ziel mit Frage; verrät nie, was erst erklärt wird), `erklaerung` (je Teil: Bau, Aufgabe, Grund „weil …, darum …“, vollständig vor jeder Frage; auf der Seite eine Liste „Teil: Bau → Aufgabe, weil …“, keine Tabelle mit mehr als 3 Spalten), `uebung` (4 bis 6 Übungen, mindestens die Hälfte anwenden, erklären, deuten), `rueckblick` (Netzbild mit Stand, Ausblick). Struktur-Funktion-Tabelle je Seite: `.vibe/research/struktur-funktion.md`; leere Zelle ist ein Fund. Geschichte: Klasse 6b am Teich (Jona, Selin, Mia, Frau Berg), Notizheft und Lupe, immer dieselben Figuren, nur Namen, keine Bilder von Kindern. Länge: höchstens 350 Wörter Lesetext je Seite.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+Erzeuger, Verbraucher, Zersetzer (KMK 2024); Glossar nennt auch Produzent, Konsument, Destruent. Biotop, Biozönose, Ökosystem, Nahrungskette, Nahrungsnetz, Bestimmungsschlüssel, Merkmal, Angepasstheit (nicht „Anpassung“). Pfeil „wird gefressen von“ (Pfeil zeigt zum Fresser; Stoffe und Energie gehen mit). Vermutung, Variable, Kontrolle, Ergebnis. Dezimalkomma, Einheiten mit Leerzeichen (10 cm). Anrede „du“. Fachwort beim ersten Vorkommen auf jeder Seite kurz erklären und ins Glossar.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- Fall deuten (`single-choice`): neuer Fall mit Beobachtung; falsche Optionen sind Fehlvorstellungen mit eigener Rückmeldung; richtige Option weder die längste noch immer an Platz 1.
+- Zuordnen (`matching`): Teil ↔ Aufgabe.
+- Einordnen (`multiple-choice`): Biotop/Biozönose mit Grenzfällen (Laub, Totholz).
+- Kette ordnen (`ordering`): Nahrungskette am Teich.
+- Aussage prüfen (`true-false`): Begründung im Feedback.
+- Zählen/Rechnen (`number`): Zählbogen, typische Fehlwerte.
+- Schlüssel anwenden: Foto + Schlüssel (Komponente `Bestimmungsschluessel`), Frage danach als `single-choice` mit Material.
+Musterseite: `src/netz/nahrungsketten.yaml`.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Echte Fotos der Arten (iNaturalist CC0/CC BY/CC BY-SA, Commons über web-fetch; Urheber im Feld `author`, Lizenz als SPDX in `licence`, Quelle = Beobachtungs-URL), Alt-Text sagt, was man sehen soll. Netzbild-Farben und Formen: Erzeuger grün (Kreis), Verbraucher orange (Quadrat), Zersetzer braun (Raute); Unterschied immer auch durch Form und Beschriftung. Pfeilstil ist Prop der Komponente und wird nach #405 angepasst. Schemata erst nach Suche freier Vorlagen, dann Fable; eigene Werke CC BY-SA 4.0, Urheber Oliver Jägle. Bilder unter 300 kB, mindestens 1200 px breit.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Klexikon (CC BY-SA 4.0: Ökosystem, Biotop, Nahrungskette, Teich, Dünger), BfN/UBA/NABU (zu belegen vor dem Schreiben zu Eutrophierung und Begradigung). Fakten, keine Sätze. Nicht gefolgt: Klexikon „Pflanzen holen Bausteine aus dem Boden“ (Fotosynthese-Seiten von #407/#405 gelten).
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
-
-## Rules learned from mistakes
-
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+1. Kompetenz aus `map/biologie` (strand `umwelt`), Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten anlegen, Kapitel in `src/app.yaml` eintragen.
+2. Arten nur aus `src/data/arten.yaml` (id, Name, Rolle, Bild, Lizenz) verwenden; neue Arten dort ergänzen und Bild nachweisen.
+3. Netzbild mit höherem `stufe` weiterführen (Kap. 3: Messwerte, Kap. 5: neue Pfeiltypen, Kap. 6: Energiepfeile).
+4. Struktur-Funktion-Tabelle ergänzen, Übungen nach den Mustern, Selbsteinschätzung des Kapitels.
+5. `npx --no -- lernapps check`, Seiten bei 360 und 1280 px ansehen, Prüfer (Lernende und Fach), commit.
