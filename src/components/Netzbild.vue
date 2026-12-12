@@ -107,7 +107,16 @@ function schalte(id: string) {
       </g>
       <g v-for="k in lage" :key="k.id" :class="['karte', k.rolle, { weg: entfernt.includes(k.id) }]">
         <rect
-          v-if="k.rolle === 'verbraucher'"
+          v-if="k.rolle === 'biotop'"
+          :x="ort[k.id]!.x - KW / 2"
+          :y="ort[k.id]!.y - KH / 2"
+          :width="KW"
+          :height="KH"
+          rx="3"
+          stroke-dasharray="5 3"
+        />
+        <rect
+          v-else-if="k.rolle === 'verbraucher'"
           :x="ort[k.id]!.x - KW / 2"
           :y="ort[k.id]!.y - KH / 2"
           :width="KW"
@@ -139,7 +148,7 @@ function schalte(id: string) {
         <span class="zeichen zersetzer" aria-hidden="true"></span>{{ zersetzer }}
       </li>
     </ul>
-    <figcaption class="pfeilliste">
+    <figcaption v-if="pfeile.length > 0" class="pfeilliste">
       <strong>{{ pfeilListe }}</strong>
       <ul>
         <li v-for="(p, i) in pfeile" :key="i">
@@ -211,6 +220,9 @@ function schalte(id: string) {
 }
 .karte.zersetzer polygon {
   fill: #d8bfa3;
+}
+.karte.biotop rect {
+  fill: #d9dee3;
 }
 .karte.weg {
   opacity: 0.35;
