@@ -160,11 +160,23 @@ blocks:
             correct: true
             info: Der Kolben ist ein festes Merkmal, das du sofort siehst.
         explanation: Eine gute Frage fragt nach einem festen Merkmal, das sich bei einer Art nicht ändert und bei der anderen fehlt.
-      - type: true-false
+      - type: single-choice
         id: fehler-schluessel
-        text: "Jona baut einen Schlüssel für Schilf und Rohrkolben. Seine erste Frage lautet: „Ist die Pflanze groß?“ Selin schlägt vor, stattdessen zu fragen: „Trägt sie oben einen braunen Kolben?“ Ist Selins Frage besser?"
-        answer: true
-        explanation: Selins Frage ist besser. Jeder schätzt „groß“ anders, und eine junge Pflanze ist noch klein. Ein junges Schilf würde als Rohrkolben bestimmt. Der Kolben ist ein festes Merkmal, das du sofort siehst.
+        text: "Jona baut einen Schlüssel für drei Arten. Frage 1: Ist die Pflanze größer als ein Meter? Ja: Schilf. Nein: weiter zu Frage 2. Frage 2: Schwimmt sie auf dem Wasser? Ja: Seerose. Nein: Wasserlinse. Welcher Fehler steckt im Schlüssel?"
+        options:
+          - text: Frage 2 ist falsch, denn auch die Wasserlinse schwimmt auf dem Wasser, nicht nur die Seerose.
+            correct: false
+            info: Das stimmt, aber Frage 2 allein lässt sich retten. Der Hauptfehler liegt in Frage 1.
+          - text: Ein Schlüssel darf nur Fragen mit Zahlen enthalten und keine Fragen nach dem Standort.
+            correct: false
+            info: Gute Fragen fragen nach festen, sichtbaren Merkmalen, nicht nach Zahlen.
+          - text: Es fehlt die Frage nach der Farbe der Blüten, die man im Sommer gut sehen kann.
+            correct: false
+            info: Die Blütenfarbe ist als Merkmal schlecht, denn sie hängt von der Jahreszeit ab.
+          - text: Frage 1 fragt nach der Größe, aber junge Pflanzen sind klein.
+            correct: true
+            info: Ein junges Schilf wäre kleiner als ein Meter und käme zu Frage 2.
+        explanation: Auch Frage 2 hat einen Fehler. Doch Frage 1 zeigt den Grundfehler. Feste, sichtbare Merkmale machen einen Schlüssel verlässlich.
       - type: single-choice
         id: luftkanaele
         text: Selin sieht auf einem Foto einen Seerosenstiel im Querschnitt. Er ist voller kleiner, mit Luft gefüllter Röhren. Was ist der Nutzen dieses Baus?

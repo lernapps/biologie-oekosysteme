@@ -131,11 +131,23 @@ blocks:
             correct: true
             info: Zersetzer geben Mineralstoffe zurück, ohne sie schließt sich der Kreislauf nicht.
         explanation: Pflanzen brauchen Mineralstoffe. Sie kommen aus dem Zerlegen von Totem zurück.
-      - type: true-false
-        id: nur-fresser
-        text: "Selin sagt: Verschwindet eine Art aus dem Netz, kann ihre Beute zunehmen, und ihre Fresser verlieren Nahrung. Stimmt das?"
-        answer: true
-        explanation: Die Beute wird nicht mehr gefressen und kann zunehmen. Die Fresser haben eine Nahrungsquelle weniger. Die Folgen ziehen durch das ganze Netz.
+      - type: single-choice
+        id: frosch-faellt-aus
+        text: Der Teichfrosch verschwindet aus dem Netz, weil sein Teich austrocknet. Was ist vermutlich zu erwarten?
+        options:
+          - text: Schnecke und Libelle werden weniger, weil der Frosch sie vorher vor anderen beschützt hat.
+            correct: false
+            info: Der Frosch frisst sie, er schützt sie nicht.
+          - text: Schnecke und Libelle werden nicht mehr gefressen, der Reiher hat weniger Nahrung.
+            correct: true
+            info: Die Beute des Frosches kann zunehmen. Sein Fresser, der Reiher, verliert eine Nahrungsquelle.
+          - text: Nur der Graureiher bemerkt es, Schnecke und Libelle bleiben ganz gleich wie vorher.
+            correct: false
+            info: Auch die Beute des Frosches spürt es, denn sie wird nicht mehr gefressen.
+          - text: Der Rotfuchs frisst nun Frösche und braucht dafür keine Enten mehr zu jagen.
+            correct: false
+            info: Im Netz führt kein Pfeil vom Frosch zum Fuchs.
+        explanation: Fällt eine Art weg, trifft es ihre Beute und ihre Fresser.
   - type: section
     id: rueckblick
     title: Das hast du geschafft

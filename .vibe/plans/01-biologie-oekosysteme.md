@@ -4,7 +4,7 @@
 archetype: explainer
 phase: commit
 prePushFailures: 0
-failedChecks: { app-content-guide: 1, checks-pass: 7 }
+failedChecks: { app-content-guide: 1, checks-pass: 8 }
 ---
 
 # Plan: biologie-oekosysteme, first version
