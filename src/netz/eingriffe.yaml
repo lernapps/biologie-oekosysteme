@@ -76,16 +76,6 @@ blocks:
     id: uebung
     title: Übungen
     blocks:
-      - type: ordering
-        id: folgen-ordnen
-        text: Der Nachbarteich wurde stark gedüngt. Bringe die Folgen in die Reihenfolge, in der sie nacheinander eintreten.
-        items:
-          - Dünger gelangt mit dem Regen in den Teich.
-          - Die Algen wachsen sehr stark.
-          - Viele Algen sterben ab.
-          - Zersetzer zerlegen die toten Algen und verbrauchen Sauerstoff.
-          - Fischen fehlt der Sauerstoff.
-        explanation: Jeder Schritt löst den nächsten aus. Das Netz reagiert in Folgen, nicht nur an einer Stelle.
       - type: single-choice
         id: algen-sauerstoff
         text: Selin wundert sich. Algen stellen bei der Fotosynthese Sauerstoff her. Warum fehlt den Fischen im grünen Teich trotzdem Sauerstoff?
@@ -175,15 +165,15 @@ blocks:
         id: urteil-begruendung
         text: "Selin und Jona urteilen über den Fischbesatz. Jona sagt: „Karpfen sind schön anzusehen, also ist es gut.“ Selin sagt: „Mit vielen Karpfen werden Kaulquappen und Libellenlarven weniger, also ist es für den Teich schlecht.“ Wessen Urteil ist besser begründet?"
         options:
-          - text: Selins Urteil, denn sie nennt eine prüfbare Folge im Netz.
-            correct: true
-            info: Die Folge lässt sich zählen. Die Wertung „schlecht“ bleibt trotzdem ihre Entscheidung.
-          - text: Jonas Urteil, denn Schönheit lässt sich gut erkennen.
+          - text: Jonas Urteil, denn Schönheit lässt sich gut erkennen und genießen.
             correct: false
             info: Schön ist eine Wertung. Sie sagt nichts darüber, was im Teich geschieht.
-          - text: Beide gleich, denn jedes Urteil ist nur eine Meinung.
+          - text: Beide gleich, denn jedes Urteil ist nur eine Meinung von vielen.
             correct: false
             info: Ein Urteil mit prüfbarem Fakt ist besser begründet als eines ohne.
+          - text: Selins, denn sie nennt eine prüfbare Folge im Netz.
+            correct: true
+            info: Die Folge lässt sich zählen. Die Wertung „schlecht“ bleibt trotzdem ihre Entscheidung.
           - text: Keins, denn über Teiche darf nur eine Lehrkraft urteilen.
             correct: false
             info: Jeder darf urteilen. Entscheidend ist, wie gut die Gründe sind.
