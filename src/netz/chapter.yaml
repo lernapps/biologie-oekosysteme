@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wer frisst wen?
+summary: Du stellst Nahrungsketten auf und ordnest den Lebewesen am Teich ihre Rolle zu.
+pages: [nahrungsketten, nahrungsnetz, eingriffe]
+selfAssessment:
+  pages:
+    - exercises:
+        - /netz/nahrungsketten/#kette-ordnen
+        - /netz/nahrungsketten/#pfeil-lesen
+        - /netz/nahrungsketten/#loeffler-schnabel
+    - exercises:
+        - /netz/nahrungsnetz/#frosch-faellt-aus
+        - /netz/nahrungsnetz/#ohne-zersetzer
+    - exercises:
+        - /netz/eingriffe/#algen-sauerstoff
+        - /netz/eingriffe/#versiegelung-fall
+        - /netz/eingriffe/#artenzahl-bach

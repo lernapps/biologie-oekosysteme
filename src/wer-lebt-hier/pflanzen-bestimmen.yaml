@@ -1,0 +1,220 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Pflanzen am Teich bestimmen
+description: "Pflanzen am Teich mit einem Bestimmungsschlüssel bestimmen und ihren Bau mit ihrem Standort verbinden."
+competencies: [arten-bestimmen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Pflanzen genau ansehen
+    blocks:
+      - type: text
+        text: |
+          Du kannst nach dieser Seite Pflanzen am Teich mit einem Bestimmungsschlüssel bestimmen.           Jona, Selin und Mia stehen am Teich. Mia fotografiert zwei Pflanzen. Sieh sie dir genau an: Wo wachsen sie, und wie sehen die Blätter aus?
+      - type: figure
+        image: images/seerose.jpg
+        alt: "Viele runde, grüne Blätter liegen flach auf dem Wasser. Dazwischen blühen einige weiße Blüten."
+        caption: Die erste Pflanze steht im Wasser, ihre Blätter liegen flach auf der Oberfläche.
+        source: https://www.inaturalist.org/observations/129263341
+        author: Alexis Tinker-Tsavalas
+        licence: CC-BY-4.0
+      - type: figure
+        image: images/brennnessel.jpg
+        alt: "Ein dichter Busch mit vielen grünen Blättern. Der Blattrand ist gezähnt, die Blattspitzen sind lang. Dahinter steht eine Wand."
+        caption: Die zweite Pflanze wächst am Ufer auf dem Land. Ihre Blätter haben einen gezähnten Rand.
+        source: https://www.inaturalist.org/observations/27143896
+        author: Robert H. Wardell
+        licence: CC0-1.0
+  - type: section
+    id: erklaerung
+    title: So bestimmst du eine Pflanze
+    blocks:
+      - type: section
+        id: merkmale
+        title: Feste Merkmale und ihr Grund
+        blocks:
+          - type: text
+            text: |
+              Eine **Art** erkennst du an **Merkmalen**. Das sind Eigenschaften, die du sehen kannst, zum Beispiel die Blattform oder der Ort, an dem die Pflanze wächst. Gut sind Merkmale, die sich nicht ändern. Größe und Farbe eignen sich schlecht, denn sie hängen von Alter und Licht ab.
+
+              Der Bau einer Pflanze passt zu ihrem Ort, darum ist auch der Ort ein Merkmal.
+          - type: text
+            text: |
+              - **Seerose:** Breites, flaches Schwimmblatt, der Stiel ist voller Luftkanäle. Weil Luft leicht ist, macht sie Blatt und Stiel leicht, darum schwimmt das Blatt im Licht auf dem Wasser. Durch die Kanäle kommt auch Luft zur Wurzel im Schlamm. Auch Wurzeln atmen, und im Schlamm gibt es kaum Sauerstoff.
+              - **Wasserlinse:** Winzige runde Blättchen, jedes mit einer kurzen Wurzel. Die Wurzel hängt ins Wasser, nimmt dort Salze auf und hält das Blättchen im Gleichgewicht. Weil die Blättchen so klein und leicht sind, treiben sie zu einem grünen Teppich zusammen und fangen Licht.
+              - **Schilf:** Schmale Blätter und hohler, glatter Halm. Weil ein Rohr leicht und stabil ist, hält der Halm Wind aus und wächst im Wasser hoch.
+              - **Rohrkolben:** Schmale Blätter und oben ein brauner, dicker Kolben. Der Kolben ist ein dichter Blütenstand aus winzigen Blüten und trägt später Samen. Weil die Samen sehr leicht sind, verbreitet sie der Wind. Der dicke braune Kolben hilft dir auch beim Bestimmen.
+              - **Brennnessel:** Gezähnte Blätter mit Brennhaaren. Der gezähnte Rand hilft nur beim Bestimmen, er hat keine besondere Aufgabe. Weil die Haare brennen, schützen sie vor vielen Fressfeinden, einige Raupen fressen sie trotzdem. Sie steht am Ufer auf nährstoffreichem Boden.
+              Der Vergleich mit einem Rohr gilt nur für die Form: Der Halm lebt und wächst, ein Rohr nicht.
+          - type: figure
+            image: images/schilf.jpg
+            alt: "Hohes Schilf am Ufer eines Teiches, der Wald steht dahinter. Die Halme sind schlank, die Blätter lang und schmal."
+            caption: Schilf am Ufer. Seine Halme stehen im Wasser und im feuchten Boden.
+            source: https://www.inaturalist.org/observations/412205491
+            author: Katrin Simon
+            licence: CC-BY-4.0
+          - type: figure
+            image: images/wasserlinse.jpg
+            alt: "Von oben gesehen: viele winzige, runde grüne Blättchen schwimmen dicht an dicht auf dem Wasser."
+            caption: Wasserlinsen. Jede ist nur wenige Millimeter groß.
+            source: https://www.inaturalist.org/observations/51938835
+            author: Peter Gabler
+            licence: CC0-1.0
+          - type: figure
+            image: images/rohrkolben.jpg
+            alt: "Hohe, schmale Blätter. Dazwischen stehen zwei braune, dicke Kolben wie Würste auf langen Stielen."
+            caption: Rohrkolben mit zwei braunen Kolben.
+            source: https://www.inaturalist.org/observations/386842677
+            author: Llydia (darrkflower)
+            licence: CC0-1.0
+          - type: definition
+            term: Art
+            explanation: Eine Gruppe von Lebewesen, die gleich gebaut sind und sich miteinander fortpflanzen können.
+          - type: definition
+            term: Merkmal
+            explanation: Eine Eigenschaft, an der du eine Art erkennst, zum Beispiel die Blattform.
+      - type: section
+        id: schluessel
+        title: Der Bestimmungsschlüssel
+        blocks:
+          - type: text
+            text: |
+              Ein **Bestimmungsschlüssel** stellt dir Fragen. Du antwortest mit Ja oder Nein, und jede Antwort führt zur nächsten Frage, bis nur noch eine Art übrig ist. Jede Frage teilt die Arten in zwei Gruppen, wie bei einer Gabelung. Eine gute Frage fragt nach einem festen Merkmal, das du sofort siehst. Probiere den Schlüssel an den Fotos auf dieser Seite aus.
+          - type: vue-component
+            component: Bestimmungsschluessel
+            props:
+              titel: Bestimmungsschlüssel für fünf Pflanzen am Teich
+              start: schwimmt
+              anleitung: Sieh dir das Foto der Pflanze an und beantworte jede Frage.
+              ja: "Ja"
+              nein: "Nein"
+              zurueck: Einen Schritt zurück
+              neu: Neu beginnen
+              weg: Dein Weg
+              ergebnisText: "Das ist:"
+              schritte:
+                - {
+                    id: schwimmt,
+                    frage: "Schwimmt die Pflanze mit ihren Blättern auf dem Wasser?",
+                    ja: winzig,
+                    nein: gras,
+                  }
+                - {
+                    id: winzig,
+                    frage: "Sind die Blättchen winzig und kleiner als ein Fingernagel?",
+                    ja: linse,
+                    nein: rose,
+                  }
+                - { id: gras, frage: "Sind die Blätter lang und schmal wie Gras?", ja: kolben, nein: nessel }
+                - {
+                    id: kolben,
+                    frage: "Trägt sie oben einen braunen Kolben wie eine Wurst?",
+                    ja: rohrkolben,
+                    nein: schilf,
+                  }
+              ergebnisse:
+                - { id: linse, name: Wasserlinse, merkmal: "Winzige Blättchen auf dem Wasser." }
+                - { id: rose, name: Seerose, merkmal: "Großes, rundes Schwimmblatt." }
+                - { id: rohrkolben, name: Rohrkolben, merkmal: "Schmale Blätter und ein brauner Kolben." }
+                - { id: schilf, name: Schilf, merkmal: "Schmale Blätter und ein hoher, hohler Halm ohne Kolben." }
+                - { id: nessel, name: Brennnessel, merkmal: "Gezähnte Blätter am Ufer." }
+            nojs: |
+              Ein Ja-Nein-Schlüssel für fünf Pflanzen. 1. Schwimmt die Pflanze mit ihren Blättern auf dem Wasser? Ja: weiter zu 2. Nein: weiter zu 3. 2. Sind die Blättchen winzig, kleiner als ein Fingernagel? Ja: Wasserlinse. Nein: Seerose. 3. Sind die Blätter lang und schmal wie Gras? Ja: weiter zu 4. Nein: Brennnessel. 4. Trägt sie oben einen braunen Kolben wie eine Wurst? Ja: Rohrkolben. Nein: Schilf.
+          - type: definition
+            term: Bestimmungsschlüssel
+            explanation: Eine Folge von Ja-Nein-Fragen, mit der du eine Art bestimmst.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: schluessel-winter
+        text: Im Winter findet Mia am Ufer eine Pflanze mit langen, schmalen Blättern. Der braune Kolben ist aufgeplatzt und hängt als weiße Wolle am Stiel. Sie benutzt den Schlüssel und kommt bei „Schilf“ an. Was stimmt?
+        options:
+          - text: Es ist ein Rohrkolben, aber im Winter fehlt der Kolben. Darum landet er bei Schilf.
+            correct: true
+            info: Ein Schlüssel funktioniert nur, wenn das gefragte Merkmal zu sehen ist. Im Winter fehlt es.
+          - text: Das Ergebnis passt, denn die Pflanze hat schmale Blätter wie das Schilf, mehr braucht es nicht.
+            correct: false
+            info: Schilf hat schmale Blätter, aber der Rohrkolben auch. Das trennt die beiden nicht.
+          - text: Der Schlüssel ist falsch, weil er den Rohrkolben gar nicht kennt und nur Schilf kennt.
+            correct: false
+            info: Der Schlüssel kennt den Rohrkolben. Er findet ihn über den braunen Kolben.
+          - text: Die Pflanze ist eine Brennnessel, weil sie am Ufer steht und im Winter anders aussieht.
+            correct: false
+            info: Die Brennnessel hat breite, gezähnte Blätter.
+        explanation: Ein Bestimmungsschlüssel braucht Merkmale, die du zur Zeit der Beobachtung sehen kannst. Prüfe das Ergebnis am Foto oder an einem zweiten Merkmal.
+      - type: single-choice
+        id: trennende-frage
+        text: Schilf und Rohrkolben sehen ähnlich aus. Beide haben schmale Blätter und stehen am Wasser. Welche Frage trennt die beiden am besten?
+        options:
+          - text: Ist die Pflanze grün?
+            correct: false
+            info: Beide sind grün, die Frage trennt nicht.
+          - text: Ist die Pflanze höher als ein Mensch?
+            correct: false
+            info: Die Höhe hängt von Alter und Standort ab, und jeder schätzt anders.
+          - text: Steht sie am Wasser?
+            correct: false
+            info: Beide stehen am Wasser, die Frage trennt nicht.
+          - text: Trägt sie oben einen braunen Kolben?
+            correct: true
+            info: Der Kolben ist ein festes Merkmal, das du sofort siehst.
+        explanation: Eine gute Frage fragt nach einem festen Merkmal, das sich bei einer Art nicht ändert und bei der anderen fehlt.
+      - type: single-choice
+        id: fehler-schluessel
+        text: "Jona baut einen Schlüssel für drei Arten. Frage 1: Ist die Pflanze größer als ein Meter? Ja: Schilf. Nein: weiter zu Frage 2. Frage 2: Schwimmt sie auf dem Wasser? Ja: Seerose. Nein: Wasserlinse. Welcher Fehler steckt im Schlüssel?"
+        options:
+          - text: Frage 2 ist falsch, denn auch die Wasserlinse schwimmt auf dem Wasser, nicht nur die Seerose.
+            correct: false
+            info: Das stimmt, aber Frage 2 allein lässt sich retten. Der Hauptfehler liegt in Frage 1.
+          - text: Ein Schlüssel darf nur Fragen mit Zahlen enthalten und keine Fragen nach dem Standort.
+            correct: false
+            info: Gute Fragen fragen nach festen, sichtbaren Merkmalen, nicht nach Zahlen.
+          - text: Es fehlt die Frage nach der Farbe der Blüten, die man im Sommer gut sehen kann.
+            correct: false
+            info: Die Blütenfarbe ist als Merkmal schlecht, denn sie hängt von der Jahreszeit ab.
+          - text: Frage 1 fragt nach der Größe, aber junge Pflanzen sind klein.
+            correct: true
+            info: Ein junges Schilf wäre kleiner als ein Meter und käme zu Frage 2.
+        explanation: Auch Frage 2 hat einen Fehler. Doch Frage 1 zeigt den Grundfehler. Feste, sichtbare Merkmale machen einen Schlüssel verlässlich.
+      - type: single-choice
+        id: luftkanaele
+        text: Selin sieht auf einem Foto einen Seerosenstiel im Querschnitt. Er ist voller kleiner, mit Luft gefüllter Röhren. Was ist der Nutzen dieses Baus?
+        options:
+          - text: Die Röhren saugen Wasser aus dem Teich nach oben zum Blatt.
+            correct: false
+            info: Die Röhren sind mit Luft gefüllt, nicht mit Wasser.
+          - text: Das Blatt schwimmt, und Luft kommt zur Wurzel.
+            correct: true
+            info: Der Bau passt zum Ort. Im Schlamm gibt es wenig Luft.
+          - text: Die Röhren schützen die Pflanze vor hungrigen Fressfeinden.
+            correct: false
+            info: Das tun bei der Brennnessel die Brennhaare.
+          - text: Die Röhren lassen das Blatt untergehen, damit es kühl bleibt.
+            correct: false
+            info: Das Blatt liegt oben, damit es Licht bekommt.
+        explanation: Luft macht leicht. Darum liegt das Blatt oben im Licht, und die Wurzel bekommt Luft.
+  - type: section
+    id: rueckblick
+    title: Das hast du geschafft
+    blocks:
+      - type: text
+        text: Du kannst Pflanzen am Teich bestimmen und weißt, warum ihr Bau zu ihrem Ort passt. Im Netzbild liegen jetzt die ersten Karten. Auf der nächsten Seite bestimmst du Tiere.
+      - type: vue-component
+        component: Netzbild
+        props:
+          titel: Das Netzbild mit den Pflanzen
+          hoehe: 130
+          knoten:
+            - { id: linse, name: Wasserlinse, rolle: erzeuger, x: 0, y: 0 }
+            - { id: rose, name: Seerose, rolle: erzeuger, x: 100, y: 0 }
+            - { id: schilf, name: Schilf, rolle: erzeuger, x: 0, y: 100 }
+            - { id: rohr, name: Rohrkolben, rolle: erzeuger, x: 100, y: 100 }
+          pfeile: []
+          erzeuger: Pflanze
+          verbraucher: Tier
+          zersetzer: Pilz
+          pfeilListe: Die Pfeile als Liste
+          pfeilText: "{von} wird gefressen von {nach}."
+        nojs: |
+          Das Netzbild enthält vier Karten von Pflanzen: Wasserlinse, Seerose, Schilf und Rohrkolben. Pfeile gibt es noch nicht.

@@ -1,0 +1,196 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Eingriffe des Menschen
+description: "Beschreiben, wie Düngung, Fischbesatz, Versiegelung und Begradigung ein Ökosystem verändern, und mit Gründen urteilen."
+competencies: [eingriffe-des-menschen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Der Nachbarteich
+    blocks:
+      - type: text
+        text: |
+          Du kannst nach dieser Seite beschreiben, wie ein Eingriff des Menschen ein Ökosystem verändert, und dein Urteil mit Gründen stützen. Die Teichlebewesen hängen im Nahrungsnetz zusammen, jetzt greift ein Mensch ein.
+
+          Jona erzählt: „Am Nachbarteich ist im Sommer das Wasser grün und trüb, und tote Fische treiben darin. Davor wurde das Feld daneben gedüngt.“ Selin nimmt eine Wasserprobe und sieht unter dem Mikroskop viele grüne Fäden.
+      - type: figure
+        image: images/spirogyra.jpg
+        alt: "Ein langer, durchsichtiger Faden unter dem Mikroskop. Darin windet sich ein grünes Band in Spiralen."
+        caption: Fadenalge (Spirogyra) unter dem Mikroskop, stark vergrößert.
+        source: https://www.inaturalist.org/observations/289961804
+        author: Hannes Dahm
+        licence: CC-BY-4.0
+  - type: section
+    id: erklaerung
+    title: Was ein Eingriff auslöst
+    blocks:
+      - type: text
+        text: |
+          Ein **Eingriff** ist, wenn Menschen etwas an einem Ökosystem ändern. Er trifft zuerst das Biotop oder eine Art und zieht dann durch das Nahrungsnetz. Vier Beispiele:
+
+          - **Düngung:** Dünger enthält Mineralstoffe. Regen spült ihn in den Teich. Weil Algen damit stark wachsen, wird das Wasser grün. Sterben sie ab, zerlegen Zersetzer sie und verbrauchen dabei Sauerstoff. Darum fehlt den Fischen der Sauerstoff im Wasser.
+          - **Fischbesatz:** Angler setzen viele Karpfen ein. Weil Karpfen am Grund Schnecken und Insektenlarven fressen, gibt es bald weniger Schnecken. Dann hat der Teichfrosch weniger Nahrung.
+          - **Versiegelung:** Asphalt und Beton decken den Boden ab. Weil das Regenwasser nicht versickern kann, läuft es schnell in den Bach, und der Boden bekommt weniger Wasser.
+          - **Begradigung:** Ein Bach wird in ein gerades, glattes Bett gelegt. Weil ein gleichförmiges Bett wenig Laichplätze und Verstecke bietet, verschlechtern sich die Lebensbedingungen für viele Fische.
+      - type: vue-component
+        component: Netzbild
+        props:
+          titel: Das Nahrungsnetz mit dem eingesetzten Karpfen
+          hoehe: 290
+          knoten:
+            - { id: linse, name: Wasserlinse, rolle: erzeuger, x: 0, y: 0 }
+            - { id: alge, name: Fadenalge, rolle: erzeuger, x: 60, y: 0 }
+            - { id: ente, name: Stockente, rolle: verbraucher, x: 0, y: 34 }
+            - { id: schnecke, name: Schnecke, rolle: verbraucher, x: 50, y: 34 }
+            - { id: libelle, name: Libelle, rolle: verbraucher, x: 100, y: 34 }
+            - { id: fuchs, name: Rotfuchs, rolle: verbraucher, x: 0, y: 68 }
+            - { id: frosch, name: Teichfrosch, rolle: verbraucher, x: 75, y: 68 }
+            - { id: pilz, name: Hallimasch, rolle: zersetzer, x: 0, y: 100 }
+            - { id: karpfen, name: Karpfen, rolle: verbraucher, x: 50, y: 100 }
+            - { id: reiher, name: Graureiher, rolle: verbraucher, x: 100, y: 100 }
+          pfeile:
+            - { von: linse, nach: ente }
+            - { von: linse, nach: schnecke }
+            - { von: alge, nach: schnecke }
+            - { von: ente, nach: fuchs }
+            - { von: schnecke, nach: frosch }
+            - { von: libelle, nach: frosch }
+            - { von: frosch, nach: reiher }
+            - { von: schnecke, nach: karpfen }
+          entfernbar: true
+          entfernenText: "Wähle eine Art und sieh, wen es betrifft. Der Karpfen wurde vom Menschen eingesetzt:"
+          folgeStart: "Noch ist keine Art entfernt."
+          folgeMehr: "{name} wird weniger gefressen (entfernt: {art}) und kann zunehmen."
+          folgeWeniger: "{name} verliert Nahrung (entfernt: {art})."
+          folgeKein: "{name} hat in diesem Netz keine Nahrung mehr (entfernt: {art})."
+          folgeZersetzer: "Ohne {name} bleibt Totes liegen, und die Mineralstoffe kommen nicht mehr in den Boden zurück."
+          folgeHinweis: "Das sind nur die ersten Folgen."
+          erzeuger: Erzeuger
+          verbraucher: Verbraucher
+          zersetzer: Zersetzer
+          pfeilListe: Die Pfeile als Liste
+          pfeilText: "{von} wird gefressen von {nach}."
+        nojs: |
+          Das Nahrungsnetz vom Teich mit dem eingesetzten Karpfen. Neun Karten wie auf der Seite davor, dazu Karpfen. Neuer Pfeil: Schnecke wird gefressen von Karpfen. Mit dem Knopf Karpfen kann man die Folgen ansehen.
+      - type: text
+        text: |
+          Wer über einen Eingriff urteilt, trennt zwei Dinge. Ein **Fakt** lässt sich prüfen: „Nach der Begradigung gibt es weniger Laichplätze für Fische.“ Eine **Wertung** sagt, was jemand gut oder schlecht findet: „Ein gerader Bach ist schöner.“ Ein gutes Urteil stützt die Wertung auf Fakten.
+      - type: definition
+        term: Fakt
+        explanation: Eine Aussage, die man prüfen kann, zum Beispiel durch Beobachten oder Zählen.
+      - type: definition
+        term: Wertung
+        explanation: Eine Aussage darüber, was jemand gut oder schlecht findet.
+      - type: definition
+        term: Eingriff
+        explanation: Eine Änderung des Menschen an einem Ökosystem, zum Beispiel Düngung, Fischbesatz, Versiegelung oder Begradigung.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: algen-sauerstoff
+        text: Selin wundert sich. Algen stellen bei der Fotosynthese Sauerstoff her. Warum fehlt den Fischen im grünen Teich trotzdem Sauerstoff?
+        options:
+          - text: Der Dünger vergiftet die Fische sofort, sobald er im Wasser ist.
+            correct: false
+            info: Der Dünger wirkt vor allem über die Algen. Die Fische ersticken am Sauerstoffmangel.
+          - text: Zersetzer verbrauchen beim Zerlegen toter Algen Sauerstoff.
+            correct: true
+            info: Zersetzer brauchen Sauerstoff, wenn sie viel Totes zerlegen.
+          - text: Die vielen Algen nehmen den Fischen den Platz zum Schwimmen weg.
+            correct: false
+            info: Platz ist hier nicht das Problem. Es fehlt Sauerstoff im Wasser.
+          - text: Algen stellen keinen Sauerstoff her, sie verbrauchen ihn nur.
+            correct: false
+            info: Algen stellen bei Licht Sauerstoff her. Der Mangel kommt, wenn viele absterben.
+        explanation: Die vielen Algen werden zum Problem, wenn sie sterben. Dann wird viel Totes zerlegt, und das braucht Sauerstoff.
+      - type: single-choice
+        id: besatz-folgen
+        text: Angler setzen viele Karpfen ein. Sie fressen am Grund Schnecken. Schau auf das Netz. Welche Folgen sind zu erwarten?
+        options:
+          - text: Nur die Schnecke ändert sich, alle anderen Arten im Netz merken nichts davon und bleiben gleich.
+            correct: false
+            info: Die Folgen ziehen durch das Netz, auch zum Teichfrosch.
+          - text: Weniger Schnecken, weniger Nahrung für den Frosch, Linse und Alge werden weniger gefressen.
+            correct: true
+            info: "Zwei Schritte: Die Schnecke wird weniger. Ihre Fresser verlieren Nahrung, und ihre Beute wird weniger gefressen."
+          - text: Der Teichfrosch hat mehr Nahrung, weil die Karpfen die Schnecken für ihn sammeln und übrig lassen.
+            correct: false
+            info: Karpfen fressen die Schnecken selbst. Für den Frosch bleiben weniger.
+          - text: Der Graureiher verliert sofort alle Nahrung und verschwindet vom Teich.
+            correct: false
+            info: Der Reiher frisst Frösche. Die Folge kommt später und nicht sofort.
+        explanation: Ein neuer Fresser trifft zuerst seine Beute. Dann ziehen die Folgen weiter durch das Netz.
+      - type: single-choice
+        id: artenzahl-bach
+        text: Eine Klasse zählt Tierarten an zwei Abschnitten eines Baches. Jona sagt, im begradigten Abschnitt B gebe es weniger Arten, also schade die Begradigung. Selin fragt zuerst etwas anderes. Was muss man wissen, bevor man A und B vergleicht?
+        material:
+          - type: table
+            caption: Gezählte Tierarten (Beispielwerte)
+            header: ["Abschnitt", "Arten"]
+            rowHeaders: true
+            rows:
+              - ["A naturnah", "18"]
+              - ["B begradigt", "6"]
+        options:
+          - text: Ob der Abschnitt A für Spaziergänger schöner aussieht als der Abschnitt B.
+            correct: false
+            info: Aussehen ist eine Wertung. Für den Vergleich zählt, wie gezählt wurde.
+          - text: Ob in Abschnitt B mehr Fische leben als in Abschnitt A zusammen.
+            correct: false
+            info: Das beantwortet die Frage nicht. Gefragt ist, ob die Zählung vergleichbar ist.
+          - text: Ob beide Abschnitte gleich lang und gleich weit gezählt wurden.
+            correct: true
+            info: Wer länger oder auf mehr Strecke zählt, findet mehr Arten. Nur dann sind die Zahlen vergleichbar.
+          - text: Nichts, denn 18 ist größer als 6, und damit ist der Fall klar.
+            correct: false
+            info: Eine Zahl allein beweist nichts, wenn die Zählung verschieden war.
+        explanation: Fakten brauchen eine faire Messung. Erst bei gleicher Zähldauer und Strecke sagt der Unterschied etwas über die Begradigung.
+      - type: single-choice
+        id: versiegelung-fall
+        text: Ein Bach hat nach demselben Regen an zwei Messstellen unterschiedliche Pegel. Was lässt sich aus der Tabelle schließen?
+        material:
+          - type: table
+            caption: Pegelanstieg nach 30 mm Regen (Beispielwerte)
+            header: ["Messstelle", "Anstieg", "Dauer"]
+            rowHeaders: true
+            rows:
+              - ["Unterhalb einer Wiese", "20 cm", "3 Stunden"]
+              - ["Unterhalb eines Parkplatzes", "60 cm", "1 Stunde"]
+        options:
+          - text: Unterhalb des Parkplatzes hat es mehr geregnet als unterhalb der Wiese, darum steigt der Bach dort stärker.
+            correct: false
+            info: Beide haben dieselbe Regenmenge bekommen, 30 mm.
+          - text: Die Wiese gibt Wasser ab und lässt den Bach dort sehr viel schneller steigen als sonst.
+            correct: false
+            info: Die Wiese lässt Regen versickern. Darum steigt der Bach dort langsamer.
+          - text: Der Bach ist unterhalb der Wiese viel tiefer und steigt darum weniger stark an.
+            correct: false
+            info: Über die Tiefe sagt die Tabelle nichts. Sie zeigt nur den Anstieg.
+          - text: Der Bach steigt unter dem Parkplatz höher und schneller, Regen versickert dort nicht.
+            correct: true
+            info: Versiegelte Flächen lassen Regen nicht in den Boden, er fließt rasch ab.
+        explanation: Aus den Zahlen liest du nur den Unterschied. Der Grund dafür ist, dass Regen auf versiegelter Fläche schnell abfließt.
+      - type: multiple-choice
+        id: fakt-wertung
+        text: Mia und Jona streiten über Fischbesatz. Welche Sätze sind Fakten, die man prüfen kann? Wähle alle aus.
+        options:
+          - text: Karpfen fressen Schnecken und Insektenlarven.
+            correct: true
+            info: Das lässt sich im Teich beobachten und zählen.
+          - text: Zu viele Karpfen schaden dem Teich.
+            correct: false
+            info: „Schaden“ ist eine Wertung. Prüfbar ist nur, wie viele Karpfen es gibt und was sich ändert.
+          - text: Nach dem Besatz gab es im Teich weniger Libellenlarven als vorher.
+            correct: true
+            info: Das lässt sich durch Zählen prüfen.
+          - text: Im Teich leben 40 Karpfen.
+            correct: true
+            info: Das lässt sich fangen und zählen.
+        explanation: Fakten lassen sich beobachten oder zählen. Wertungen sagen, was jemand gut oder schlecht findet.
+  - type: section
+    id: rueckblick
+    title: Das hast du geschafft
+    blocks:
+      - type: text
+        text: Du kannst beschreiben, wie ein Eingriff durch das Netz zieht, und du trennst Fakten von Wertungen. Damit hast du die Kapitel für Klasse 5 und 6 durchgearbeitet. Später misst du, was ein Ökosystem prägt, und fragst, wie es sich verändert.
