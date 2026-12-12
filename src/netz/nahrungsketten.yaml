@@ -80,7 +80,7 @@ blocks:
           - type: figure
             image: images/hallimasch.jpg
             alt: "Mehrere honigbraune Pilze mit Hut und Stiel wachsen aus einem morschen Baumstamm. Die Hüte sind schuppig."
-            caption: Der Hallimasch lebt von Totholz und ist dort ein Zersetzer. Den Hut siehst du, die Fäden stecken im Holz.
+            caption: Der Hallimasch zersetzt Totholz, kann aber auch lebende Bäume befallen. Den Hut siehst du, die Fäden stecken im Holz.
             source: https://www.inaturalist.org/observations/320882290
             author: Heiko Weber
             licence: CC-BY-4.0
@@ -147,16 +147,16 @@ blocks:
         id: zersetzer-versuch
         text: Selin vergräbt zwei gleiche Äste in zwei Eimern. Beide stehen kühl und gleich feucht. Im ersten Eimer ist frische Walderde, im zweiten Erde, die zuvor stark erhitzt wurde. Nach einem Jahr ist der Ast im ersten Eimer weich und krümelig, im zweiten fast unverändert. Was erklärt das?
         options:
-          - text: In der Walderde haben Pilze und andere Zersetzer gelebt, in der erhitzten Erde nicht mehr.
-            correct: true
-            info: Hitze tötet die Zersetzer in der Erde. Ohne sie bleibt das Holz fest.
-          - text: Die Hitze hat dem Ast alle Stoffe entzogen, darum bleibt er fest.
+          - text: Die Hitze hat dem Ast im zweiten Eimer die Stoffe entzogen.
             correct: false
             info: Die Hitze wirkte nur auf die Erde, nicht auf den Ast.
-          - text: Frische Erde enthält Wasser, das Holz weich macht.
+          - text: Die frische Erde enthält Wasser, das Holz weich macht.
             correct: false
-            info: Beide Eimer sind gleich feucht. Wasser allein erklärt den Unterschied nicht.
-          - text: Jedes Holz wird von allein weich, wenn genug Zeit vergeht.
+            info: Beide Eimer sind gleich feucht. Wasser erklärt den Unterschied nicht.
+          - text: In der Walderde lebten Zersetzer, in der erhitzten Erde nicht mehr.
+            correct: true
+            info: Hitze tötet die Zersetzer in der Erde. Ohne sie bleibt das Holz fest.
+          - text: Holz wird von allein weich, wenn genug Zeit vergeht.
             correct: false
             info: Dann wäre auch der zweite Ast weich geworden.
         explanation: Beide Eimer unterscheiden sich nur in der Erde. Wo Zersetzer lebten, wurde das Holz zerlegt.

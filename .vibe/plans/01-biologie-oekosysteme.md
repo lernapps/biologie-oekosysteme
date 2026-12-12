@@ -199,8 +199,9 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Orchestrator: Ja, die anderen Seiten folgen dem Muster. zersetzer-versuch angleichen (gleiche Länge, gleicher Ton), alle Übungen von Anfang an so schreiben. Pfeilrichtung einmal ausdrücklich im Text und eine Übung Pfeil lesen. Pfeile von #405 nur wo Stoffe fließen; für 'wird gefressen von' bleibt mein Pfeil. iNaturalist 1024 px ok (Nachtrag 8). Fische: Rutilus rutilus oder Perca fluviatilis mit original probieren, sonst bleibt die Kette. Hallimasch: Satz 'kann auch lebende Bäume befallen' oder reiner Zersetzer (Regenwurm, Bakterien/Schimmel). Steckbrief von #406 kommt nach dessen Musterseite.
 - [ ] Komponente Bestimmungsschluessel mit Test und nojs; Seite pflanzen-bestimmen (iNaturalist-Fotos, Nachweis)
 - [ ] Seite tiere-bestimmen mit Freiland-Anleitung
 - [ ] Seite biotop-biozoenose und Sammel-Wiederholung
