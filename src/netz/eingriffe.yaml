@@ -1,0 +1,155 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Eingriffe des Menschen
+description: "Beschreiben, wie Düngung, Fischbesatz und Begradigung ein Ökosystem verändern, und mit Gründen urteilen."
+competencies: [eingriffe-des-menschen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Der Nachbarteich
+    blocks:
+      - type: text
+        text: |
+          Du kannst nach dieser Seite beschreiben, wie ein Eingriff des Menschen ein Ökosystem verändert, und dein Urteil mit Gründen stützen. Die Teichlebewesen hängen im Nahrungsnetz zusammen, jetzt greift ein Mensch ein.
+
+          Jona erzählt: „Am Nachbarteich ist im Sommer das Wasser grün, und tote Fische treiben darin. Davor wurde das Feld daneben gedüngt.“ Selin nimmt eine Wasserprobe und sieht unter dem Mikroskop viele grüne Fäden.
+      - type: figure
+        image: images/spirogyra.jpg
+        alt: "Ein langer, durchsichtiger Faden unter dem Mikroskop. Darin windet sich ein grünes Band in Spiralen."
+        caption: Fadenalge (Spirogyra) unter dem Mikroskop, stark vergrößert.
+        source: https://www.inaturalist.org/observations/289961804
+        author: Hannes Dahm
+        licence: CC-BY-4.0
+  - type: section
+    id: erklaerung
+    title: Was ein Eingriff auslöst
+    blocks:
+      - type: text
+        text: |
+          Ein **Eingriff** ist, wenn Menschen etwas an einem Ökosystem ändern. Er trifft zuerst das Biotop oder eine Art und zieht dann durch das Nahrungsnetz. Drei Beispiele:
+
+          - **Düngung:** Dünger enthält Mineralstoffe. Regen spült ihn in den Teich. Weil Algen damit stark wachsen, wird das Wasser grün. Sterben sie ab, zerlegen Zersetzer sie und verbrauchen dabei Sauerstoff. Darum fehlt den Fischen die Luft zum Atmen.
+          - **Fischbesatz:** Angler setzen viele Karpfen ein. Weil Karpfen Kaulquappen und Libellenlarven fressen, gibt es bald weniger davon.
+          - **Begradigung:** Ein Bach wird in ein gerades, glattes Bett gelegt. Weil dort alles gleich tief ist, fehlen Verstecke und ruhige Stellen. Darum leben weniger Arten im Bach.
+      - type: vue-component
+        component: Netzbild
+        props:
+          titel: Das Netz nach dem Fischbesatz
+          hoehe: 200
+          knoten:
+            - { id: alge, name: Fadenalge, rolle: erzeuger, x: 50, y: 0 }
+            - { id: kaulquappe, name: Kaulquappe, rolle: verbraucher, x: 0, y: 50 }
+            - { id: larve, name: Libellenlarve, rolle: verbraucher, x: 100, y: 50 }
+            - { id: karpfen, name: Karpfen, rolle: verbraucher, x: 50, y: 100 }
+          pfeile:
+            - { von: alge, nach: kaulquappe }
+            - { von: kaulquappe, nach: larve }
+            - { von: kaulquappe, nach: karpfen }
+            - { von: larve, nach: karpfen }
+          entfernbar: true
+          entfernenText: "Wähle eine Art und sieh, wen es betrifft. Der Karpfen wurde vom Menschen eingesetzt:"
+          folgeStart: "Noch ist keine Art entfernt."
+          folgeMehr: "{name} wird nicht mehr von {art} gefressen und kann zunehmen."
+          folgeWeniger: "{name} verliert Nahrung, denn {art} fehlt."
+          folgeKein: "{name} hat in diesem Netz keine Nahrung mehr, denn {art} fehlt."
+          folgeHinweis: "Das sind nur die ersten Folgen."
+          erzeuger: Erzeuger
+          verbraucher: Verbraucher
+          zersetzer: Zersetzer
+          pfeilListe: Die Pfeile als Liste
+          pfeilText: "{von} wird gefressen von {nach}."
+        nojs: |
+          Netz nach dem Fischbesatz mit vier Karten: Fadenalge (Erzeuger), Kaulquappe, Libellenlarve und Karpfen (Verbraucher). Pfeile: Fadenalge wird gefressen von Kaulquappe. Kaulquappe wird gefressen von Libellenlarve und von Karpfen. Libellenlarve wird gefressen von Karpfen.
+      - type: text
+        text: |
+          Wer über einen Eingriff urteilt, trennt zwei Dinge. Ein **Fakt** lässt sich prüfen: „Nach der Begradigung fließt das Wasser schneller.“ Eine **Wertung** sagt, was jemand gut oder schlecht findet: „Ein gerader Bach ist schöner.“ Ein gutes Urteil stützt die Wertung auf Fakten.
+      - type: definition
+        term: Eingriff
+        explanation: Eine Änderung des Menschen an einem Ökosystem, zum Beispiel Düngung, Fischbesatz oder Begradigung.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: ordering
+        id: folgen-ordnen
+        text: Der Nachbarteich wurde stark gedüngt. Bringe die Folgen in die Reihenfolge, in der sie nacheinander eintreten.
+        items:
+          - Dünger gelangt mit dem Regen in den Teich.
+          - Die Algen wachsen sehr stark.
+          - Viele Algen sterben ab.
+          - Zersetzer zerlegen die toten Algen und verbrauchen Sauerstoff.
+          - Fischen fehlt der Sauerstoff.
+        explanation: Jeder Schritt löst den nächsten aus. Das Netz reagiert in Folgen, nicht nur an einer Stelle.
+      - type: single-choice
+        id: algen-sauerstoff
+        text: Selin wundert sich. Algen stellen bei der Fotosynthese Sauerstoff her. Warum fehlt den Fischen im grünen Teich trotzdem Sauerstoff?
+        options:
+          - text: Der Dünger vergiftet die Fische direkt.
+            correct: false
+            info: Der Dünger wirkt vor allem über die Algen. Die Fische ersticken am Sauerstoffmangel.
+          - text: Die Algen nehmen den Fischen den Platz weg.
+            correct: false
+            info: Platz ist hier nicht das Problem. Es fehlt Sauerstoff im Wasser.
+          - text: Beim Zerlegen der abgestorbenen Algen verbrauchen die Zersetzer den Sauerstoff.
+            correct: true
+            info: Zersetzer brauchen Sauerstoff, wenn sie viel Totes zerlegen.
+          - text: Algen stellen keinen Sauerstoff her, sie verbrauchen ihn nur.
+            correct: false
+            info: Algen stellen bei Licht Sauerstoff her. Der Mangel kommt, wenn viele absterben.
+        explanation: Die vielen Algen werden zum Problem, wenn sie sterben. Dann wird viel Totes zerlegt, und das braucht Sauerstoff.
+      - type: single-choice
+        id: besatz-folgen
+        text: Angler setzen viele Karpfen in einen Teich. Was passiert vermutlich zuerst, wenn du das Netz oben ansiehst?
+        options:
+          - text: Kaulquappen und Libellenlarven werden weniger, weil mehr von ihnen gefressen werden.
+            correct: true
+            info: Die Pfeile führen von Kaulquappe und Libellenlarve zum Karpfen.
+          - text: Die Fadenalge wird weniger, weil Karpfen sie fressen.
+            correct: false
+            info: Im Netz führt kein Pfeil von der Alge zum Karpfen.
+          - text: Die Kaulquappen werden mehr, weil Karpfen sie schützen.
+            correct: false
+            info: Karpfen fressen sie, sie schützen sie nicht.
+          - text: Es ändert sich nichts, denn ein Karpfen ist nur ein einzelnes Tier.
+            correct: false
+            info: Viele Karpfen fressen viel. Ein Eingriff verändert das Netz.
+        explanation: Ein neuer Fresser trifft zuerst seine Beute.
+      - type: single-choice
+        id: bach-vergleich
+        text: Zwei Bachabschnitte werden verglichen. Der erste hat Kurven, Steine und Kiesbänke. Der zweite wurde begradigt und ist glatt und überall gleich tief. In welchem leben vermutlich mehr Arten, und warum?
+        options:
+          - text: Im begradigten, weil das Wasser dort schneller fließt und mehr Sauerstoff aufnimmt.
+            correct: false
+            info: Schneller Wasserfluss ersetzt keine Verstecke und ruhigen Stellen.
+          - text: In beiden gleich viele, denn Wasser bleibt Wasser.
+            correct: false
+            info: Das Biotop ist verschieden, darum leben dort verschiedene Arten.
+          - text: Im kurvigen, weil dort viele Verstecke und verschiedene Strömungen mehrere Lebensräume bieten.
+            correct: true
+            info: Steine und Kiesbänke sind Verstecke. Der Bau des Baches passt zu vielen Arten.
+          - text: Im begradigten, weil er sauberer aussieht.
+            correct: false
+            info: Wie ein Bach aussieht, sagt nichts über die Zahl der Arten.
+        explanation: Das Biotop bestimmt, wer leben kann. Ein gleichmäßiger Bach bietet weniger Lebensräume.
+      - type: multiple-choice
+        id: fakt-wertung
+        text: Mia und Jona streiten über Fischbesatz. Welche Sätze sind Fakten, die man prüfen kann? Wähle alle aus.
+        options:
+          - text: Karpfen fressen Kaulquappen und Libellenlarven.
+            correct: true
+            info: Das lässt sich im Teich beobachten und zählen.
+          - text: Fische im Teich sind wichtiger als Frösche.
+            correct: false
+            info: Das ist eine Wertung. Jeder kann es anders sehen.
+          - text: Nach dem Besatz gab es im Teich weniger Libellenlarven als vorher.
+            correct: true
+            info: Das lässt sich durch Zählen prüfen.
+          - text: Ein Teich ohne Karpfen ist langweilig.
+            correct: false
+            info: Das ist eine Wertung, eine Meinung über den Teich.
+        explanation: Fakten lassen sich beobachten oder zählen. Wertungen sagen, was jemand gut oder schlecht findet.
+  - type: section
+    id: rueckblick
+    title: Das hast du geschafft
+    blocks:
+      - type: text
+        text: Du kannst beschreiben, wie ein Eingriff durch das Netz zieht, und du trennst Fakten von Wertungen. Damit ist das Netzbild für Klasse 5 und 6 vollständig. Später misst du, was ein Ökosystem prägt, und fragst, wie es sich verändert.
