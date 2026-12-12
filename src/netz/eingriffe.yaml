@@ -59,9 +59,10 @@ blocks:
           entfernbar: true
           entfernenText: "Wähle eine Art und sieh, wen es betrifft. Der Karpfen wurde vom Menschen eingesetzt:"
           folgeStart: "Noch ist keine Art entfernt."
-          folgeMehr: "{name} wird nicht mehr von {art} gefressen und kann zunehmen."
-          folgeWeniger: "{name} verliert Nahrung, denn {art} fehlt."
-          folgeKein: "{name} hat in diesem Netz keine Nahrung mehr, denn {art} fehlt."
+          folgeMehr: "{name} wird weniger gefressen (entfernt: {art}) und kann zunehmen."
+          folgeWeniger: "{name} verliert Nahrung (entfernt: {art})."
+          folgeKein: "{name} hat in diesem Netz keine Nahrung mehr (entfernt: {art})."
+          folgeZersetzer: "Ohne {name} bleibt Totes liegen, und die Mineralstoffe kommen nicht mehr in den Boden zurück."
           folgeHinweis: "Das sind nur die ersten Folgen."
           erzeuger: Erzeuger
           verbraucher: Verbraucher

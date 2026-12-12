@@ -37,6 +37,8 @@ const props = defineProps<{
   folgeKein?: string;
   /** Satz vor den Folgen, wenn nichts entfernt ist, und ein Hinweis, dass es nur die ersten Folgen sind. */
   folgeStart?: string;
+  /** Folge, wenn ein Zersetzer entfernt wird: {name} ist der Zersetzer. */
+  folgeZersetzer?: string;
   folgeHinweis?: string;
 }>();
 
@@ -73,6 +75,11 @@ const ergebnis = computed(() => folgen(props.pfeile, entfernt.value));
 const folgeZeilen = computed(() => {
   const zeilen: string[] = [];
   const art = entfernt.value.map((id) => nameVon.value[id]).join(", ");
+  for (const id of entfernt.value) {
+    const k = props.knoten.find((x) => x.id === id);
+    if (k && k.rolle === "zersetzer" && props.folgeZersetzer)
+      zeilen.push(fuelle(props.folgeZersetzer, { name: k.name }));
+  }
   for (const id of ergebnis.value.mehr)
     zeilen.push(fuelle(props.folgeMehr ?? "", { name: nameVon.value[id] ?? id, art }));
   for (const id of ergebnis.value.keinFutter)
