@@ -60,9 +60,44 @@ Auch Tiere bestimmst du an festen Merkmalen. Wie bei den Pflanzen passt ihr Bau 
 - **Königslibelle (kurz: Libelle):** Sechs Beine und vier lange, durchsichtige Flügel. Weil sie vier Flügel hat, fliegt sie schnell und fängt Insekten im Flug.
 Der Vergleich mit einem Paddel gilt nur für die Form: Der Fuß lebt und wächst, ein Paddel nicht.
 
+**Beispiel: Die Tierkarte der Stockente**
+
 Bild: Eine Stockente schwimmt auf dem Wasser. Der Kopf ist grün schillernd, der Schnabel gelb, die Brust braun. Bildunterschrift: Stockente (Männchen) auf dem Wasser.
 
+**Stockente**
+
+- **Klasse:** Vögel
+- **Lebensraum:** Teiche, Seen, Flüsse
+- **Körperbedeckung:** Federn
+- **Fortbewegung:** schwimmen, fliegen
+- **Nahrung:** Pflanzen, kleine Tiere
+- **Rolle:** Verbraucher
+
+**Beispiel: Die Tierkarte der Teichfrosch**
+
 Bild: Ein grüner Frosch mit dunklen Flecken sitzt am Rand eines Beckens, hinter ihm liegt Wasser. Bildunterschrift: Teichfrosch am Wasserrand.
+
+**Teichfrosch**
+
+- **Klasse:** Lurche
+- **Lebensraum:** Teich und Ufer
+- **Körperbedeckung:** glatte, feuchte Haut
+- **Fortbewegung:** springen, schwimmen
+- **Nahrung:** Insekten, Schnecken
+- **Rolle:** Verbraucher
+
+**Beispiel: Die Tierkarte der Graureiher**
+
+Bild: Ein grauer Vogel sitzt auf einem Ast. Er hat einen langen, spitzen Schnabel und einen langen Hals. Bildunterschrift: Graureiher. Am Teich steht er im flachen Wasser.
+
+**Graureiher**
+
+- **Klasse:** Vögel
+- **Lebensraum:** Ufer, flaches Wasser
+- **Körperbedeckung:** Federn
+- **Fortbewegung:** gehen, fliegen
+- **Nahrung:** Fische, Frösche
+- **Rolle:** Verbraucher
 
 Bild: Eine Schnecke mit spitzem, hellbraunem Haus kriecht unter Wasser über den Grund. Bildunterschrift: Spitzschlammschnecke unter Wasser.
 
@@ -90,7 +125,7 @@ Die Anleitung passt auch für eine Wiese oder eine Hecke.
 
 - Aufgabe `reiher-ente` (unten)
 
-- Aufgabe `tier-merkmal` (unten)
+- Aufgabe `bau-lebensweise` (unten)
 
 - Aufgabe `zaehlbogen` (unten)
 
@@ -130,13 +165,13 @@ Interaktiv: Das Netzbild enthält Karten von vier Pflanzen (Wasserlinse, Seerose
 - Erklärung: Aus dem Bau liest du ab, wo und wie ein Tier lebt.
 - Link: [../?via=tutor#reiher-ente](../?via=tutor#reiher-ente)
 
-### Aufgabe tier-merkmal
+### Aufgabe bau-lebensweise
 
-- Aufgabe: Verbinde jedes Tier mit einem Merkmal, das zu ihm passt.
+- Aufgabe: Diese drei Tiere sind nicht im Schlüssel. Schließe vom Bau auf die Lebensweise und verbinde.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Graureiher – langer, spitzer Schnabel und Stelzbeine; Stockente – Schwimmhaut zwischen den Zehen; Spitzschlammschnecke – Haus aus Kalk; Königslibelle – sechs Beine und vier Flügel
-- Erklärung: Jedes Merkmal ist fest und gut zu sehen. Darum eignet es sich für einen Schlüssel.
-- Link: [../?via=tutor#tier-merkmal](../?via=tutor#tier-merkmal)
+- Lösung: Eisvogel: kurze Beine, langer spitzer Schnabel – stößt ins Wasser und fängt kleine Fische; Biber: Schwimmhäute an den Hinterfüßen – schwimmt und taucht gut; Maulwurf: breite Grabschaufeln an den Vorderfüßen – gräbt Gänge in der Erde
+- Erklärung: Der Bau passt zur Lebensweise. Wer den Bau kennt, kann auf die Aufgabe schließen, auch bei einem Tier, das er nicht kennt.
+- Link: [../?via=tutor#bau-lebensweise](../?via=tutor#bau-lebensweise)
 
 ### Aufgabe zaehlbogen
 

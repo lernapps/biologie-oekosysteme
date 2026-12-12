@@ -71,4 +71,4 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A14: Aufgabe ohne-zersetzer der Seite „Das Nahrungsnetz“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A15: Aufgabe algen-sauerstoff der Seite „Eingriffe des Menschen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A16: Aufgabe versiegelung-fall der Seite „Eingriffe des Menschen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A17: Aufgabe bach-vergleich der Seite „Eingriffe des Menschen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A17: Aufgabe artenzahl-bach der Seite „Eingriffe des Menschen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

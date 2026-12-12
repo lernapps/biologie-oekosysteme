@@ -61,7 +61,7 @@ Jedes Lebewesen braucht Nahrung für Stoffe zum Wachsen und Energie zum Leben. E
 
 Zwischen die Arten kommt ein **Pfeil**. Er heißt „wird gefressen von“ und zeigt zum Fresser, denn Stoffe und Energie wandern in diese Richtung. Er zeigt also nicht dorthin, wo der Angriff hingeht.
 
-Interaktiv: Nahrungskette am Teich mit drei Karten untereinander: Wasserlinse (Erzeuger), Stockente (Verbraucher), Rotfuchs (Verbraucher). Zwei Pfeile: Die Wasserlinse wird von der Stockente gefressen, die Stockente vom Rotfuchs.
+Interaktiv: Nahrungskette am Teich in einem Netz aus neun Karten. Erzeuger: Wasserlinse, Fadenalge. Verbraucher: Stockente, Schnecke, Libelle, Rotfuchs, Teichfrosch, Graureiher. Zersetzer: Hallimasch. Zwei Pfeile: Die Wasserlinse wird von der Stockente gefressen, die Stockente vom Rotfuchs. Die anderen Karten haben noch keine Pfeile.
 
 #### Drei Rollen, jede mit eigenem Bau
 
@@ -72,6 +72,10 @@ Jedes Lebewesen hat eine Rolle. Zu ihr gehört ein Bau, der zur Aufgabe passt.
 - **Zersetzer:** Sie leben vor allem von Totem, zum Beispiel von Laub und Holz. Pilze bestehen aus feinen Fäden. Weil die Fäden überall ins tote Holz wachsen, kommen sie an viel Nahrung. Dabei zerlegen sie es und geben Mineralstoffe an den Boden zurück. Das sind Salze, die Pflanzen zum Wachsen aufnehmen.
 
 Der Vergleich mit einem Sieb gilt nur für die Form: Der Schnabel lebt und wächst, ein Sieb nicht.
+
+Bild: Ein grüner Kasten mit einem Blatt. Von links gehen drei Pfeile hinein: ein Wellenpfeil mit Sonne (1 Licht), ein Pfeil mit Tropfen (2 Wasser), ein Pfeil mit grauem Kreis (3 Kohlenstoffdioxid). Nach rechts gehen zwei Pfeile heraus: einer mit rosa Sechseck (4 Traubenzucker), einer mit rotem Ring (5 Sauerstoff). Bildunterschrift: Der Erzeuger als Kasten. Der Wellenpfeil zeigt Energie, die geraden Pfeile zeigen Stoffe. Beschriftungen: 1 Licht, 2 Wasser, 3 Kohlenstoffdioxid, 4 Traubenzucker, 5 Sauerstoff
+
+Bild: Ein hellbrauner Kasten mit einem Pilz. Von links gehen zwei Pfeile hinein: ein brauner Pfeil mit Blatt (1 Totes) und ein Pfeil mit rotem Ring (2 Sauerstoff). Nach rechts gehen drei Pfeile heraus: einer mit grüner Raute (3 Mineralstoffe), einer mit grauem Kreis (4 Kohlenstoffdioxid) und ein Wellenpfeil mit Blitz (5 Energie als Wärme). Bildunterschrift: Der Zersetzer als Kasten. Die Mineralstoffe gehen zurück in den Boden, Pflanzen nehmen sie wieder auf. Beschriftungen: 1 Totes (Laub und Holz), 2 Sauerstoff, 3 Mineralstoffe, 4 Kohlenstoffdioxid, 5 Energie als Wärme
 
 Bild: Ein junger Rotfuchs sitzt zwischen Gras und Laub und schaut zur Kamera. Das Fell ist rotbraun, die Ohren sind groß und spitz. Bildunterschrift: Ein Rotfuchs ist ein Verbraucher. Sein Gebiss passt zu Fleisch als Nahrung.
 

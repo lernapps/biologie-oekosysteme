@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=schluessel-anwenden`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=schluessel-winter`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/wer-lebt-hier/pflanzen-bestimmen/?via=tutor#schluessel-anwenden`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/wer-lebt-hier/pflanzen-bestimmen/?via=tutor#schluessel-winter`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -84,7 +84,7 @@ Interaktiv: Ein Ja-Nein-Schlüssel für fünf Pflanzen. 1. Schwimmt die Pflanze 
 
 ### Übungen
 
-- Aufgabe `schluessel-anwenden` (unten)
+- Aufgabe `schluessel-winter` (unten)
 
 - Aufgabe `trennende-frage` (unten)
 
@@ -98,18 +98,18 @@ Du kannst Pflanzen am Teich bestimmen und weißt, warum ihr Bau zu ihrem Ort pas
 
 Interaktiv: Das Netzbild enthält vier Karten von Pflanzen: Wasserlinse, Seerose, Schilf und Rohrkolben. Pfeile gibt es noch nicht.
 
-### Aufgabe schluessel-anwenden
+### Aufgabe schluessel-winter
 
-- Aufgabe: Mia findet diese Pflanze am Ufer. Nutze den Schlüssel. Welche Art ist es?
+- Aufgabe: Im Winter findet Mia am Ufer eine Pflanze mit langen, schmalen Blättern. Der braune Kolben ist aufgeplatzt und hängt als weiße Wolle am Stiel. Sie benutzt den Schlüssel und kommt bei „Schilf“ an. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Schilf – Schilf trägt oben keinen braunen Kolben.
-  - ✗ Brennnessel – Die Brennnessel hat breite, gezähnte Blätter, keine schmalen.
-  - ✓ Rohrkolben – Schwimmen? Nein. Schmal? Ja. Kolben? Ja.
-  - ✗ Seerose – Die Seerose schwimmt mit runden Blättern auf dem Wasser.
-- Lösung: Rohrkolben
-- Erklärung: Der Weg im Schlüssel lautet Nein, Ja, Ja.
-- Link: [../?via=tutor#schluessel-anwenden](../?via=tutor#schluessel-anwenden)
+  - ✓ Es ist ein Rohrkolben, aber im Winter fehlt der Kolben. Darum landet er bei Schilf. – Ein Schlüssel funktioniert nur, wenn das gefragte Merkmal zu sehen ist. Im Winter fehlt es.
+  - ✗ Das Ergebnis passt, denn die Pflanze hat schmale Blätter wie das Schilf, mehr braucht es nicht. – Schilf hat schmale Blätter, aber der Rohrkolben auch. Das trennt die beiden nicht.
+  - ✗ Der Schlüssel ist falsch, weil er den Rohrkolben gar nicht kennt und nur Schilf kennt. – Der Schlüssel kennt den Rohrkolben. Er findet ihn über den braunen Kolben.
+  - ✗ Die Pflanze ist eine Brennnessel, weil sie am Ufer steht und im Winter anders aussieht. – Die Brennnessel hat breite, gezähnte Blätter.
+- Lösung: Es ist ein Rohrkolben, aber im Winter fehlt der Kolben. Darum landet er bei Schilf.
+- Erklärung: Ein Bestimmungsschlüssel braucht Merkmale, die du zur Zeit der Beobachtung sehen kannst. Prüfe das Ergebnis am Foto oder an einem zweiten Merkmal.
+- Link: [../?via=tutor#schluessel-winter](../?via=tutor#schluessel-winter)
 
 ### Aufgabe trennende-frage
 

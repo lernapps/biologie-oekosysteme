@@ -76,7 +76,7 @@ Der Vergleich mit einem Haus gilt nur für das Wohnen. Das Biotop ändert sich, 
 
 - Aufgabe `biozoenose-funde` (unten)
 
-- Aufgabe `biotop-wiese` (unten)
+- Aufgabe `loewenzahn-schatten` (unten)
 
 - Aufgabe `biotop-fehler` (unten)
 
@@ -105,18 +105,18 @@ Interaktiv: Das Netzbild trennt Biotop und Biozönose. Grau und gestrichelt (Bio
 - Erklärung: Die Biozönose besteht nur aus Lebewesen. Was nicht mehr oder noch nie gelebt hat, gehört zum Biotop.
 - Link: [../?via=tutor#biozoenose-funde](../?via=tutor#biozoenose-funde)
 
-### Aufgabe biotop-wiese
+### Aufgabe loewenzahn-schatten
 
-- Aufgabe: Die Klasse besucht danach eine Wiese mit einem kleinen Bach. Welche Antwort nennt nur Teile des Biotops der Wiese?
+- Aufgabe: Auf der Wiese blüht der Löwenzahn überall. Am Rand im Waldschatten wächst er kaum, obwohl Boden und Regen gleich sind. Welcher Teil des Biotops erklärt das am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Gras, Blumen, Hummeln und Schmetterlinge – Das sind Lebewesen, sie gehören zur Biozönose.
-  - ✗ Mäuse, Boden, Regen und das Wasser des Baches – Mäuse sind Lebewesen. Boden, Regen und Wasser gehören zum Biotop.
-  - ✗ Alle Pflanzen, der Boden und das Sonnenlicht – Die Pflanzen sind Lebewesen und gehören zur Biozönose.
-  - ✓ Boden, Regen, Licht und Bachwasser – Nichts davon lebt, alles gehört zum Lebensraum.
-- Lösung: Boden, Regen, Licht und Bachwasser
-- Erklärung: Das Biotop erkennst du daran, dass nichts darin lebt. Dazu gehört auch der Bach, solange du das Wasser selbst meinst und nicht die Fische.
-- Link: [../?via=tutor#biotop-wiese](../?via=tutor#biotop-wiese)
+  - ✗ Der Boden, denn Wald und Wiese haben vermutlich verschiedene Erde. – Im Text steht, Boden und Regen sind gleich. Der Boden erklärt den Unterschied nicht.
+  - ✗ Das Wasser, denn im Schatten regnet es offenbar weniger als auf der Wiese. – Der Regen ist laut Aufgabe gleich.
+  - ✗ Die Hummeln, denn sie meiden Waldränder und bestäuben dort nicht. – Hummeln gehören zur Biozönose. Gefragt war ein Teil des Biotops.
+  - ✓ Das Licht, denn im Schatten kommt wenig Licht für den Traubenzucker an. – Das Licht gehört zum Biotop und bestimmt, wo Pflanzen wachsen können.
+- Lösung: Das Licht, denn im Schatten kommt wenig Licht für den Traubenzucker an.
+- Erklärung: Ein Teil des Biotops, hier das Licht, bestimmt, welche Lebewesen an einem Ort wachsen können.
+- Link: [../?via=tutor#loewenzahn-schatten](../?via=tutor#loewenzahn-schatten)
 
 ### Aufgabe biotop-fehler
 

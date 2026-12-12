@@ -54,13 +54,13 @@ Bild: Ein langer, durchsichtiger Faden unter dem Mikroskop. Darin windet sich ei
 Ein **Eingriff** ist, wenn Menschen etwas an einem Ökosystem ändern. Er trifft zuerst das Biotop oder eine Art und zieht dann durch das Nahrungsnetz. Vier Beispiele:
 
 - **Düngung:** Dünger enthält Mineralstoffe. Regen spült ihn in den Teich. Weil Algen damit stark wachsen, wird das Wasser grün. Sterben sie ab, zerlegen Zersetzer sie und verbrauchen dabei Sauerstoff. Darum fehlt den Fischen der Sauerstoff im Wasser.
-- **Fischbesatz:** Angler setzen viele Karpfen ein. Weil Karpfen Kaulquappen und Libellenlarven fressen, gibt es bald weniger davon.
+- **Fischbesatz:** Angler setzen viele Karpfen ein. Weil Karpfen am Grund Schnecken und Insektenlarven fressen, gibt es bald weniger Schnecken. Dann hat der Teichfrosch weniger Nahrung.
 - **Versiegelung:** Asphalt und Beton decken den Boden ab. Weil das Regenwasser nicht versickern kann, läuft es schnell in den Bach, und der Boden bekommt weniger Wasser.
-- **Begradigung:** Ein Bach wird in ein gerades, glattes Bett gelegt. Weil dort alles gleich tief ist, fehlen Verstecke und ruhige Stellen. Darum leben weniger Arten im Bach.
+- **Begradigung:** Ein Bach wird in ein gerades, glattes Bett gelegt. Weil ein gleichförmiges Bett wenig Laichplätze und Verstecke bietet, verschlechtern sich die Lebensbedingungen für viele Fische.
 
-Interaktiv: Netz nach dem Fischbesatz mit vier Karten: Fadenalge (Erzeuger), Kaulquappe, Libellenlarve und Karpfen (Verbraucher). Pfeile: Fadenalge wird gefressen von Kaulquappe. Kaulquappe wird gefressen von Libellenlarve und von Karpfen. Libellenlarve wird gefressen von Karpfen.
+Interaktiv: Das Nahrungsnetz vom Teich mit dem eingesetzten Karpfen. Neun Karten wie auf der Seite davor, dazu Karpfen. Neuer Pfeil: Schnecke wird gefressen von Karpfen. Mit dem Knopf Karpfen kann man die Folgen ansehen.
 
-Wer über einen Eingriff urteilt, trennt zwei Dinge. Ein **Fakt** lässt sich prüfen: „Nach der Begradigung fließt das Wasser schneller.“ Eine **Wertung** sagt, was jemand gut oder schlecht findet: „Ein gerader Bach ist schöner.“ Ein gutes Urteil stützt die Wertung auf Fakten.
+Wer über einen Eingriff urteilt, trennt zwei Dinge. Ein **Fakt** lässt sich prüfen: „Nach der Begradigung gibt es weniger Laichplätze für Fische.“ Eine **Wertung** sagt, was jemand gut oder schlecht findet: „Ein gerader Bach ist schöner.“ Ein gutes Urteil stützt die Wertung auf Fakten.
 
 - **Fakt**: Eine Aussage, die man prüfen kann, zum Beispiel durch Beobachten oder Zählen.
 
@@ -74,13 +74,11 @@ Wer über einen Eingriff urteilt, trennt zwei Dinge. Ein **Fakt** lässt sich pr
 
 - Aufgabe `besatz-folgen` (unten)
 
-- Aufgabe `bach-vergleich` (unten)
+- Aufgabe `artenzahl-bach` (unten)
 
 - Aufgabe `versiegelung-fall` (unten)
 
 - Aufgabe `fakt-wertung` (unten)
-
-- Aufgabe `urteil-begruendung` (unten)
 
 ### Das hast du geschafft
 
@@ -101,29 +99,28 @@ Du kannst beschreiben, wie ein Eingriff durch das Netz zieht, und du trennst Fak
 
 ### Aufgabe besatz-folgen
 
-- Aufgabe: Angler setzen viele Karpfen in einen Teich. Was passiert vermutlich zuerst, wenn du das Netz oben ansiehst?
+- Aufgabe: Angler setzen viele Karpfen ein. Sie fressen am Grund Schnecken. Schau auf das Netz. Welche Folgen sind zu erwarten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Fadenalge nimmt zuerst ab, weil Karpfen sie sehr gern fressen. – Im Netz führt kein Pfeil von der Alge zum Karpfen.
-  - ✗ Es ändert sich nichts, denn ein Karpfen ist nur ein einzelnes Tier. – Viele Karpfen fressen viel. Ein Eingriff verändert das Netz.
-  - ✗ Die Kaulquappen werden mehr, weil Karpfen sie vor Feinden schützen. – Karpfen fressen sie, sie schützen sie nicht.
-  - ✓ Kaulquappen und Libellenlarven nehmen ab, sie werden gefressen. – Die Pfeile führen von Kaulquappe und Libellenlarve zum Karpfen.
-- Lösung: Kaulquappen und Libellenlarven nehmen ab, sie werden gefressen.
-- Erklärung: Ein neuer Fresser trifft zuerst seine Beute.
+  - ✗ Nur die Schnecke ändert sich, alle anderen Arten im Netz merken nichts davon und bleiben gleich. – Die Folgen ziehen durch das Netz, auch zum Teichfrosch.
+  - ✓ Weniger Schnecken, weniger Nahrung für den Frosch, Linse und Alge werden weniger gefressen. – Zwei Schritte: Die Schnecke wird weniger. Ihre Fresser verlieren Nahrung, und ihre Beute wird weniger gefressen.
+  - ✗ Der Teichfrosch hat mehr Nahrung, weil die Karpfen die Schnecken für ihn sammeln und übrig lassen. – Karpfen fressen die Schnecken selbst. Für den Frosch bleiben weniger.
+  - ✗ Der Graureiher verliert sofort alle Nahrung und verschwindet vom Teich. – Der Reiher frisst Frösche. Die Folge kommt später und nicht sofort.
+- Lösung: Weniger Schnecken, weniger Nahrung für den Frosch, Linse und Alge werden weniger gefressen.
+- Erklärung: Ein neuer Fresser trifft zuerst seine Beute. Dann ziehen die Folgen weiter durch das Netz.
 - Link: [../?via=tutor#besatz-folgen](../?via=tutor#besatz-folgen)
 
-### Aufgabe bach-vergleich
+### Aufgabe artenzahl-bach
 
-- Aufgabe: Zwei Bachabschnitte werden verglichen. Der erste hat Kurven, Steine und Kiesbänke. Der zweite wurde begradigt und ist glatt und überall gleich tief. In welchem leben vermutlich mehr Arten, und warum?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Im begradigten, weil das Wasser dort schneller fließt und mehr Sauerstoff aufnimmt. – Schneller Wasserfluss ersetzt keine Verstecke und ruhigen Stellen.
-  - ✗ In beiden gleich viele, denn in beiden Abschnitten fließt derselbe Bach. – Das Biotop ist verschieden, darum leben dort verschiedene Arten.
-  - ✓ Im kurvigen, denn Verstecke und Strömungen bieten viele Lebensräume. – Steine und Kiesbänke sind Verstecke. Der Bau des Baches passt zu vielen Arten.
-  - ✗ Im begradigten, weil er sauberer und aufgeräumter aussieht. – Wie ein Bach aussieht, sagt nichts über die Zahl der Arten.
-- Lösung: Im kurvigen, denn Verstecke und Strömungen bieten viele Lebensräume.
-- Erklärung: Das Biotop bestimmt, wer leben kann. Ein gleichmäßiger Bach bietet weniger Lebensräume.
-- Link: [../?via=tutor#bach-vergleich](../?via=tutor#bach-vergleich)
+- Aufgabe: Eine Klasse zählt Tierarten an zwei Abschnitten desselben Baches. Abschnitt A ist naturnah mit Kurven, Steinen und Kiesbänken. Abschnitt B wurde begradigt. Um wie viele Arten ist es in B weniger als in A?
+- Antwortformat: eine Zahl eintippen (Arten)
+- Lösung: 12 Arten
+- Erklärung: 18 minus 6 sind 12 Arten weniger. Im glatten, überall gleich tiefen Bett fehlen Verstecke und ruhige Stellen. Darum leben dort weniger Arten.
+- Typische Fehler und was die App sagt:
+  - 6: Das ist die Artenzahl in B. Gefragt ist der Unterschied.
+  - 24: Das ist die Summe beider Abschnitte. Gefragt ist der Unterschied.
+  - 18: Das ist die Artenzahl in A. Gefragt ist der Unterschied.
+- Link: [../?via=tutor#artenzahl-bach](../?via=tutor#artenzahl-bach)
 
 ### Aufgabe versiegelung-fall
 
@@ -150,16 +147,3 @@ Du kannst beschreiben, wie ein Eingriff durch das Netz zieht, und du trennst Fak
 - Lösung: Karpfen fressen Kaulquappen und Libellenlarven.; Nach dem Besatz gab es im Teich weniger Libellenlarven als vorher.; Im Teich leben 40 Karpfen.
 - Erklärung: Fakten lassen sich beobachten oder zählen. Wertungen sagen, was jemand gut oder schlecht findet.
 - Link: [../?via=tutor#fakt-wertung](../?via=tutor#fakt-wertung)
-
-### Aufgabe urteil-begruendung
-
-- Aufgabe: Selin und Jona urteilen über den Fischbesatz. Jona sagt: „Karpfen sind schön anzusehen, also ist es gut.“ Selin sagt: „Mit vielen Karpfen werden Kaulquappen und Libellenlarven weniger, also ist es für den Teich schlecht.“ Wessen Urteil ist besser begründet?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Jonas Urteil, denn Schönheit lässt sich gut erkennen und genießen. – Schön ist eine Wertung. Sie sagt nichts darüber, was im Teich geschieht.
-  - ✗ Beide gleich, denn jedes Urteil ist nur eine Meinung von vielen. – Ein Urteil mit prüfbarem Fakt ist besser begründet als eines ohne.
-  - ✓ Selins, denn sie nennt eine prüfbare Folge im Netz. – Die Folge lässt sich zählen. Die Wertung „schlecht“ bleibt trotzdem ihre Entscheidung.
-  - ✗ Keins, denn über Teiche darf nur eine Lehrkraft urteilen. – Jeder darf urteilen. Entscheidend ist, wie gut die Gründe sind.
-- Lösung: Selins, denn sie nennt eine prüfbare Folge im Netz.
-- Erklärung: Ein gutes Urteil stützt eine Wertung auf Fakten. Ein anderer Mensch darf trotzdem anders werten, wenn er andere Gründe hat.
-- Link: [../?via=tutor#urteil-begruendung](../?via=tutor#urteil-begruendung)
