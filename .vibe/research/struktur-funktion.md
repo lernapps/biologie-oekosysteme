@@ -13,3 +13,9 @@ Spalten: Teil | Bau | Funktion | Grund („weil …, darum …“) | Stelle im T
 | Pfeil „wird gefressen von“ | Pfeilspitze am Fresser | Weg von Stoffen und Energie | Energie steckt in der Nahrung, sie wandert mit dem Fressen | Absatz „Eine Kette …“ | `pfeil-richtung`, `kette-ordnen` |
 
 Lücken: Der Regenwurm als Zersetzer steht nur im Glossar, nicht im Bau-Text (Offen: auf der Seite `nahrungsnetz` ergänzen). Für den Fuchs gibt es keine eigene Übung zum Zahnbau (nur im Umkehrfall von `schnabel-bau`).
+
+## Prüfer zur Musterseite (Nachtrag 7) und was ich geändert habe
+- Fachprüfer: Hallimasch ist auch Parasit; Übung `schnabel-bau` fragte einen Bau, der nicht erklärt war; Algen ohne Blätter widersprachen „grüne Blätter“; Ü2 und Ü4 trivial (längste Option, absurde Ablenker).
+- Lernende: „Sieb“ stand verwaist, „seihen“, „Eckzähne“, „Mineralstoffe“ nicht erklärt; Pilz-Foto zeigt Hut, Text spricht von Fäden; Einstieg und Übungen zu leicht (2 von 5 über Wiedergabe hinaus).
+- Geändert: Sieb in den Entenschnabel-Satz, Eckzähne und Mineralstoffe erklärt, Algen als Fäden im Erzeuger-Text, Hut/Fäden im Bild; Übungen neu: `pfeil-lesen` (neuer Pfeil lesen), `erzeuger-wahl` (Grenzfälle Wasserpest, Zunderschwamm, Teichmuschel), `zersetzer-versuch` (Variable und Kontrolle, Hitze), `loeffler-schnabel` (Bau→Funktion neuer Fall, Ablenker „lang = Fische“). Richtige Option an Platz 4, 4 (mehrfach), 1, 2.
+- Offene Lücken: Bau der Kaulquappe und Libellenlarve nur in der Übung genannt (nicht gefragt). Stand: Wörter im Text 368/350 (Hint).
