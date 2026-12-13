@@ -1,0 +1,157 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Nahrungsnetz
+description: "Mehrere Nahrungsketten zu einem Nahrungsnetz verbinden, das Netz lesen und erklären, was beim Wegfall einer Art folgt."
+competencies: [nahrungsbeziehungen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Mehr als eine Kette
+    blocks:
+      - type: text
+        text: |
+          Du kannst nach dieser Seite aus Beobachtungen ein Nahrungsnetz zeichnen und erklären, was geschieht, wenn eine Art fehlt. Du kennst eine Kette, jetzt sammelt die Klasse mehr Beobachtungen am Teich.
+
+          Mias Notizheft:
+          - Die Stockente frisst Wasserlinsen.
+          - Die Spitzschlammschnecke frisst Wasserlinsen und Fadenalgen.
+          - Der Teichfrosch frisst Königslibellen und Schnecken.
+          - Der Graureiher frisst Teichfrösche.
+          - Der Rotfuchs frisst Stockenten.
+      - type: figure
+        image: images/graureiher.jpg
+        alt: "Ein grauer Vogel sitzt auf einem Ast. Er hat einen langen, spitzen Schnabel und einen langen Hals."
+        caption: Der Graureiher steht am Ende dieser Ketten. Kein anderes Tier im Notizheft frisst ihn.
+        source: https://www.inaturalist.org/observations/103982370
+        author: joba102
+        licence: CC-BY-4.0
+  - type: section
+    id: erklaerung
+    title: Ketten werden zum Netz
+    blocks:
+      - type: text
+        text: |
+          Die Schnecke frisst zwei Arten, und die Wasserlinse wird von zwei Arten gefressen. Die Ketten hängen zusammen. Wenn du alle zusammen zeichnest, entsteht ein **Nahrungsnetz**. Jeder Pfeil heißt „wird gefressen von“ und zeigt zum Fresser, wie bei der Kette.
+
+          Das Netz hat einen Bau, der etwas nützt. Die Schnecke frisst zwei Arten. Fällt eine weg, bleibt ihr die andere. Weil Arten mehrere Nahrungsquellen haben, bricht nicht alles zusammen. Im Bild hat der Rotfuchs nur eine Quelle, die Ente auch. Fällt sie weg, sind beide besonders verwundbar. In der Natur fressen beide meist mehr, das Bild zeigt nur einen Ausschnitt.
+      - type: vue-component
+        component: Netzbild
+        props:
+          titel: Nahrungsnetz am Teich
+          hoehe: 290
+          knoten:
+            - { id: linse, name: Wasserlinse, rolle: erzeuger, x: 0, y: 0 }
+            - { id: alge, name: Fadenalge, rolle: erzeuger, x: 60, y: 0 }
+            - { id: ente, name: Stockente, rolle: verbraucher, x: 0, y: 34 }
+            - { id: schnecke, name: Schnecke, rolle: verbraucher, x: 50, y: 34 }
+            - { id: libelle, name: Libelle, rolle: verbraucher, x: 100, y: 34 }
+            - { id: fuchs, name: Rotfuchs, rolle: verbraucher, x: 0, y: 68 }
+            - { id: frosch, name: Teichfrosch, rolle: verbraucher, x: 75, y: 68 }
+            - { id: reiher, name: Graureiher, rolle: verbraucher, x: 75, y: 100 }
+            - { id: pilz, name: Hallimasch, rolle: zersetzer, x: 0, y: 100 }
+          pfeile:
+            - { von: linse, nach: ente }
+            - { von: linse, nach: schnecke }
+            - { von: alge, nach: schnecke }
+            - { von: ente, nach: fuchs }
+            - { von: schnecke, nach: frosch }
+            - { von: libelle, nach: frosch }
+            - { von: frosch, nach: reiher }
+          entfernbar: true
+          entfernenText: "Nimm eine Art aus dem Netz. Wähle eine Karte:"
+          folgeStart: "Noch ist keine Art entfernt. Wähle eine Karte und sieh, wen es betrifft."
+          folgeMehr: "{name} wird weniger gefressen (entfernt: {art}) und kann zunehmen."
+          folgeWeniger: "{name} verliert Nahrung (entfernt: {art})."
+          folgeKein: "{name} hat in diesem Netz keine Nahrung mehr (entfernt: {art})."
+          folgeZersetzer: "Ohne {name} bleibt Totes liegen, und die Mineralstoffe kommen nicht mehr in den Boden zurück."
+          folgeHinweis: "Das sind nur die ersten Folgen. Sie ziehen weiter durch das Netz."
+          erzeuger: Erzeuger
+          verbraucher: Verbraucher
+          zersetzer: Zersetzer
+          pfeilListe: Die Pfeile als Liste
+          pfeilText: "{von} wird gefressen von {nach}."
+        nojs: |
+          Nahrungsnetz mit neun Karten. Erzeuger: Wasserlinse, Fadenalge. Verbraucher: Stockente, Schnecke, Libelle, Rotfuchs, Teichfrosch, Graureiher. Zersetzer: Hallimasch. Pfeile: Wasserlinse wird gefressen von Stockente und Schnecke. Fadenalge wird gefressen von Schnecke. Stockente wird gefressen von Rotfuchs. Schnecke und Libelle werden gefressen von Teichfrosch. Teichfrosch wird gefressen von Graureiher.
+      - type: text
+        text: |
+          Der Hallimasch hat keinen Pfeil. Von jedem Lebewesen führt nach seinem Tod ein Pfeil zu den Zersetzern, doch das würde das Bild füllen. Auch die Beute der Libelle, kleine Insekten, ist nicht gezeichnet. Die Zersetzer zerlegen alles Tote in Mineralstoffe, und Erzeuger nehmen sie auf. Ohne sie blieben die Mineralstoffe in toten Resten gebunden. So schließen die Zersetzer einen Kreislauf.
+      - type: definition
+        term: Nahrungsnetz
+        explanation: Mehrere Nahrungsketten, die zusammenhängen, weil Arten mehrere Nahrungsquellen haben.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: multiple-choice
+        id: nur-pflanzenfresser
+        text: Welche Verbraucher im Netz fressen nur Pflanzen? Wähle alle aus.
+        options:
+          - text: Teichfrosch
+            correct: false
+            info: Der Teichfrosch frisst Schnecken und Libellen, also Tiere.
+          - text: Spitzschlammschnecke
+            correct: true
+            info: Im Netz frisst sie Wasserlinse und Fadenalge, beides Erzeuger.
+          - text: Graureiher
+            correct: false
+            info: Er frisst Teichfrösche.
+          - text: Stockente
+            correct: true
+            info: Im Netz frisst sie nur Wasserlinsen.
+        explanation: Du liest es an den Pfeilen, die zu einem Tier führen. Kommen sie nur von Erzeugern, frisst es nur Pflanzen.
+      - type: single-choice
+        id: linse-faellt-aus
+        text: Ein Gift aus einem Zulauf tötet alle Wasserlinsen am Teich. Die Fadenalge bleibt. Wer leidet danach am meisten, die Stockente oder die Schnecke? Betrachte nur dieses Netz.
+        options:
+          - text: Die Schnecke, weil sie ohne Wasserlinsen sicher verhungert.
+            correct: false
+            info: Die Schnecke frisst auch Fadenalgen. Sie hat mehrere Nahrungsquellen.
+          - text: Die Stockente, sie frisst im Netz nur Wasserlinsen.
+            correct: true
+            info: Ohne Linse hat die Ente keine Nahrung mehr. Mehrere Nahrungsquellen machen ein Netz stabiler.
+          - text: Beide gleich schlimm, denn beide fressen Wasserlinsen.
+            correct: false
+            info: Die Schnecke hat im Netz noch eine zweite Nahrung, die Ente nicht.
+          - text: Keine von beiden, denn Tiere finden immer anderes Futter.
+            correct: false
+            info: Im Netz hat die Ente keine andere Nahrung. In der Natur hängt es vom Ort ab.
+        explanation: Wer nur eine Nahrungsquelle hat, trifft ein Ausfall am härtesten.
+      - type: single-choice
+        id: ohne-zersetzer
+        text: Ein Teich wird fünf Jahre lang beobachtet. Laub, tote Pflanzen und tote Tiere werden nicht zerlegt, weil es keine Zersetzer gibt. Was passiert vermutlich?
+        options:
+          - text: Nichts, denn Pflanzen holen sich alles Nötige aus dem Wasser.
+            correct: false
+            info: Mineralstoffe im Wasser werden von den Pflanzen verbraucht und müssen nachkommen.
+          - text: Es gibt mehr Pflanzen, weil mehr Material auf dem Boden liegt.
+            correct: false
+            info: Tote Reste sind für Pflanzen nicht aufnehmbar, bevor sie zerlegt sind.
+          - text: Die Tiere fressen das Tote, und alles geht weiter wie bisher.
+            correct: false
+            info: Verbraucher fressen meist Lebendes. Totes zu Mineralstoffen zerlegen vor allem Pilze und Bakterien.
+          - text: Mineralstoffe bleiben im Toten gebunden. Pflanzen fehlen sie.
+            correct: true
+            info: Zersetzer geben Mineralstoffe zurück, ohne sie schließt sich der Kreislauf nicht.
+        explanation: Pflanzen brauchen Mineralstoffe. Sie kommen aus dem Zerlegen von Totem zurück.
+      - type: single-choice
+        id: frosch-faellt-aus
+        text: Der Teichfrosch verschwindet aus dem Netz, weil sein Teich austrocknet. Was ist vermutlich zu erwarten?
+        options:
+          - text: Schnecke und Libelle werden weniger, weil der Frosch sie vorher vor anderen beschützt hat.
+            correct: false
+            info: Der Frosch frisst sie, er schützt sie nicht.
+          - text: Schnecke und Libelle werden nicht mehr gefressen, der Reiher hat weniger Nahrung.
+            correct: true
+            info: Die Beute des Frosches kann zunehmen. Sein Fresser, der Reiher, verliert eine Nahrungsquelle.
+          - text: Nur der Graureiher bemerkt es, Schnecke und Libelle bleiben ganz gleich wie vorher.
+            correct: false
+            info: Auch die Beute des Frosches spürt es, denn sie wird nicht mehr gefressen.
+          - text: Der Rotfuchs frisst nun Frösche und braucht dafür keine Enten mehr zu jagen.
+            correct: false
+            info: Im Netz führt kein Pfeil vom Frosch zum Fuchs.
+        explanation: Fällt eine Art weg, trifft es ihre Beute und ihre Fresser.
+  - type: section
+    id: rueckblick
+    title: Das hast du geschafft
+    blocks:
+      - type: text
+        text: Du kannst ein Nahrungsnetz lesen und sagen, was ein Wegfall bedeutet. Auf der nächsten Seite greift ein Mensch ein.

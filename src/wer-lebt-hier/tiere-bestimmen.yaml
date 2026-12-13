@@ -1,0 +1,270 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Tiere am Teich bestimmen
+description: "Tiere am Teich mit einem Bestimmungsschlüssel bestimmen, ihren Bau mit ihrem Leben verbinden und draußen beobachten."
+competencies: [arten-bestimmen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer ist da?
+    blocks:
+      - type: text
+        text: |
+          Du kannst nach dieser Seite Tiere am Teich mit einem Schlüssel bestimmen und weißt, wie du draußen genau beobachtest. Die Pflanzen sind bestimmt, jetzt zeigen sich die Tiere.
+
+          Selin entdeckt am Ufer ein Tier, das sich im Schilf bewegt. Sie notiert, was sie sieht: Es hat zwei lange, dünne Beine und einen langen Hals. Bestimme das Tier mit dem Schlüssel weiter unten.
+      - type: figure
+        image: images/graureiher.jpg
+        alt: "Ein grauer Vogel sitzt auf einem Ast. Er hat einen langen, spitzen Schnabel und einen langen Hals. Der Rücken ist grau, der Bauch heller."
+        caption: Selins Fund. Auf dem Foto sitzt er, am Teich steht er im Wasser.
+        source: https://www.inaturalist.org/observations/103982370
+        author: joba102
+        licence: CC-BY-4.0
+  - type: section
+    id: erklaerung
+    title: So passt der Bau der Tiere zum Teich
+    blocks:
+      - type: text
+        text: |
+          Auch Tiere bestimmst du an festen Merkmalen. Wie bei den Pflanzen passt ihr Bau zu ihrem Leben am Teich.
+      - type: text
+        text: |
+          - **Stockente:** Zwischen den Zehen spannt eine Schwimmhaut. Weil sie wie ein Paddel mehr Wasser nach hinten schiebt, kommt die Ente schnell voran. Fett auf den Federn lässt Wasser abperlen, darum bleibt sie trocken.
+          - **Graureiher:** Lange Beine, langer Hals und ein spitzer Schnabel. Weil er hoch steht, watet er im flachen Wasser und stößt auf Fische und Frösche. Schwimmhäute hat er keine. Zum Schwimmen ist er nicht gebaut.
+          - **Teichfrosch:** Lange Hinterbeine mit Schwimmhäuten und glatte, feuchte Haut. Weil die Hinterbeine stark abstoßen, springt und schwimmt er schnell. Die feuchte Haut trocknet in der Sonne aus, darum bleibt er am Wasser.
+          - **Spitzschlammschnecke (kurz: Schnecke):** Ein Haus aus Kalk auf dem Rücken. Weil das Haus hart ist, schützt es den weichen Körper vor Feinden und vor dem Austrocknen. Mit der Raspelzunge schabt die Schnecke Algen ab.
+          - **Königslibelle (kurz: Libelle):** Sechs Beine und vier lange, durchsichtige Flügel. Weil sie vier Flügel hat, wendet sie schnell und fängt Insekten im Flug. Ihre Larve lebt im Wasser und fängt Beute mit einer ausklappbaren Fangmaske.
+          Der Vergleich mit einem Paddel gilt nur für die Form: Der Fuß lebt und wächst, ein Paddel nicht.
+      - type: example
+        title: Die Tierkarte der Stockente
+        blocks:
+          - type: figure
+            image: images/stockente.jpg
+            alt: "Eine Stockente schwimmt auf dem Wasser. Der Kopf ist grün schillernd, der Schnabel gelb, die Brust braun."
+            caption: Stockente (Männchen) auf dem Wasser.
+            source: https://www.inaturalist.org/observations/254569465
+            author: Karsten Ste
+            licence: CC-BY-4.0
+          - type: text
+            text: |
+              **Stockente**
+
+              - **Klasse:** Vögel
+              - **Lebensraum:** Teiche, Seen, Flüsse
+              - **Körperbedeckung:** Federn
+              - **Fortbewegung:** schwimmen, fliegen
+              - **Nahrung:** Pflanzen, kleine Tiere
+      - type: example
+        title: Die Tierkarte der Teichfrosch
+        blocks:
+          - type: figure
+            image: images/teichfrosch.jpg
+            alt: "Ein grüner Frosch mit dunklen Flecken sitzt am Rand eines Beckens, hinter ihm liegt Wasser."
+            caption: Teichfrosch am Wasserrand.
+            source: https://www.inaturalist.org/observations/357605945
+            author: Katrin Simon
+            licence: CC-BY-4.0
+          - type: text
+            text: |
+              **Teichfrosch**
+
+              - **Klasse:** Lurche
+              - **Lebensraum:** Teich und Ufer
+              - **Körperbedeckung:** glatte, feuchte Haut
+              - **Fortbewegung:** springen, schwimmen
+              - **Nahrung:** Insekten, Schnecken
+      - type: example
+        title: Die Tierkarte der Graureiher
+        blocks:
+          - type: figure
+            image: images/graureiher.jpg
+            alt: "Ein grauer Vogel sitzt auf einem Ast. Er hat einen langen, spitzen Schnabel und einen langen Hals."
+            caption: Graureiher. Am Teich steht er im flachen Wasser.
+            source: https://www.inaturalist.org/observations/103982370
+            author: joba102
+            licence: CC-BY-4.0
+          - type: text
+            text: |
+              **Graureiher**
+
+              - **Klasse:** Vögel
+              - **Lebensraum:** Ufer, flaches Wasser
+              - **Körperbedeckung:** Federn
+              - **Fortbewegung:** gehen, fliegen
+              - **Nahrung:** Fische, Frösche
+      - type: figure
+        image: images/spitzschlammschnecke.jpg
+        alt: "Eine Schnecke mit spitzem, hellbraunem Haus kriecht unter Wasser über den Grund."
+        caption: Spitzschlammschnecke unter Wasser.
+        source: https://www.inaturalist.org/observations/30239779
+        author: Christian Kahle
+        licence: CC0-1.0
+      - type: figure
+        image: images/koenigslibelle.jpg
+        alt: "Eine grüne Libelle mit langem Körper und durchsichtigen Flügeln sitzt an einem braunen Rohrkolben-Kolben."
+        caption: Große Königslibelle am Rohrkolben.
+        source: https://www.inaturalist.org/observations/293543091
+        author: Dr. Sven Gippner
+        licence: CC-BY-4.0
+      - type: definition
+        term: Schwimmhaut
+        explanation: Eine dünne Haut zwischen den Zehen. Sie vergrößert den Fuß, so schiebt er mehr Wasser.
+      - type: vue-component
+        component: Bestimmungsschluessel
+        props:
+          titel: Bestimmungsschlüssel für fünf Tiere am Teich
+          start: federn
+          anleitung: Sieh dir das Foto des Tieres an und beantworte jede Frage.
+          ja: "Ja"
+          nein: "Nein"
+          zurueck: Einen Schritt zurück
+          neu: Neu beginnen
+          weg: Dein Weg
+          ergebnisText: "Das ist:"
+          schritte:
+            - { id: federn, frage: "Hat das Tier Federn?", ja: schnabel, nein: haus }
+            - {
+                id: schnabel,
+                frage: "Hat es einen langen, spitzen Schnabel und hohe Stelzbeine?",
+                ja: reiher,
+                nein: ente,
+              }
+            - { id: haus, frage: "Trägt es ein Haus aus Kalk auf dem Rücken?", ja: schnecke, nein: beine }
+            - { id: beine, frage: "Hat es vier Beine und eine glatte, feuchte Haut?", ja: frosch, nein: libelle }
+          ergebnisse:
+            - { id: reiher, name: Graureiher, merkmal: "Federn, langer spitzer Schnabel, hohe Stelzbeine." }
+            - { id: ente, name: Stockente, merkmal: "Federn, kurze Beine mit Schwimmhaut." }
+            - { id: schnecke, name: Spitzschlammschnecke, merkmal: "Kein Federkleid, aber ein Haus aus Kalk." }
+            - { id: frosch, name: Teichfrosch, merkmal: "Vier Beine und glatte, feuchte Haut." }
+            - { id: libelle, name: Königslibelle, merkmal: "Sechs Beine und vier durchsichtige Flügel." }
+        nojs: |
+          Ein Ja-Nein-Schlüssel für fünf Tiere. 1. Hat das Tier Federn? Ja: weiter zu 2. Nein: weiter zu 3. 2. Hat es einen langen, spitzen Schnabel und hohe Stelzbeine? Ja: Graureiher. Nein: Stockente. 3. Trägt es ein Haus aus Kalk auf dem Rücken? Ja: Spitzschlammschnecke. Nein: weiter zu 4. 4. Hat es vier Beine und eine glatte, feuchte Haut? Ja: Teichfrosch. Nein: Königslibelle.
+      - type: section
+        id: draussen
+        title: So beobachtest du draußen
+        blocks:
+          - type: note
+            title: Sicherheit
+            blocks:
+              - type: text
+                text: Geh nur mit einer erwachsenen Person ans Wasser. Bleib am Ufer, geh nicht ins Wasser. Fang nichts und nimm nichts mit. Fass Tiere nicht an.
+          - type: text
+            text: |
+              1. Such dir einen Platz am Ufer und sei einige Minuten still.
+              2. Sieh genau hin und mach eine Skizze oder ein Foto: Wie viele Beine, Federn oder Flügel? Wo sitzt das Tier?
+              3. Mach auf deinem Zählbogen für jede Beobachtung einen Strich. Dasselbe Tier kann mehrmals vorkommen.
+              4. Bestimme zu Hause mit einem Schlüssel. Eine Bestimmungs-App kann einen Vorschlag machen. Prüfe ihn an den Merkmalen, denn sie kann sich irren.
+              Die Anleitung passt auch für eine Wiese oder eine Hecke.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: schluessel-grenze
+        text: Mia findet einen Haubentaucher. Er hat Federn, einen spitzen Schnabel, aber kurze Beine, weit hinten am Körper. Sie bestimmt ihn mit dem Schlüssel und bekommt „Stockente“. Warum ist das falsch?
+        options:
+          - text: Mia hat sich bestimmt bei einer der Fragen verklickt.
+            correct: false
+            info: Auch ohne Verklicken endet der Weg bei der Ente. Der Schlüssel hat keinen anderen Platz für das Tier.
+          - text: Haubentaucher und Stockente gehören zur selben Art der Vögel.
+            correct: false
+            info: Es sind zwei verschiedene Arten mit unterschiedlichem Bau.
+          - text: Ein Schlüssel zeigt vor allem, wie nah verwandt zwei Tiere sind.
+            correct: false
+            info: Er sortiert nach sichtbaren Merkmalen, nicht nach Verwandtschaft.
+          - text: Der Schlüssel kennt nur diese fünf Arten.
+            correct: true
+            info: Ein Schlüssel gilt nur für die Arten, die in ihm stehen. Ein anderes Tier landet trotzdem bei einer davon.
+        explanation: Passt das Tier nicht zu seinem Ergebnis, stimmen oft die Merkmale nicht. Dann brauchst du einen größeren Schlüssel.
+      - type: single-choice
+        id: reiher-ente
+        text: Mia sieht, wie der Reiher regungslos im flachen Wasser steht. Die Ente schwimmt weiter draußen auf tiefem Wasser. Warum lebt jeder dort, wo er lebt?
+        options:
+          - text: Lange Beine zum Stehen im Flachen, Schwimmhäute zum Paddeln im Tiefen.
+            correct: true
+            info: Der Bau passt zum Ort.
+          - text: Der Reiher ist viel schwerer als die Ente und kann darum nicht schwimmen.
+            correct: false
+            info: Das Gewicht erklärt es nicht. Entscheidend ist der Bau der Füße und Beine.
+          - text: Die Ente mag tiefes Wasser lieber als flaches, das ist reine Gewohnheit.
+            correct: false
+            info: Es liegt am Körperbau. Die Ente hat Schwimmhäute und paddelt.
+          - text: Der Reiher darf nur im Flachen stehen, weil die Enten das tiefe Wasser besitzen.
+            correct: false
+            info: Tiere besitzen keine Gewässer. Ihr Körper bestimmt, wo sie leben können.
+        explanation: Aus dem Bau liest du ab, wo und wie ein Tier lebt.
+      - type: matching
+        id: bau-lebensweise
+        text: Diese drei Tiere sind nicht im Schlüssel. Schließe vom Bau auf die Lebensweise und verbinde.
+        pairs:
+          - {
+              left: "Eisvogel: kurze Beine, langer spitzer Schnabel",
+              right: "stößt ins Wasser und fängt kleine Fische",
+            }
+          - { left: "Biber: Schwimmhäute an den Hinterfüßen", right: "schwimmt und taucht gut" }
+          - { left: "Maulwurf: breite Grabschaufeln an den Vorderfüßen", right: "gräbt Gänge in der Erde" }
+        explanation: Der Bau passt zur Lebensweise. Wer den Bau kennt, kann auf die Aufgabe schließen, auch bei einem Tier, das er nicht kennt.
+      - type: number
+        id: zaehlbogen
+        text: "Selin zählt zehn Minuten am Teich und macht Striche. Stockente: 7. Teichfrosch: 3. Königslibelle: 11. Graureiher: 1. Wie viele Striche hat sie insgesamt gemacht?"
+        answer: 22
+        tolerance: 0
+        unit: Striche
+        mistakes:
+          - answer: 4
+            message: Das sind die Arten. Gefragt sind alle Striche zusammen.
+          - answer: 21
+            message: Der Graureiher fehlt in deiner Summe.
+          - answer: 11
+            message: Das ist nur die häufigste Art. Gefragt sind alle Striche zusammen.
+        explanation: 7 + 3 + 11 + 1 sind 22 Striche bei 4 Arten.
+      - type: single-choice
+        id: zaehlung-deuten
+        text: Selin macht für die Königslibelle 11 Striche in zehn Minuten. Mia sagt, am Teich fliegen genau 11 Libellen. Was lässt sich aus dem Zählbogen wirklich schließen?
+        options:
+          - text: Es waren sicher 11 verschiedene Libellen am ganzen Teich.
+            correct: false
+            info: Dieselbe Libelle kann mehrfach über den Teich fliegen und mehrfach gezählt werden.
+          - text: Der Zählbogen sagt nichts, denn Zählen ist in der Biologie nutzlos.
+            correct: false
+            info: Zählen hilft beim Vergleichen, zum Beispiel an verschiedenen Tagen.
+          - text: Es gibt am Teich mehr Libellen als Enten, weil 11 größer als 7 ist.
+            correct: false
+            info: Die Zahlen zählen Sichtungen, die Zählung war nur zehn Minuten kurz.
+          - text: Sie wurde elfmal gesehen, die Zahl der Tiere ist unklar.
+            correct: true
+            info: Ein Strich zählt eine Beobachtung, nicht ein einzelnes Tier.
+        explanation: Strichlisten zeigen, wie oft du etwas gesehen hast. Für die Zahl der Tiere müsstest du sie unterscheiden können.
+      - type: true-false
+        id: app-vorschlag
+        text: "Selins Bestimmungs-App nennt „Teichfrosch“, obwohl das Tier sechs Beine und vier Flügel hat. Selin sagt: Die App hat recht, denn sie ist eine Maschine. Stimmt das?"
+        answer: false
+        explanation: Eine App rät nach dem Foto und kann sich irren. Prüfe den Vorschlag selbst an festen Merkmalen, zum Beispiel an glatter, feuchter Haut und Schwimmhäuten.
+  - type: section
+    id: rueckblick
+    title: Das hast du geschafft
+    blocks:
+      - type: text
+        text: Du kannst Pflanzen und Tiere am Teich bestimmen. Im Netzbild liegen jetzt auch die Tiere. Als Nächstes fragst du, was alles zum Teich gehört, auch das, was nicht lebt.
+      - type: vue-component
+        component: Netzbild
+        props:
+          titel: Das Netzbild mit Pflanzen und Tieren
+          hoehe: 200
+          knoten:
+            - { id: linse, name: Wasserlinse, rolle: erzeuger, x: 0, y: 0 }
+            - { id: rose, name: Seerose, rolle: erzeuger, x: 50, y: 0 }
+            - { id: schilf, name: Schilf, rolle: erzeuger, x: 100, y: 0 }
+            - { id: rohr, name: Rohrkolben, rolle: erzeuger, x: 0, y: 50 }
+            - { id: ente, name: Stockente, rolle: verbraucher, x: 50, y: 50 }
+            - { id: reiher, name: Graureiher, rolle: verbraucher, x: 100, y: 50 }
+            - { id: frosch, name: Teichfrosch, rolle: verbraucher, x: 0, y: 100 }
+            - { id: libelle, name: Libelle, rolle: verbraucher, x: 50, y: 100 }
+            - { id: schnecke, name: Schnecke, rolle: verbraucher, x: 100, y: 100 }
+          pfeile: []
+          erzeuger: Pflanze
+          verbraucher: Tier
+          zersetzer: Pilz
+          pfeilListe: Die Pfeile als Liste
+          pfeilText: "{von} wird gefressen von {nach}."
+        nojs: |
+          Das Netzbild enthält Karten von vier Pflanzen (Wasserlinse, Seerose, Schilf, Rohrkolben) und fünf Tieren (Stockente, Graureiher, Teichfrosch, Libelle, Schnecke). Pfeile gibt es noch nicht.

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: "Ökosysteme: Wer lebt hier und wie hängt alles zusammen?"
+subject: biologie
+grades: [5, 6]
+summary: >-
+  Du besuchst einen Teich am Waldrand. Du bestimmst Pflanzen und Tiere mit einem Bestimmungsschlüssel,
+  beschreibst Biotop und Biozönose, stellst Nahrungsketten und ein Nahrungsnetz auf und prüfst, was ein
+  Eingriff des Menschen auslöst. Das Netzbild wächst von Seite zu Seite.
+url: https://lernapps.net/biologie-oekosysteme/
+strand: biologie/umwelt
+keywords:
+  - Ökosystem
+  - Teich
+  - Nahrungskette
+  - Nahrungsnetz
+  - Bestimmungsschlüssel
+  - Biotop
+  - Biozönose
+  - Eingriffe des Menschen
+creator: { name: "Oliver Jägle" }
+source: https://github.com/lernapps/biologie-oekosysteme
+commit: "<VOLLE COMMIT-ID NACH DEM MERGE auf main: git rev-parse HEAD>"
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false

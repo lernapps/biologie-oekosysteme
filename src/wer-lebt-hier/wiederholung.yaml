@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: [biologie/pflanzenorgane, biologie/fotosynthese]
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Dann kann es gleich losgehen.
+
+      **Pflanzenorgane:** Ich kann Wurzel, Sprossachse und Blatt einer Samenpflanze benennen und ihre Aufgaben erklären. Die Wurzel hält die Pflanze fest und nimmt Wasser auf. Die Sprossachse trägt die Blätter. Das Blatt fängt Licht.
+
+      **Fotosynthese:** Ich kann die Fotosynthese als Wortgleichung angeben und erklären, warum Pflanzen, Tiere und Menschen auf sie angewiesen sind. Mit Licht und Blattgrün stellt die Pflanze Traubenzucker her.
+  - type: text
+    text: |
+      Die Wortgleichung: Kohlenstoffdioxid + Wasser → Traubenzucker + Sauerstoff. Dazu braucht die Pflanze Licht und Blattgrün.
