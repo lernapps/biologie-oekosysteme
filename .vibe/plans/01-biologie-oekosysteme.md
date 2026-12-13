@@ -234,13 +234,14 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
+      Creator: Mensch (über Orchestrator): Ja, veröffentlichen als erste Version
+- [x] (skipped: Den Merge nach main macht der Orchestrator mit dem Menschen, nicht diese Session) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
+- [x] Fill the retrospective.
 - [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
@@ -249,8 +250,37 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 ### Entry draft
 
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
+Auch als Datei: `.vibe/entry/biologie-oekosysteme.yaml`. Die `commit`-Id kennt erst, wer gemergt hat. `url` ist die Adresse aus dem Vorschau-Kommentar; Erste Version: Klasse 5-6 (Strang `biologie/umwelt`, 4 von 14 Bausteinen).
 
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: "Ökosysteme: Wer lebt hier und wie hängt alles zusammen?"
+subject: biologie
+grades: [5, 6]
+summary: >-
+  Du besuchst einen Teich am Waldrand. Du bestimmst Pflanzen und Tiere mit einem Bestimmungsschlüssel,
+  beschreibst Biotop und Biozönose, stellst Nahrungsketten und ein Nahrungsnetz auf und prüfst, was ein
+  Eingriff des Menschen auslöst. Das Netzbild wächst von Seite zu Seite.
+url: https://lernapps.net/biologie-oekosysteme/
+strand: biologie/umwelt
+keywords:
+  - Ökosystem
+  - Teich
+  - Nahrungskette
+  - Nahrungsnetz
+  - Bestimmungsschlüssel
+  - Biotop
+  - Biozönose
+  - Eingriffe des Menschen
+creator: { name: "Oliver Jägle" }
+source: https://github.com/lernapps/biologie-oekosysteme
+commit: "<VOLLE COMMIT-ID NACH DEM MERGE auf main: git rev-parse HEAD>"
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false
 ```
 
 ## Retrospective
@@ -259,11 +289,11 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 
 ### Phases reached
 
-Code; Checkpoints Recherche, Plan und Musterseite bestanden. Veröffentlichen gemeldet, vom Orchestrator mit vier Auflagen zurückgegeben (Steckbrief und Stoffpfeile, Netzbild in Kapitel 2, Fachquellen, leichte Übungen). Auflagen umgesetzt, neue Meldung folgt.
+Code; Checkpoints Recherche, Plan und Musterseite bestanden. Veröffentlichen gemeldet, vom Orchestrator mit vier Auflagen zurückgegeben (Steckbrief und Stoffpfeile, Netzbild in Kapitel 2, Fachquellen, leichte Übungen), dann mit einer Auflage zu Struktur und Funktion, Eutrophierungsquelle und Netzbild. Alle umgesetzt; der Mensch hat über den Orchestrator mit Ja freigegeben („ok als erste Version“). Merge, Katalogeintrag und Schließen des Issues machen Mensch und Orchestrator.
 
 ### Creator turns after the plan
 
-Vier Antworten des Orchestrators (Plan, Musterseite, Veröffentlichen mit Auflagen) und eine Mitteilung des Menschen („Weiter“).
+Antworten des Orchestrators: Recherche, Plan, Musterseite, Veröffentlichen mit zwei Runden Auflagen, Freigabe. Dazu eine Mitteilung des Menschen („Weiter“).
 
 ### Where I had to guess
 
